@@ -1,6 +1,6 @@
 import { Router } from "express";
 import multer from "multer";
-import { loginUser, registerUser, registerDriver, registerAgency, sendPasswordReset, startPhoneLogin, verifyPhoneLogin, getCurrentUser, updateCurrentUserProfile } from "../controllers/auth.controller.js";
+import { loginUser, registerUser, registerDriver, registerAgency, sendPasswordReset, startPhoneLogin, verifyPhoneLogin, getCurrentUser, updateCurrentUserProfile,checkEmailVerificationStatus,getAgencyProfile } from "../controllers/auth.controller.js";
 import { handleGoogleCallback, startGoogleAuth } from "../controllers/googleAuth.controller.js";
 
 const router = Router();
@@ -38,5 +38,12 @@ router.post("/phone/start", startPhoneLogin);
 router.post("/phone/verify", verifyPhoneLogin);
 router.get("/google/start", startGoogleAuth);
 router.get("/google/callback", handleGoogleCallback);
-
+router.get(
+  "/email-status/:uid",
+  checkEmailVerificationStatus
+);
+router.get(
+  "/agency/:uid",
+  getAgencyProfile
+);
 export default router;

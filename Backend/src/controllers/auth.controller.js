@@ -2,8 +2,10 @@ import {
   createAuthUser,
   createUserProfile,
   syncGoogleAuthUser,
+  generateEmailVerificationLink,
 } from "../services/user.service.js";
 import { firebaseAdmin, firestore, FieldValue, storageBucket } from "../services/firebase.js";
+import { sendEmailThroughBackend } from "../services/emailProxy.service.js";
 
 const uploadBufferToStorage = async (file, destination) => {
   const bucket = storageBucket();
@@ -143,7 +145,7 @@ export const registerUser = async (req, res, next) => {
       displayName: fullDisplayName,
       phoneNumber: contactNumber1,
     });
-
+    console.log("✅ User created");
     const user = await createUserProfile({
       uid: authUser.uid,
       email,
@@ -422,6 +424,8 @@ export const registerDriver = async (req, res, next) => {
 
 export const registerAgency = async (req, res, next) => {
   try {
+    console.log("========== AGENCY REGISTRATION START ==========");
+
     const body = req.body || {};
     const agencyName = body.agencyName || "";
     const ownerName = body.ownerName || "";
@@ -449,15 +453,24 @@ export const registerAgency = async (req, res, next) => {
     const iataStatus = body.iataStatus || "not_approved";
     const username = body.username || "";
 
+    console.log("STEP 1 - Validation");
+
     if (!agencyName || !ownerName || !officeEmail || !phone || !password) {
       return res.status(400).json({
         success: false,
-        message: "agencyName, ownerName, officeEmail, phone, and password are required",
+        message:
+          "agencyName, ownerName, officeEmail, phone, and password are required",
       });
     }
 
     const files = req.files || {};
-    const requiredFiles = ["selfieFile", "profilePhotoFile", "companyRegistrationFile", "companyPanFile"];
+    const requiredFiles = [
+      "selfieFile",
+      "profilePhotoFile",
+      "companyRegistrationFile",
+      "companyPanFile",
+    ];
+
     if (requiredFiles.some((key) => !files[key]?.[0])) {
       return res.status(400).json({
         success: false,
@@ -465,14 +478,17 @@ export const registerAgency = async (req, res, next) => {
       });
     }
 
-    if (!password || password.length < 8) {
+    if (password.length < 8) {
       return res.status(400).json({
         success: false,
         message: "Password must be at least 8 characters long",
       });
     }
 
+    console.log("STEP 2 - Creating Firebase Auth user");
+
     let authUser;
+
     try {
       authUser = await createAuthUser({
         email: officeEmail,
@@ -480,30 +496,48 @@ export const registerAgency = async (req, res, next) => {
         displayName: ownerName || agencyName,
         phoneNumber: primaryMobile || phone,
       });
+
+      console.log("✅ Firebase Auth user created:", authUser.uid);
     } catch (error) {
+      console.error("❌ Firebase Auth creation failed");
+      console.error(error);
+
       if (error?.code === "auth/email-already-exists") {
         return res.status(409).json({
           success: false,
-          message: "This email is already registered. Please sign in instead.",
+          message: "This email is already registered.",
         });
       }
+
       if (error?.code === "auth/invalid-phone-number") {
         return res.status(400).json({
           success: false,
-          message: "Please enter a valid phone number.",
+          message: "Invalid phone number.",
         });
       }
+
       throw error;
     }
 
+    console.log("STEP 3 - Uploading files");
+
     const uploadedFiles = {};
+
     for (const [key, fileList] of Object.entries(files)) {
       const file = fileList?.[0];
       if (!file) continue;
-      const fileName = `${Date.now()}_${file.originalname}`.replace(/\s+/g, "_");
+
+      const fileName = `${Date.now()}_${file.originalname}`.replace(
+        /\s+/g,
+        "_"
+      );
+
       const destination = `agency-documents/${authUser.uid}/${key}_${fileName}`;
+
       uploadedFiles[key] = await uploadBufferToStorage(file, destination);
     }
+
+    console.log("✅ Files uploaded");
 
     const agencyPayload = {
       uid: authUser.uid,
@@ -539,7 +573,8 @@ export const registerAgency = async (req, res, next) => {
       username,
       selfieFileName: files.selfieFile?.[0]?.originalname || "",
       profilePhotoFileName: files.profilePhotoFile?.[0]?.originalname || "",
-      companyRegistrationFileName: files.companyRegistrationFile?.[0]?.originalname || "",
+      companyRegistrationFileName:
+        files.companyRegistrationFile?.[0]?.originalname || "",
       companyPanFileName: files.companyPanFile?.[0]?.originalname || "",
       selfieUrl: uploadedFiles.selfieFile || "",
       profilePhotoUrl: uploadedFiles.profilePhotoFile || "",
@@ -549,7 +584,16 @@ export const registerAgency = async (req, res, next) => {
       updatedAt: FieldValue.serverTimestamp(),
     };
 
-    await firestore.collection("agencies").doc(authUser.uid).set(agencyPayload, { merge: true });
+    console.log("STEP 4 - Saving agency document");
+
+    await firestore
+      .collection("agencies")
+      .doc(authUser.uid)
+      .set(agencyPayload, { merge: true });
+
+    console.log("✅ Agency saved");
+
+    console.log("STEP 5 - Saving user document");
 
     await firestore.collection("users").doc(authUser.uid).set(
       {
@@ -558,7 +602,7 @@ export const registerAgency = async (req, res, next) => {
         type: "agency",
         status: "pending_verification",
         email: officeEmail,
-        displayName: agencyName || ownerName || "Agency User",
+        displayName: agencyName || ownerName,
         phoneNumber: primaryMobile,
         agencyName,
         firstName,
@@ -575,6 +619,30 @@ export const registerAgency = async (req, res, next) => {
       { merge: true }
     );
 
+    console.log("✅ User document saved");
+
+    console.log("STEP 6 - Generating verification link");
+
+    const verificationLink =
+      await generateEmailVerificationLink(officeEmail);
+
+    console.log("✅ Verification link generated");
+    console.log(verificationLink);
+
+    console.log("STEP 7 - Sending verification email");
+
+    await sendEmailThroughBackend({
+      to: officeEmail,
+      template: "emailVerification",
+      data: {
+        verificationLink,
+      },
+    });
+
+    console.log("✅ Verification email sent");
+
+    console.log("========== REGISTRATION COMPLETED ==========");
+
     return res.status(201).json({
       success: true,
       message: "Agency registration submitted successfully",
@@ -586,9 +654,13 @@ export const registerAgency = async (req, res, next) => {
       },
     });
   } catch (error) {
+    console.error("========== REGISTER AGENCY ERROR ==========");
+    console.error(error);
+    console.error(error.stack);
+
     next(error);
   }
-};
+}
 
 export const loginUser = async (req, res, next) => {
   try {
@@ -607,8 +679,51 @@ export const loginUser = async (req, res, next) => {
     const uid = authResponse.localId;
 
     const userRecord = await firebaseAdmin.auth().getUser(uid);
+    const emailVerified = userRecord.emailVerified;
     const userDoc = await firestore.collection("users").doc(uid).get();
-    const userData = userDoc.exists ? userDoc.data() : {};
+    const agencyDoc = await firestore
+      .collection("agencies")
+      .doc(uid)
+      .get();
+    let userData = userDoc.exists ? userDoc.data() : {};
+    if (agencyDoc.exists) {
+  const agencyData = agencyDoc.data();
+
+  if (agencyData.emailVerified !== emailVerified) {
+    let newStatus = agencyData.status;
+    let verificationStep = agencyData.verificationStep;
+
+    if (emailVerified && agencyData.phoneVerified) {
+      newStatus = "active";
+      verificationStep = "verified";
+    } else if (emailVerified) {
+      newStatus = "pending_phone_verification";
+      verificationStep = "phone_pending";
+    } else if (agencyData.phoneVerified) {
+      newStatus = "pending_email_verification";
+      verificationStep = "email_pending";
+    }
+
+    await agencyDoc.ref.update({
+      emailVerified,
+      status: newStatus,
+      verificationStep,
+      updatedAt: FieldValue.serverTimestamp(),
+    });
+
+    await userDoc.ref.update({
+      emailVerified,
+      status: newStatus,
+      updatedAt: FieldValue.serverTimestamp(),
+    });
+
+    userData = {
+      ...userData,
+      emailVerified,
+      status: newStatus,
+    };
+  }
+}
     const storedRole = normalizeRole(userData?.role || userData?.type || "customer");
     const status = resolveStatus(userData);
 
@@ -822,5 +937,67 @@ export const continueWithGoogle = async (req, res, next) => {
     });
   } catch (error) {
     next(error);
+  }
+};
+export const checkEmailVerificationStatus = async (req, res) => {
+  try {
+    const { uid } = req.params;
+
+    if (!uid) {
+      return res.status(400).json({
+        success: false,
+        message: "UID is required",
+      });
+    }
+
+    const user = await firebaseAdmin.auth().getUser(uid);
+
+    return res.json({
+      success: true,
+      emailVerified: user.emailVerified,
+    });
+  } catch (error) {
+    console.error("Email status check failed:", error);
+
+    return res.status(500).json({
+      success: false,
+      message: error.message,
+    });
+  }
+};
+export const getAgencyProfile = async (req, res) => {
+  try {
+    const { uid } = req.params;
+
+    if (!uid) {
+      return res.status(400).json({
+        success: false,
+        message: "UID is required",
+      });
+    }
+
+    const doc = await firestore
+      .collection("agencies")
+      .doc(uid)
+      .get();
+
+    if (!doc.exists) {
+      return res.status(404).json({
+        success: false,
+        message: "Agency not found",
+      });
+    }
+
+    return res.json({
+      success: true,
+      profile: doc.data(),
+    });
+  } catch (error) {
+    console.error(error);
+
+    return res.status(500).json({
+      success: false,
+      message: error.message,
+    });
   }
 };

@@ -134,3 +134,19 @@ export const syncGoogleAuthUser = async (payload) => {
 
   return userRecord;
 };
+export const generateEmailVerificationLink = async (email) => {
+  const { firebaseAdmin } = await import("./firebase.js");
+
+  const actionCodeSettings = {
+    url: `${process.env.FRONTEND_ORIGIN}/login`,
+    handleCodeInApp: false,
+  };
+
+  const verificationLink =
+    await firebaseAdmin.auth().generateEmailVerificationLink(
+      email,
+      actionCodeSettings
+    );
+
+  return verificationLink;
+};

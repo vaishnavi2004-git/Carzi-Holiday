@@ -316,7 +316,63 @@ export const sendEmailThroughBackend = async (payload) => {
 
     </div>`;
 }
+else if (template === "emailVerification") {
 
+  emailSubject = "Verify Your CabRoute Account";
+
+  emailHtml = `
+    <div style="font-family:Arial,sans-serif;
+                max-width:600px;
+                margin:auto;
+                padding:30px;
+                border:1px solid #ddd;
+                border-radius:10px">
+
+      <h2 style="color:#2E7D32">
+        Welcome to CabRoute
+      </h2>
+
+      <p>Hello,</p>
+
+      <p>
+        Thank you for registering with CabRoute.
+      </p>
+
+      <p>
+        Please verify your email address by clicking the button below.
+      </p>
+
+      <p style="margin:30px 0;">
+        <a href="${data.verificationLink}"
+           style="
+             background:#2E7D32;
+             color:white;
+             padding:14px 24px;
+             text-decoration:none;
+             border-radius:6px;
+             display:inline-block;">
+          Verify Email
+        </a>
+      </p>
+
+      <p>
+        If the button doesn't work,
+        copy and paste this link into your browser:
+      </p>
+
+      <p>
+        ${data.verificationLink}
+      </p>
+
+      <hr/>
+
+      <p>
+        This email was sent by CabRoute.
+      </p>
+
+    </div>
+  `;
+}
   const mailOptions = {
     from: process.env.EMAIL_FROM || "carworkpune@gmail.com",
     to,

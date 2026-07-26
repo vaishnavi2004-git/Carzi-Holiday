@@ -22,14 +22,20 @@ export default function AgencyVerifyEmail() {
     try {
       setLoading(true);
 
-      await auth.currentUser.reload();
+      const response = await fetch(
+        `http://localhost:5000/api/auth/email-status/${uid}`
+      );
 
-      if (!auth.currentUser.emailVerified) {
+      const data = await response.json();
+
+      if (!data.success) {
+        throw new Error(data.message);
+      }
+
+      if (!data.emailVerified) {
         setMessage("Email not verified yet.");
         return;
       }
-
-      await refreshAgencyVerificationFlags(uid);
 
       navigate(`/agency-verify-phone?uid=${uid}`);
     } catch (err) {

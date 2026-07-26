@@ -42,3 +42,26 @@ export const getState = async (stateName) => {
   return stateDoc.data();
 };
 
+/*
+    Get all packages from all states
+*/
+
+export const getAllHolidayPackages = async () => {
+  const states = await getHolidayStates();
+
+  const result = [];
+
+  for (const state of states) {
+    const packages = await getPackagesByState(state.name);
+
+    packages.forEach((pkg) => {
+      result.push({
+        ...pkg,
+        state: state.name,
+        bgImage: state.bgImage,
+      });
+    });
+  }
+
+  return result;
+};

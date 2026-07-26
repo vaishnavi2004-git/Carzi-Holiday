@@ -6,6 +6,7 @@ import {
   RecaptchaVerifier,
   signInWithPhoneNumber,
   updateProfile,
+  signInWithCustomToken,
 } from "firebase/auth";
 import { storage } from "../config/firebase";
 import {
@@ -582,9 +583,24 @@ export const loginAgency = async (officeEmail, password) => {
   }
 };
 
-export const getAgencyProfile = async (uid) => {
-  const snap = await getDoc(doc(db, "agencies", uid));
-  return snap.exists() ? snap.data() : null;
+export const getAgencyProfile = async () => {
+  const currentUser = auth.currentUser;
+
+  if (!currentUser) {
+    throw new Error("No logged in user.");
+  }
+
+  const response = await fetch(
+    `http://localhost:5000/api/auth/agency/${currentUser.uid}`
+  );
+
+  const data = await response.json();
+
+  if (!response.ok) {
+    throw new Error(data.message);
+  }
+
+  return data.profile;
 };
 
 export const logoutAgency = async () => {

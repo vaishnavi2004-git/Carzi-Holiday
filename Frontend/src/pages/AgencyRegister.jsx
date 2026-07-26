@@ -338,6 +338,7 @@ useEffect(() => {
       setError(
       "Please upload selfie, passport photo, company registration document and PAN card."
       );
+      return;
     }
 
     const oversized = [
@@ -401,14 +402,23 @@ useEffect(() => {
         method: "POST",
         body: formData,
       });
-      const result = await response.json();
+      const contentType = response.headers.get("content-type") || "";
+      const result = contentType.includes("application/json")
+        ? await response.json()
+        : null;
       if (!response.ok) {
         throw new Error(result?.message || "Registration failed.");
       }
 
       navigate(`/agency-verify-email?uid=${result.user.uid}`);
     } catch (err) {
-      setError(err.message || "Registration failed.");
+      if (err instanceof TypeError && /fetch|network/i.test(err.message)) {
+        setError(
+          "Unable to reach the registration server. Ensure the backend is running, then try again."
+        );
+      } else {
+        setError(err.message || "Registration failed.");
+      }
     } finally {
       setLoading(false);
     }
