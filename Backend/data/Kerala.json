@@ -1,0 +1,131 @@
+{
+  "name": "Kerala",
+  "keywords": [
+    "kerala",
+    "kochi",
+    "munnar"
+  ],
+  "bgImage": "https://www.authenticindiatours.com/app/uploads/2022/05/10-reasons-to-visit-Kerala-Kumarakom-Back-Waters-Boat-House-1400x550-c-default.jpg",
+  "packages": [
+    {
+      "name": "Munnar Weekend Break",
+      "duration": "3 Days / 2 Nights",
+      "itinerary": [
+        {
+          "day": "Day 01: Arrival @ Kochi – Transfer to Munnar",
+          "details": "On arrival at Kochi Airport/Railway Station, our representative will receive you and transfer you to Munnar (approx. 4–5 hours drive). On the way, enjoy the scenic beauty of Kerala's lush landscapes with cheerful streams, small waterfalls, tea plantations, and spice gardens.\n\nEn-route, visit:\n- Cheeyappara & Valara Waterfalls – cascading falls amidst thick forests.\n- Tea Plantations Viewpoints – capture breathtaking photos.\n\nOn reaching Munnar, check-in at the hotel. Rest of the day is at leisure. In the evening, take a stroll at Munnar town local market or enjoy the serene atmosphere. Overnight stay at Munnar."
+        },
+        {
+          "day": "Day 02: Munnar Sightseeing",
+          "details": "After breakfast, proceed for a full-day sightseeing tour of Munnar. Explore the famous attractions:\n\n- Eravikulam National Park (Rajamalai) – home to the endangered Nilgiri Tahr, rolling hills, and tea estates.\n- Mattupetty Dam & Lake – famous for its storage masonry dam, speed boating, and lush surroundings.\n- Echo Point – a scenic place where your voice echoes back.\n- Kundala Lake – known for pedal boating and serene landscapes.\n- Tea Museum (TATA Tea Museum) – learn about the history and process of tea-making.\n\nIn the evening, return to the hotel and relax. Dinner & overnight stay at Munnar."
+        },
+        {
+          "day": "Day 03: Munnar – Kochi Departure",
+          "details": "After breakfast, check out from the hotel and drive back to Kochi. Depending on your departure time, enjoy sightseeing in Kochi.\n\n- Fort Kochi & St. Francis Church – one of the oldest European churches in India.\n- Chinese Fishing Nets – iconic view along the Fort Kochi beachside.\n- Mattancherry Palace (Dutch Palace) – famous for Kerala murals and history.\n- Jew Town & Synagogue – explore antique shops and heritage streets.\n\nLater transfer to Kochi Airport/Railway Station for onward journey. Tour ends."
+        }
+      ],
+      "kiloLimits": [
+        120,
+        60,
+        150
+      ],
+      "kmLimit": "300 km per day",
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ]
+    },
+    {
+      "name": "2 Nights Munnar + 1 Night Alleppey",
+      "duration": "4 Days / 3 Nights",
+      "itinerary": [
+        {
+          "day": "Day 01: Arrival in Kochi",
+          "details": "Arrival in Kochi, sightseeing and local cuisine."
+        },
+        {
+          "day": "Day 02: Munnar",
+          "details": "Explore the famous tea gardens of Munnar and visit Mattupetty Dam."
+        },
+        {
+          "day": "Day 03: Thekkady & Alleppey",
+          "details": "Visit Periyar Wildlife Sanctuary, spice plantations and later proceed to Alleppey for an overnight houseboat stay."
+        },
+        {
+          "day": "Day 04: Departure",
+          "details": "Breakfast on the houseboat followed by departure to Kochi Airport/Railway Station."
+        }
+      ],
+      "kiloLimits": [
+        120,
+        60,
+        150
+      ],
+      "kmLimit": "300 km per day",
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 14500
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 18500
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 16500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 26000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 32000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 42000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 66000
+        }
+      ]
+    }
+  ]
+}

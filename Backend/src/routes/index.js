@@ -17,6 +17,7 @@ import outstationInvoiceRoutes from "./outstationInvoice.routes.js";
 import adminRoutes from "./admin.routes.js";
 import adminStorageRoutes from "./adminStorage.routes.js";
 import debugRoutes from "./debug.routes.js";
+import agencyRoutes from "./agency.routes.js";
 
 const router = Router();
 
@@ -38,6 +39,7 @@ router.use("/outstation-invoice", outstationInvoiceRoutes);
 router.use("/admin", adminRoutes);
 router.use("/admin-storage", adminStorageRoutes);
 router.use("/debug", debugRoutes);
+router.use("/agency", agencyRoutes);
 
 router.get("/", (_req, res) => {
   res.json({

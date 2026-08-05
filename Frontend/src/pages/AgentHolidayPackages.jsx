@@ -6,11 +6,15 @@ import {
   saveAgencyPackage,
   submitAgencyPackage,
 } from "../utils/agencyPackages";
+import AgencyHolidayPackageCard from "../components/AgencyHolidayPackageCard";
+import ItineraryModal from "../components/ItineraryModal";
 
 export default function AgentHolidayPackages() {
   const [agency, setAgency] = useState(null);
   const [packages, setPackages] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [modalPkg, setModalPkg] = useState(null);
+  const [showAllModalDays, setShowAllModalDays] = useState(false);
 
   useEffect(() => {
     loadPackages();
@@ -151,138 +155,35 @@ export default function AgentHolidayPackages() {
     >
       <h1>Holiday Packages</h1>
 
-      {packages.map((pkg, packageIndex) => (
-        <div
-          key={pkg.id}
-          style={{
-            background: "#fff",
-            borderRadius: 10,
-            marginBottom: 40,
-            overflow: "hidden",
-            boxShadow:
-              "0 0 10px rgba(0,0,0,.1)",
-          }}
-        >
-          <img
-            src={pkg.bgImage}
-            alt=""
-            style={{
-              width: "100%",
-              height: 260,
-              objectFit: "cover",
+    {packages.map((pkg, packageIndex) => (
+        <AgencyHolidayPackageCard
+            key={pkg.id}
+            pkg={pkg}
+            packageIndex={packageIndex}
+
+            onViewItinerary={(pkg) => {
+            setModalPkg(pkg);
+            setShowAllModalDays(false);
             }}
-          />
 
-          <div style={{ padding: 25 }}>
-            <h2>{pkg.name}</h2>
+            onToggleOperating={toggleOperating}
 
-            <p>{pkg.duration}</p>
+            onVehicleNameChange={changeVehicleName}
 
-            <p>{pkg.kmLimit}</p>
+            onVehicleRateChange={changeVehicleRate}
 
-            <label>
-              <input
-                type="checkbox"
-                checked={
-                  pkg.agencyData.operatingStatus
-                }
-                onChange={() =>
-                  toggleOperating(packageIndex)
-                }
-              />
+            onSave={savePackage}
 
-              {"  "}
-              I'm Operating This Package
-            </label>
-
-            <br />
-            <br />
-
-            <table
-              style={{
-                width: "100%",
-              }}
-            >
-              <thead>
-                <tr>
-                  <th>Vehicle</th>
-
-                  <th>Rate</th>
-                </tr>
-              </thead>
-
-              <tbody>
-                {pkg.agencyData.vehicleRates.map(
-                  (vehicle, vehicleIndex) => (
-                    <tr key={vehicleIndex}>
-                      <td>
-                        <input
-                          disabled={
-                            !pkg.agencyData
-                              .operatingStatus
-                          }
-                          value={vehicle.vehicle}
-                          onChange={(e) =>
-                            changeVehicleName(
-                              packageIndex,
-                              vehicleIndex,
-                              e.target.value
-                            )
-                          }
-                        />
-                      </td>
-
-                      <td>
-                        <input
-                          disabled={
-                            !pkg.agencyData
-                              .operatingStatus
-                          }
-                          type="number"
-                          value={vehicle.price}
-                          onChange={(e) =>
-                            changeVehicleRate(
-                              packageIndex,
-                              vehicleIndex,
-                              e.target.value
-                            )
-                          }
-                        />
-                      </td>
-                    </tr>
-                  )
-                )}
-              </tbody>
-            </table>
-
-            <br />
-
-            <button
-              disabled={
-                !pkg.agencyData.operatingStatus
-              }
-              onClick={() =>
-                savePackage(pkg)
-              }
-            >
-              Save
-            </button>
-
-            {"  "}
-
-            <button
-              disabled={
-                !pkg.agencyData.operatingStatus
-              }
-              onClick={() =>
-                submitPackage(pkg)
-              }
-            >
-              Submit To Admin
-            </button>
-          </div>
-        </div>
-      ))}
+            onSubmit={submitPackage}
+        />
+    ))}
+    <ItineraryModal
+      open={!!modalPkg}
+      onClose={() => setModalPkg(null)}
+      pkg={modalPkg}
+      showAll={showAllModalDays}
+      setShowAll={setShowAllModalDays}
+    />
     </div>
   );
 }

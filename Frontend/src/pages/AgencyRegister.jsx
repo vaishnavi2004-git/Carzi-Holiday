@@ -1,16 +1,20 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./AgencyRegister.css";
+import { Country, State, City } from "country-state-city";
+import Select from "react-select";
 
 const initialForm = {
   agencyName: "",
   natureOfBusiness: "Travel Agency",
-  country: "India",
+  country: "IN",
+  state: "",
+  operatingStates: [],
+  city: "",
   primaryMobile: "",
   secondaryMobile: "",
   businessType: "",
   fax: "",
-  city: "",
   hearAboutUs: "Google",
   timeZone: "Asia/Kolkata",
   agencyEmail: "",
@@ -33,11 +37,9 @@ const initialForm = {
 };
 
 
-const cities = ["Mumbai", "Delhi", "Bengaluru", "Hyderabad", "Chennai", "Pune", "Kolkata"];
 const businessTypes = ["Proprietorship", "Partnership", "Private Limited", "LLP", "Other"];
 const hearAboutOptions = ["Google", "Facebook", "Instagram", "Reference", "YouTube", "Other"];
 const currencyOptions = ["INR", "USD", "EUR", "GBP"];
-const countryOptions = ["India", "UAE", "USA", "UK", "Singapore"];
 const timeZoneOptions = ["Asia/Kolkata", "Asia/Dubai", "Europe/London", "America/New_York"];
 const natureOptions = ["Travel Agency", "Tour Operator", "Car Rental", "Corporate Travel", "Other"];
 const BACKEND_BASE_URL = import.meta.env.VITE_BACKEND_URL || "http://localhost:5000";
@@ -47,6 +49,27 @@ const MAX_FILE_SIZE_BYTES = MAX_FILE_SIZE_MB * 1024 * 1024;
 export default function AgencyRegister() {
   const navigate = useNavigate();
   const [form, setForm] = useState(initialForm);
+  const countries = Country.getAllCountries();
+
+  const selectedCountry = countries.find(
+    c => c.isoCode === form.country
+  );
+
+  const states = selectedCountry
+    ? State.getStatesOfCountry(selectedCountry.isoCode)
+    : [];
+
+  const selectedState = states.find(
+    s => s.isoCode === form.state
+  );
+
+  const cities = selectedState
+    ? City.getCitiesOfState(
+        selectedCountry.isoCode,
+        selectedState.isoCode
+      )
+    : [];
+
   const [loading, setLoading] = useState(false);
   const [registeredUid, setRegisteredUid] = useState("");
   const [message, setMessage] = useState("");
@@ -77,32 +100,60 @@ export default function AgencyRegister() {
   const passwordValid = Object.values(passwordChecks).every(Boolean);
 
   const onChange = (e) => {
-  const { name, value, type, files } = e.target;
+    const { name, value, files } = e.target;
 
-  if (type === "file") {
-    const file = files?.[0] || null;
+    // Handle file uploads
+    if (files && files.length > 0) {
+      const file = files[0];
 
-    setForm((prev) => ({
-      ...prev,
-      [name]: file,
-    }));
+      setForm(prev => ({
+        ...prev,
+        [name]: file,
+      }));
 
-    if (name === "profilePhotoFile") {
-      if (profilePhotoPreview) {
-        URL.revokeObjectURL(profilePhotoPreview);
+      if (name === "profilePhotoFile") {
+        setProfilePhotoPreview(URL.createObjectURL(file));
       }
-      setProfilePhotoPreview(file ? URL.createObjectURL(file) : "");
+
+      return;
     }
 
-    return;
-  }
 
-  setForm((prev) => ({
-    ...prev,
-    [name]: value,
-  }));
-};
+    if (name === "country") {
+        setForm(prev => ({
+            ...prev,
+            country: value,
+            state: "",
+            city: ""
+        }));
+        return;
+    }
 
+    if (name === "state") {
+        setForm(prev => ({
+            ...prev,
+            state: value,
+            city: ""
+        }));
+        return;
+    }
+
+    setForm(prev => ({
+        ...prev,
+        [name]: value
+    }));
+  };
+  const handleOperatingStates = (e) => {
+    const selected = Array.from(
+      e.target.selectedOptions,
+      option => option.text
+    );
+
+    setForm(prev => ({
+      ...prev,
+      operatingStates: selected
+    }));
+  };
   const addSecondaryPhone = () => {
     setForm((prev) => ({
       ...prev,
@@ -293,7 +344,9 @@ useEffect(() => {
       !form.agencyName ||
       !form.primaryMobile ||
       !form.businessType ||
+      !form.state || 
       !form.city ||
+      !form.operatingStates.length ||
       !form.agencyEmail ||
       !form.firstName ||
       !form.lastName ||
@@ -367,12 +420,19 @@ useEffect(() => {
         phone: form.primaryMobile,
         password: form.password,
         natureOfBusiness: form.natureOfBusiness,
-        country: form.country,
+        country: selectedCountry?.name || "",
+        countryCode: form.country,
+
+        state: selectedState?.name || "",
+        stateCode: form.state,
+
+        city: form.city,
+        operatingStates: JSON.stringify(form.operatingStates),
+
         primaryMobile: form.primaryMobile,
         secondaryMobile: form.secondaryMobile,
         businessType: form.businessType,
         fax: form.fax,
-        city: form.city,
         hearAboutUs: form.hearAboutUs,
         timeZone: form.timeZone,
         preferredCurrency: form.preferredCurrency,
@@ -481,14 +541,73 @@ useEffect(() => {
 
               <div className="agency-field">
                 <label>Country *</label>
-                <select name="country" value={form.country} onChange={onChange}>
-                  {countryOptions.map((item) => (
-                    <option key={item} value={item}>
-                      {item}
+
+                <select
+                  name="country"
+                  value={form.country}
+                  onChange={onChange}
+                >
+                  <option value="">Select Country</option>
+
+                  {countries.map(country => (
+                    <option
+                      key={country.isoCode}
+                      value={country.isoCode}
+                    >
+                      {country.name}
                     </option>
                   ))}
                 </select>
               </div>
+              <div className="agency-field">
+                <label>Registered State *</label>
+
+                <select
+                  name="state"
+                  value={form.state}
+                  onChange={onChange}
+                >
+                  <option value="">Select State</option>
+
+                  {states.map(state => (
+                    <option
+                      key={state.isoCode}
+                      value={state.isoCode}
+                    >
+                      {state.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <div className="agency-field">
+                <label>Operating States *</label>
+
+                <Select
+                    isMulti
+                    options={states.map(state => ({
+                        value: state.name,
+                        label: state.name,
+                    }))}
+
+                    value={form.operatingStates.map(state => ({
+                        value: state,
+                        label: state,
+                    }))}
+
+                    onChange={(selected) =>
+                        setForm(prev => ({
+                            ...prev,
+                            operatingStates: selected
+                                ? selected.map(s => s.value)
+                                : [],
+                        }))
+                    }
+
+                    placeholder="Select operating states..."
+
+                    closeMenuOnSelect={false}
+                />
+            </div>
 
               <div className="agency-field agency-field--span-2">
                 <label>Mobile Numbers *</label>
@@ -589,12 +708,20 @@ useEffect(() => {
 
               <div className="agency-field">
                 <label>City *</label>
-                <select name="city" value={form.city} onChange={onChange}>
-                  <option value="">Select city</option>
-                  {cities.map((item) => (
-                    <option key={item} value={item}>
-                      {item}
-                    </option>
+                <select
+                  name="city"
+                  value={form.city}
+                  onChange={onChange}
+                >
+                  <option value="">Select City</option>
+
+                  {cities.map(city => (
+                      <option
+                          key={city.name}
+                          value={city.name}
+                      >
+                          {city.name}
+                      </option>
                   ))}
                 </select>
               </div>

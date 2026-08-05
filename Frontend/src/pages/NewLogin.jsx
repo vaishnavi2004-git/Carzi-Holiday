@@ -185,7 +185,7 @@ function NewLogin() {
       const redirectPath = ["agency", "travelagency", "travel_agency"].includes(
         role
       )
-        ? "/agency-dashboard"
+        ? "/agency/dashboard"
         : from;
 
       addNotification("Login successful!", "success");

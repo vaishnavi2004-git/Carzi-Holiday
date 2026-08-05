@@ -38,8 +38,9 @@ import Holidaybookpage from "./components/Holidaybookpage";
 import AgencyRegister from "./pages/AgencyRegister";
 import AgencyLogin from "./pages/AgencyLogin";
 import AgencyVerifyPhone from "./pages/AgencyVerifyPhone";
-import AgencyDashboard from "./pages/AgencyDashboard";
+import AgencyDashboard from "./components/agency/AgencyDashboard";
 import AgencyVerifyEmail from "./pages/AgencyVerifyEmail";
+import AgencyHolidayPackages from "./components/agency/AgencyHolidayPackages";
 
 
 // ✅ Language Selector
@@ -194,6 +195,10 @@ function App() {
             <Route path="/agency-login" element={<AgencyLogin />} />
             <Route path="/agency-verify-phone" element={<AgencyVerifyPhone />} />
             <Route path="/agency-dashboard" element={<AgencyDashboard />} />
+            <Route
+              path="/agency-packages"
+              element={<AgencyHolidayPackages />}
+            />
             <Route
                 path="/agency-verify-email"
                 element={<AgencyVerifyEmail />}

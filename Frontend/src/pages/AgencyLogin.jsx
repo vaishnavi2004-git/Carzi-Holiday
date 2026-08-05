@@ -27,7 +27,7 @@ export default function AgencyLogin() {
         return;
       }
 
-      navigate("/agency-dashboard");
+      navigate("/agency/dashboard");
     } catch (err) {
       setError(err.message || "Login failed.");
     } finally {

@@ -1,0 +1,378 @@
+{
+  "name": "Karnataka",
+  "keywords": [
+    "Bangalore",
+    "Coorg",
+    "Mysore",
+    "Ooty",
+    "Wayanad"
+  ],
+  "bgImage": "",
+  "packages": [
+    {
+      "name": "Arrival at Bangalore \u2022 Coorg Small Break Holiday",
+      "duration": "3 Nights 4 Days",
+      "kmLimit": "300 km per day",
+      "bgImage": "https://unsplash.com/photos/a-bridge-over-a-forest-QbkWm6TXyXc",
+      "itinerary": [
+        {
+          "day": "Day 01: Arrive at Bangalore Airport \u2192 Coorg",
+          "details": "On arrival at Bangalore airport, meet and greet with our representative and transfer by road, to Coorg (Approximately 5 hours\u2019 drive). On arrival check in at the hotel. Day at Leisure. You may enjoy on route natural beauty of Bangalore \u2013 Mysore-Coorg Road. Overnight stay in Coorg.",
+          "image": "https://images.unsplash.com/photo-1634874634941-78abc0a00298?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 02: Coorg Sightseeing",
+          "details": "Today, we will proceed for a full-day excursion to Madikeri, famously known as the \u2018Scotland of India.\u2019 The tour includes visits to the Dubare Elephant Camp and the Tibetan Monastery, along with an exploration of the scenic Abbey Falls. Enjoy the evening at leisure followed by an overnight stay at the hotel.",
+          "image": "https://images.unsplash.com/photo-1695339060174-7bdca449f485?q=80&w=940&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 03 : Coorg Sightseeing",
+          "details": "Today, we will proceed for a local sightseeing tour covering key attractions such as Sri Bhagandeshwara Temple, Raja\u2019s Seat, the sacred Cauvery River, Raja\u2019s Tomb, and the scenic Brahmagiri Hills, among others. Later back to hotel for Overnight stay.",
+          "image": "https://plus.unsplash.com/premium_photo-1661955494685-3e49300391a2?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 04 : Departure",
+          "details": "In the morning check out from hotel and drive to Bangalore airport / Rail station which will take approximately 5 to 6 hours for homeward journey. Tour End.",
+          "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        }
+      ],
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ],
+      "arrivalPoint": "Bangalore",
+      "displayName": "Coorg Small Break Holiday"
+    },
+    {
+      "name": "Arrival at Bangalore \u2022 Coorg With Wayanad Holiday",
+      "duration": "6 Nights 7 Days",
+      "kmLimit": "300 km per day",
+      "bgImage": "https://images.unsplash.com/photo-1723709431768-d749b0d814b9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "itinerary": [
+        {
+          "day": "Day 01: Arrive at Bangalore Airport \u2192 Coorg",
+          "details": "On arrival at Bangalore airport, meet and greet with our representative and transfer by road, to Coorg (Approximately 5 hours\u2019 drive). On arrival check in at the hotel. Day at Leisure. You may enjoy on route natural beauty of Bangalore \u2013 Mysore-Coorg Road. Overnight stay in Coorg.",
+          "image": "https://images.unsplash.com/photo-1662281208885-15822c6fd794?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 02: Coorg Sightseeing",
+          "details": "Today, we will proceed for a full-day excursion to Madikeri, famously known as the \u2018Scotland of India.\u2019 The tour includes visits to the Dubare Elephant Camp and the Tibetan Monastery, along with an exploration of the scenic Abbey Falls. Enjoy the evening at leisure followed by an overnight stay at the hotel.",
+          "image": "https://images.unsplash.com/photo-1599922760936-e840fa373d8d?q=80&w=1278&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 03 : Coorg Sightseeing",
+          "details": "Today, we will proceed for a local sightseeing tour covering key attractions such as Sri Bhagandeshwara Temple, Raja\u2019s Seat, the sacred Cauvery River, Raja\u2019s Tomb, and the scenic Brahmagiri Hills, among others. Later back to hotel for Overnight stay.",
+          "image": "https://images.unsplash.com/photo-1646238397157-c9268fc7a3e9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 04 : Coorg \u2192 Wayanad",
+          "details": "In the morning, In the morning, check out from hotel and drive to Wayanad (approximately 3 hours\u2019 drive). Once arrive in Wayanad, proceed for local sightseeing of Banasura Sagar Dam. Banasura Sagar dam across the Karamanathodu River, a tributary of River Kabini, in Kalpetta, is considered to be the largest earth dam in India and the second largest in Asia. The dam is ideally placed in the foothills of Banasura hills, which got its name from 'Banasura', the son of King Mahabali, the famous ruler of Kerala. It is said that 'Banasura' undertook severe penance on the top of the hills. Banasura hill is the third largest peak in the Western Ghats. Later we will go to explore the beauty of Chembra Peak. If you are an admirer of soothing natural beauty and if you love to have an adventure trip, then Chembra Peak in Wayanad, will be a perfect stop for you. Eight kilometer south of Kalpetta, near to the town of Meppady, lays the highest peak in Wayanad, the Chembra Peak (2,100 m). Chembra peak adjoins Nilgiri hills in Tamil Nadu and Vallarimala in Kozhikode. From the town of Meppady you can reach the peak through walking. Later back to hotel for overnight stay.",
+          "image": "https://images.unsplash.com/photo-1679236312977-4d59b8e74008?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 05 :  Wayanad",
+          "details": "Today we will go for full day sightseeing of Wayanad.  First we will go to explore the Kuruva Dweep Island. Kuruva Island is a protected river delta, comprising a cluster of islands over the middle of Kabini River in Wayanad. Spread over 950 acres of land, Kuruva Island is densely populated with rich flora and fauna. The geographical peculiarity of this island makes this place evergreen with a serene ambience. Later we will visit to Pookode Lake. The beautiful freshwater lake in Wayanad, Pookode Lake lays 15 kilometre away from Kalpetta. Nestled between evergreen forest and Western Ghats, the lake is spread over 13 acre and is 40 m deep. This is one of the most preferred tourist destinations in Wayanad.While reaching at this gorgeous lake, you will be experiencing a calm and peaceful environment for tourist. Wayanad Wildlife Sanctuary (Muthanga): Located around 16 km from Sulthan Bathery, this dense reserve is part of the Nilgiri Biosphere Reserve and is known for its elephants, tigers, and birdlife. It is also home to various species of deer, monkeys, birds, butterflies and insects. The forests, be it deciduous or semi-evergreen, provide them with much-needed green cover. It is also where you can occasionally sight tigers. A drive along the road to Muthanga provides a chance to catch these animals in their natural habitat. Soochipara Falls: A stunning 3-tiered waterfall (also known as Sentinel Rock) falling from a height of 650 feet, located near Meppadi. Meenmutty Waterfalls: A more secluded 3-tiered cascade that requires a 1 to 2 km jungle trek to reach. Later back to hotel for overnight stay.",
+          "image": "https://images.unsplash.com/photo-1571140727018-13d6da5a305d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 06 : Departure",
+          "details": "In the morning check out from hotel and drive to Kozhikode airport / Rail station (Approximately 90 minutes ) for homeward journey. Tour End. Thank You.",
+          "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        }
+      ],
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ],
+      "arrivalPoint": "Bangalore",
+      "displayName": "Coorg With Wayanad Holiday"
+    },
+    {
+      "name": "Arrival at Bangalore \u2022 Coorg - Ooty With Mysore Holiday",
+      "duration": "07 Nights 08 Days",
+      "kmLimit": "300 km per day",
+      "bgImage": "https://images.unsplash.com/photo-1659126574791-13313aa424bd?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "itinerary": [
+        {
+          "day": "Day 01: Arrive at Bangalore Airport \u2192 Coorg",
+          "details": "On arrival at Bangalore airport, meet and greet with our representative and transfer by road, to Coorg (5 hrs Approximately). On arrival check in at the hotel. Day at Leisure. You may enjoy on route natural beauty of Bangalore \u2013 Mysore-Coorg Road.",
+          "image": "https://images.unsplash.com/photo-1708539692227-7b84becc7b4e?q=80&w=627&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 02: Coorg Sightseeing",
+          "details": "After breakfast proceed for full day excursion to Madikeri, known as Scotland of India. visit Dubare Elephant Camps., Tebetan Monistry. Return to Coorg, en route visiting Abbey Falls (8 kms). Spend the evening at leisure & stay overnight at hotel.",
+          "image": "https://images.unsplash.com/photo-1655128629694-3f94cc94b544?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 03 : Coorg Sightseeing",
+          "details": "After breakfast, proceed for local sightseeing which includes Sri Bhagandeshwara Temple, Raja\u2019s Seat,Cauveri River,Raja\u2019s Tomb,Bramhagiri Hills etc. Later back to home. Overnight stay in Coorg.",
+          "image": "https://images.unsplash.com/photo-1704079347678-49250723fa6f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 04 : Coorg \u2192  Mysore",
+          "details": "In the morning, check out from hotel and then drive to Mysore (approximately 3 hours\u2019 drive) which is also known as City of Palaces.  On arrival, check in the hotel and freshen up. After refreshment, you can begin your tour by visiting - Mysore Palace, Zoo & Chamundi Hill. Enjoy sound and light show in Brindavan Garden and also visit Krishnarajasagar Dam.On arrival check in at the hotel. Overnight stay in Mysore.",
+          "image": "https://images.unsplash.com/photo-1679236312977-4d59b8e74008?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 05 : Mysore  \u2192 Ooty",
+          "details": "In the morning, check out from hotel . We will take you to the Ooty. Ooty is famous for its beautiful scenery, including sprawling tea estates, verdant hills, serene lakes, and waterfalls. It is a popular destination for its Nilgiri Mountain Railway, botanical gardens, and for its role as a historic summer resort for the British, earning it the nickname \"Switzerland of India\" or \"Queen of Hill Stations\". On arrival, check into hotel. Relax in the hotel or go for walk on the beautiful Ooty lake.  Overnight stay in Ooty.",
+          "image": "https://images.unsplash.com/photo-1660918738010-295b09857f93?q=80&w=702&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 06 : Ooty",
+          "details": "In the morning, after having breakfast visit botanical Garden, where you can observe variant species of shrubs and trees. Visit serene places like Lotus Pond, Doda Betta and Kondanadus View Point. enjoy the day leisure by shopping. Overnight stay at Ooty.",
+          "image": "https://plus.unsplash.com/premium_photo-1677756430603-f081a25b0aa7?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        },
+        {
+          "day": "Day 07 : Ooty",
+          "details": "After breakfast, you can visit, Cascading waterfalls such as Klahoti waterfalls and Catherine waterfalls. In evening you can visit Government Museum and Lalith Kala Academy. Overnight stay in Ooty.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-coorg-ooty-with-mysore-holiday/day7.jpg"
+        },
+        {
+          "day": "Day 08 : Departure",
+          "details": "In the morning check out from hotel and drive to Bangalore airport / Rail station (Approximately 5 to 6 hours\u2019 drive) for homeward journey. Tour End. Thank You.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-coorg-ooty-with-mysore-holiday/day8.jpg"
+        }
+      ],
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ],
+      "arrivalPoint": "Bangalore",
+      "displayName": "Coorg - Ooty With Mysore Holiday"
+    },
+    {
+      "name": "Arrival at Bangalore \u2022 Coorg With Mysore Holiday",
+      "duration": "4 Nights 5 Days",
+      "kmLimit": "300 km per day",
+      "bgImage": "/holiday-images/karnataka/arrival-at-bangalore-coorg-with-mysore-holiday/cover.jpg",
+      "itinerary": [
+        {
+          "day": "Day 01: Arrive at Bangalore Airport \u2192 Coorg",
+          "details": "On arrival at Bangalore airport, meet and greet with our representative and transfer by road, to Coorg (Approximately 5 hours\u2019 drive). On arrival check in at the hotel. Day at Leisure. You may enjoy on route natural beauty of Bangalore \u2013 Mysore-Coorg Road. Overnight stay in Coorg.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-coorg-with-mysore-holiday/day1.jpg"
+        },
+        {
+          "day": "Day 02: Coorg Sightseeing",
+          "details": "Today, we will proceed for a full-day excursion to Madikeri, famously known as the \u2018Scotland of India.\u2019 The tour includes visits to the Dubare Elephant Camp and the Tibetan Monastery, along with an exploration of the scenic Abbey Falls. Enjoy the evening at leisure followed by an overnight stay at the hotel.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-coorg-with-mysore-holiday/day2.jpg"
+        },
+        {
+          "day": "Day 03 : Coorg Sightseeing",
+          "details": "Today, we will proceed for a local sightseeing tour covering key attractions such as Sri Bhagandeshwara Temple, Raja\u2019s Seat, the sacred Cauvery River, Raja\u2019s Tomb, and the scenic Brahmagiri Hills, among others. Later back to hotel for Overnight stay.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-coorg-with-mysore-holiday/day3.jpg"
+        },
+        {
+          "day": "Day 04 : Coorg \u2192 Mysore",
+          "details": "In the morning, check out from the hotel and proceed to Mysore, famously known as the \u2018City of Palaces.\u2019 Upon arrival, check in to the hotel and freshen up. After refreshment, you can begin your tour by visiting - Mysore Palace, Zoo & Chamundi Hill etc. Enjoy sound and light show in Brindavan Garden and also visit Krishnarajasagar Dam, Karanji Lake etc. Overnight stay at Coorg Hotel.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-coorg-with-mysore-holiday/day4.jpg"
+        },
+        {
+          "day": "Day 05 : Departure",
+          "details": "In the morning check out from hotel and drive to Bangalore airport / Rail station for homeward journey. Tour End.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-coorg-with-mysore-holiday/day5.jpg"
+        }
+      ],
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ],
+      "arrivalPoint": "Bangalore",
+      "displayName": "Coorg With Mysore Holiday"
+    },
+    {
+      "name": "Arrival at Bangalore \u2022 Ooty - Coonoor - Wayanad Delights",
+      "duration": "5 Nights 6 Days",
+      "kmLimit": "300 km per day",
+      "bgImage": "/holiday-images/karnataka/arrival-at-bangalore-ooty-coonoor-wayanad-delights/cover.jpg",
+      "itinerary": [
+        {
+          "day": "Day 01: Arrive at Bangalore Airport \u2192 Ooty",
+          "details": "On arrival at Airport, transfer by road to Ooty which takes approximately 270 km. / 5 to 6 hours drive to reach. Relax at hotel in Ooty. Overnight stay in Ooty.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-ooty-coonoor-wayanad-delights/day1.jpg"
+        },
+        {
+          "day": "Day 02: Ooty",
+          "details": "In the morning, after having breakfast visit botanical Garden, where you can observe variant species of shrubs and trees. Visit serene places like Lotus Pond, Doda Betta and Kondanadus View Point. enjoy the day leisure by shopping. Overnight stay at Ooty.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-ooty-coonoor-wayanad-delights/day2.jpg"
+        },
+        {
+          "day": "Day 03 : Ooty \u2192 Coonoor \u2192 Ooty",
+          "details": "After breakfast, you can visit, cascading waterfalls such as Klahoti waterfalls and Catherine waterfalls.  You sightseeing also include visit to Sim\u2019s Park, Law\u2019s Water Falls, Dolphin\u2019s Nose, Highfield Tea Factory, Lambs Rock and enjoy Toy Train experience from Coonoor To Ooty and experience the beauty of nature. In evening you can visit Government Museum and Lalith Kale Academy. Back to hotel for overnight stay in Ooty.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-ooty-coonoor-wayanad-delights/day3.jpg"
+        },
+        {
+          "day": "Day 04 : Ooty \u2192 Wayanad",
+          "details": "In the morning, In the morning, check out from hotel and drive to Wayanad (approximately 3 hours\u2019 drive). Once arrive in Wayanad, proceed for local sightseeing of Banasura Sagar Dam. Banasura Sagar dam across the Karamanathodu River, a tributary of River Kabini, in Kalpetta, is considered to be the largest earth dam in India and the second largest in Asia. The dam is ideally placed in the foothills of Banasura hills, which got its name from 'Banasura', the son of King Mahabali, the famous ruler of Kerala. It is said that 'Banasura' undertook severe penance on the top of the hills. Banasura hill is the third largest peak in the Western Ghats. Later we will go to explore the beauty of Chembra Peak. If you are an admirer of soothing natural beauty and if you love to have an adventure trip, then Chembra Peak in Wayanad, will be a perfect stop for you. Eight kilometer south of Kalpetta, near to the town of Meppady, lays the highest peak in Wayanad, the Chembra Peak (2,100 m). Chembra peak adjoins Nilgiri hills in Tamil Nadu and Vallarimala in Kozhikode. From the town of Meppady you can reach the peak through walking. Later back to hotel for overnight stay.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-ooty-coonoor-wayanad-delights/day4.jpg"
+        },
+        {
+          "day": "Day 05 :  Wayanad",
+          "details": "Today we will go for full day sightseeing of Wayanad.  First we will go to explore the Kuruva Dweep Island. Kuruva Island is a protected river delta, comprising a cluster of islands over the middle of Kabini River in Wayanad. Spread over 950 acres of land, Kuruva Island is densely populated with rich flora and fauna. The geographical peculiarity of this island makes this place evergreen with a serene ambience. Later we will visit to Pookode Lake. The beautiful freshwater lake in Wayanad, Pookode Lake lays 15 kilometre away from Kalpetta. Nestled between evergreen forest and Western Ghats, the lake is spread over 13 acre and is 40 m deep. This is one of the most preferred tourist destinations in Wayanad.While reaching at this gorgeous lake, you will be experiencing a calm and peaceful environment for tourist. Wayanad Wildlife Sanctuary (Muthanga): Located around 16 km from Sulthan Bathery, this dense reserve is part of the Nilgiri Biosphere Reserve and is known for its elephants, tigers, and birdlife. It is also home to various species of deer, monkeys, birds, butterflies and insects. The forests, be it deciduous or semi-evergreen, provide them with much-needed green cover. It is also where you can occasionally sight tigers. A drive along the road to Muthanga provides a chance to catch these animals in their natural habitat. Soochipara Falls: A stunning 3-tiered waterfall (also known as Sentinel Rock) falling from a height of 650 feet, located near Meppadi. Meenmutty Waterfalls: A more secluded 3-tiered cascade that requires a 1 to 2 km jungle trek to reach. Later back to hotel for overnight stay.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-ooty-coonoor-wayanad-delights/day5.jpg"
+        },
+        {
+          "day": "Day 06 : Departure",
+          "details": "In the morning check out from hotel and drive to Kozhikode airport / Rail station (Approximately 90 minutes ) for homeward journey. Tour End. Thank You.",
+          "image": "/holiday-images/karnataka/arrival-at-bangalore-ooty-coonoor-wayanad-delights/day6.jpg"
+        }
+      ],
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ],
+      "arrivalPoint": "Bangalore",
+      "displayName": "Ooty - Coonoor - Wayanad Delights"
+    }
+  ]
+}

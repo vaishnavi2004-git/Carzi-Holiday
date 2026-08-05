@@ -434,12 +434,24 @@ export const registerAgency = async (req, res, next) => {
     const password = body.password || "";
 
     const natureOfBusiness = body.natureOfBusiness || "Travel Agency";
-    const country = body.country || "India";
+    const country = body.country;
+    const countryCode = body.countryCode;
+
+    const state = body.state;
+    const stateCode = body.stateCode;
+    let operatingStates = [];
+
+    try {
+      operatingStates = JSON.parse(body.operatingStates || "[]");
+    } catch {
+      operatingStates = [];
+    }
+
+    const city = body.city;
     const primaryMobile = body.primaryMobile || phone;
     const secondaryMobile = body.secondaryMobile || "";
     const businessType = body.businessType || "";
     const fax = body.fax || "";
-    const city = body.city || "";
     const hearAboutUs = body.hearAboutUs || "Google";
     const timeZone = body.timeZone || "Asia/Kolkata";
     const preferredCurrency = body.preferredCurrency || "INR";
@@ -543,7 +555,7 @@ export const registerAgency = async (req, res, next) => {
       uid: authUser.uid,
       role: "agency",
       type: "agency",
-      status: "pending_verification",
+      status: "pending_email_verification",
       registrationCompleted: true,
       emailVerified: false,
       phoneVerified: false,
@@ -554,11 +566,13 @@ export const registerAgency = async (req, res, next) => {
       phone,
       natureOfBusiness,
       country,
+      state,
+      city,
+      operatingStates,
       primaryMobile,
       secondaryMobile,
       businessType,
       fax,
-      city,
       hearAboutUs,
       timeZone,
       preferredCurrency,
@@ -600,13 +614,17 @@ export const registerAgency = async (req, res, next) => {
         uid: authUser.uid,
         role: "agency",
         type: "agency",
-        status: "pending_verification",
+        status: "pending_email_verification",
         email: officeEmail,
         displayName: agencyName || ownerName,
         phoneNumber: primaryMobile,
         agencyName,
         firstName,
         lastName,
+        country,
+        state,
+        city,
+        operatingStates,
         emailVerified: false,
         phoneVerified: false,
         createdAt: FieldValue.serverTimestamp(),
@@ -642,6 +660,44 @@ export const registerAgency = async (req, res, next) => {
     console.log("✅ Verification email sent");
 
     console.log("========== REGISTRATION COMPLETED ==========");
+    await sendEmailThroughBackend({
+      to: officeEmail,
+      template: "agencyRegistrationSuccess",
+      data: {
+          agencyName,
+          ownerName,
+          officeEmail,
+          primaryMobile,
+          businessType,
+          natureOfBusiness,
+          country,
+          state,
+          city,
+          address,
+          website,
+          registrationDate: new Date().toLocaleString("en-IN"),
+      },
+    });
+
+    await sendEmailThroughBackend({
+      to: process.env.ADMIN_EMAIL,
+      template: "adminAgencyRegistration",
+      data: {
+          agencyName,
+          ownerName,
+          officeEmail,
+          primaryMobile,
+          businessType,
+          natureOfBusiness,
+          country,
+          state,
+          city,
+          address,
+          website,
+          pincode,
+          registrationDate: new Date().toLocaleString("en-IN"),
+      },
+    });
 
     return res.status(201).json({
       success: true,
@@ -734,11 +790,32 @@ export const loginUser = async (req, res, next) => {
       });
     }
 
-    if (["driver", "agency"].includes(storedRole) && !["active", "approved", "verified"].includes(status)) {
+    // Driver still needs approval
+    if (
+      storedRole === "driver" &&
+      !["active", "approved", "verified"].includes(status)
+    ) {
       return res.status(403).json({
         success: false,
-        message: `This ${storedRole} account is awaiting approval`,
+        message: "Driver account is awaiting approval",
       });
+    }
+
+    // Agency only needs verification
+    if (storedRole === "agency") {
+      if (!emailVerified) {
+        return res.status(403).json({
+          success: false,
+          message: "Please verify your email address.",
+        });
+      }
+
+      if (status !== "active") {
+        return res.status(403).json({
+          success: false,
+          message: "Please complete phone verification.",
+        });
+      }
     }
 
     const displayName =

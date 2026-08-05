@@ -1,5 +1,9 @@
 import nodemailer from "nodemailer";
 import dotenv from "dotenv";
+import {
+    agencyRegistrationSuccessTemplate,
+    adminAgencyRegistrationTemplate,
+} from "./agencyEmailTemplates.js";
 
 dotenv.config();
 
@@ -372,6 +376,16 @@ else if (template === "emailVerification") {
 
     </div>
   `;
+}else if (template === "agencyRegistrationSuccess") {
+  emailSubject = "Welcome to Cab Route - Agency Registration Successful";
+
+  emailHtml = agencyRegistrationSuccessTemplate(data);
+
+}else if (template === "adminAgencyRegistration") {
+  emailSubject = `New Agency Registered - ${data.agencyName}`;
+
+  emailHtml = adminAgencyRegistrationTemplate(data);
+
 }
   const mailOptions = {
     from: process.env.EMAIL_FROM || "carworkpune@gmail.com",

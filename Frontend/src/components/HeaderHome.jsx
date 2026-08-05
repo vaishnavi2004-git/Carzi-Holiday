@@ -89,7 +89,7 @@ const HeaderHome = () => {
       case "agency":
       case "travelagency":
       case "travel_agency":
-        return "/agency-dashboard";
+        return "/agency/dashboard";
       default:
         return "/user-dashboard"; // Changed to user dashboard for regular users
     }

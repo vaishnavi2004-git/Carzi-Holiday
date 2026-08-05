@@ -6,83 +6,9 @@ import {
 } from "../utils/holidayPackages";
 import vehicles from "../vehicles.json";
 import { getAuth, onAuthStateChanged } from "firebase/auth";
-import { X, ChevronDown } from "lucide-react";
+import ItineraryModal from "../components/ItineraryModal";
+import HolidayPackageTable from "../components/HolidayPackageTable";
 
-function ItineraryModal({ open, onClose, pkg, showAll, setShowAll }) {
-  if (!open || !pkg) return null;
-
-  const itinerary = Array.isArray(pkg.itinerary) ? pkg.itinerary : [];
-  const formattedItems =
-    itinerary.length && typeof itinerary[0] === "object"
-      ? itinerary
-      : itinerary.map((day) => ({ day, details: "" }));
-  const visibleItems = showAll ? formattedItems : formattedItems.slice(0, 2);
-
-  return (
-    <div className="fixed inset-0 bg-black/40 z-50 flex items-center justify-center px-4">
-      <div className="bg-white rounded-xl shadow-2xl w-full max-w-4xl p-6 relative border border-gray-100">
-        <button
-          type="button"
-          onClick={() => { setShowAll(false); onClose(); }}
-          aria-label="Close"
-          className="absolute top-4 right-4 text-gray-400 hover:text-gray-600 transition-colors"
-        >
-          <X className="w-5 h-5" />
-        </button>
-        <h2 className="text-sm font-semibold text-gray-800 mb-1">{pkg.name}</h2>
-        <p className="text-xs text-gray-400 mb-4 pb-3 border-b border-gray-100">Itinerary</p>
-        <div className="max-h-[55vh] overflow-y-auto space-y-3 pr-1">
-          {visibleItems.map((item, idx) => (
-            <div key={idx} className="flex gap-3">
-              <span className="flex-shrink-0 w-5 h-5 rounded-full bg-orange-500 text-white font-semibold text-[10px] flex items-center justify-center mt-0.5">
-                {idx + 1}
-              </span>
-
-              <div className="flex-1">
-                <p className="font-medium text-gray-700 text-sm">
-                  {item.day}
-                </p>
-
-                {item.images?.length > 0 && (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3 mb-3">
-                    {item.images.map((img, index) => (
-                      <img
-                        key={index}
-                        src={img}
-                        alt={`${item.day}-${index}`}
-                        className="w-full h-52 object-cover rounded-lg border shadow-sm"
-                      />
-                    ))}
-                  </div>
-                )}
-
-                {Array.isArray(item.details) ? (
-                  <ul className="list-disc pl-5 space-y-2 text-gray-600 text-sm leading-6">
-                    {item.details.map((point, index) => (
-                      <li key={index}>{point}</li>
-                    ))}
-                  </ul>
-                ) : (
-                  <p className="text-gray-500 text-sm leading-6 whitespace-pre-line">
-                    {item.details}
-                  </p>
-                )}
-              </div>
-            </div>
-          ))}
-          {!showAll && formattedItems.length > 2 && (
-            <button
-              className="flex items-center gap-1 text-xs text-orange-500 hover:text-orange-700 font-medium mt-1"
-              onClick={() => setShowAll(true)}
-            >
-              Show all days <ChevronDown className="w-3.5 h-3.5" />
-            </button>
-          )}
-        </div>
-      </div>
-    </div>
-  );
-}
 
 export default function CarForHolidayPage() {
   const location = useLocation();
@@ -256,203 +182,21 @@ export default function CarForHolidayPage() {
           </div>
 
           {/* ── DESKTOP TABLE ── */}
-          <div
-            className="pkg-table w-full bg-white rounded-2xl overflow-hidden"
-            style={{
-              border: "1px solid #fed7aa",
-              boxShadow:
-                "0 1px 3px rgba(249,115,22,0.08), 0 4px 24px rgba(249,115,22,0.07), 0 0 0 1px rgba(249,115,22,0.04)",
-            }}
-          >
-            <table className="w-full border-collapse" style={{ tableLayout: "auto" }}>
-              <thead>
-                <tr style={{ background: "linear-gradient(90deg, #f97316 0%, #ea580c 100%)" }}>
-                  <th className="px-5 py-3.5 text-left text-white font-semibold text-sm border-r border-white/20 whitespace-nowrap">
-                    Package Details
-                  </th>
-                  {vehicles.map((veh, idx) => (
-                    <th
-                      key={idx}
-                      className="px-3 py-3.5 text-center text-white font-semibold text-sm border-r border-white/20"
-                    >
-                      {veh.name || veh}
-                    </th>
-                  ))}
-                  <th className="px-3 py-3.5 text-center text-white font-semibold text-sm whitespace-nowrap">
-                    Guests
-                  </th>
-                </tr>
-              </thead>
+          <HolidayPackageTable
+              mode="customer"
+              packages={selectedState.packages}
+              guestCounts={guestCounts}
+              updateGuestCount={updateGuestCount}
+              handleBook={handleBook}
+              setModalPkg={setModalPkg}
+              setShowAllModalDays={setShowAllModalDays}
+              showTooltip={showTooltip}
+              hideTooltip={hideTooltip}
+          />
 
-              <tbody>
-                {selectedState.packages.map((pkg, i) => (
-                  <tr
-                    key={i}
-                    className="hover:bg-orange-50/60 transition-colors"
-                    style={{
-                      background: i % 2 === 0 ? "#ffffff" : "#fffbf7",
-                      borderBottom: "1px solid #fde8d0",
-                    }}
-                  >
-                    {/* Package Info */}
-                    <td className="px-5 py-4 align-middle" style={{ borderRight: "1px solid #fde8d0" }}>
-                      <p className="font-semibold text-gray-800 text-sm leading-snug">{pkg.name}</p>
-                      <p className="text-gray-400 text-xs mt-0.5">{pkg.duration}</p>
-                      <button
-                        className="text-xs text-orange-500 hover:text-orange-700 underline underline-offset-2 mt-1.5 block transition-colors"
-                        onClick={() => { setModalPkg(pkg); setShowAllModalDays(false); }}
-                      >
-                        View Itinerary
-                      </button>
-                      <span
-                        className="inline-block mt-2 text-[11px] bg-orange-50 text-orange-500 border border-orange-200 rounded-md px-2 py-0.5 cursor-default font-medium"
-                        onMouseEnter={(e) => showTooltip(e, `Km Limit: ${pkg.kmLimit}`)}
-                        onMouseLeave={hideTooltip}
-                      >
-                        📍 Km Limit
-                      </span>
-                    </td>
-
-                    {/* Per-vehicle: price + small Book button */}
-                    {vehicles.map((veh, vIdx) => {
-                      const rateObj = pkg.rates?.find((r) => r.vehicle === (veh.name || veh));
-                      return (
-                        <td
-                          key={vIdx}
-                          className="px-2 py-3 text-center align-middle"
-                          style={{ borderRight: "1px solid #fde8d0" }}
-                        >
-                          {rateObj ? (
-                            <div className="flex flex-col items-center gap-1.5">
-                              <span className="font-semibold text-sm text-gray-700">
-                                ₹{rateObj.price.toLocaleString()}
-                              </span>
-                              <button
-                                onClick={() => handleBook(pkg, veh, vIdx, i)}
-                                className="text-[11px] px-2.5 py-1 rounded-md font-semibold bg-orange-500 hover:bg-orange-600 text-white shadow-sm hover:shadow-md transition-all whitespace-nowrap leading-tight"
-                              >
-                                Book
-                              </button>
-                            </div>
-                          ) : (
-                            <span className="text-gray-300 text-sm">—</span>
-                          )}
-                        </td>
-                      );
-                    })}
-
-                    {/* Guest Counter */}
-                    <td className="px-3 py-4 align-middle">
-                      <div className="flex items-center justify-center gap-2">
-                        <button
-                          onClick={() => updateGuestCount(i, -1)}
-                          className="w-6 h-6 rounded-md border border-orange-200 text-orange-400 hover:bg-orange-50 hover:border-orange-400 text-sm font-bold flex items-center justify-center transition-colors bg-white"
-                          aria-label="Decrease"
-                        >
-                          −
-                        </button>
-                        <span className="w-6 text-center text-sm font-medium text-gray-700">
-                          {guestCounts[i] || 1}
-                        </span>
-                        <button
-                          onClick={() => updateGuestCount(i, +1)}
-                          className="w-6 h-6 rounded-md border border-orange-200 text-orange-400 hover:bg-orange-50 hover:border-orange-400 text-sm font-bold flex items-center justify-center transition-colors bg-white"
-                          aria-label="Increase"
-                        >
-                          +
-                        </button>
-                      </div>
-                      {guestCounts[i] >= 10 && (
-                        <p className="text-[10px] text-red-400 text-center mt-1">Max 10</p>
-                      )}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
 
           {/* ── MOBILE CARDS ── */}
-          <div className="pkg-cards">
-            {selectedState.packages.map((pkg, i) => (
-              <div
-                key={i}
-                className="bg-white rounded-2xl overflow-hidden"
-                style={{
-                  border: "1px solid #fed7aa",
-                  boxShadow: "0 2px 12px rgba(249,115,22,0.09)",
-                }}
-              >
-                {/* Card header */}
-                <div
-                  className="px-4 py-3"
-                  style={{ borderBottom: "1px solid #fde8d0" }}
-                >
-                  <p className="font-semibold text-gray-800 text-sm">{pkg.name}</p>
-                  <p className="text-gray-400 text-xs mt-0.5">{pkg.duration}</p>
-                  <div className="flex items-center gap-3 mt-2">
-                    <button
-                      className="text-xs text-orange-500 hover:text-orange-700 underline underline-offset-2 transition-colors"
-                      onClick={() => { setModalPkg(pkg); setShowAllModalDays(false); }}
-                    >
-                      View Itinerary
-                    </button>
-                    <span className="text-[11px] bg-orange-50 text-orange-500 border border-orange-200 rounded-md px-2 py-0.5 font-medium">
-                      📍 {pkg.kmLimit}
-                    </span>
-                  </div>
-                </div>
-
-                {/* Vehicle rows */}
-                {vehicles.map((veh, vIdx) => {
-                  const rateObj = pkg.rates?.find((r) => r.vehicle === (veh.name || veh));
-                  if (!rateObj) return null;
-                  return (
-                    <div
-                      key={vIdx}
-                      className="flex items-center justify-between px-4 py-2.5"
-                      style={{ borderBottom: "1px solid #fde8d0" }}
-                    >
-                      <span className="text-xs font-medium text-gray-600">{veh.name || veh}</span>
-                      <div className="flex items-center gap-3">
-                        <span className="text-sm font-semibold text-gray-800">
-                          ₹{rateObj.price.toLocaleString()}
-                        </span>
-                        <button
-                          onClick={() => handleBook(pkg, veh, vIdx, i)}
-                          className="text-[11px] px-2.5 py-1 rounded-md font-semibold bg-orange-500 hover:bg-orange-600 text-white shadow-sm transition-all whitespace-nowrap"
-                        >
-                          Book
-                        </button>
-                      </div>
-                    </div>
-                  );
-                })}
-
-                {/* Guest counter */}
-                <div className="px-4 py-3 flex items-center justify-between">
-                  <span className="text-xs text-gray-500 font-medium">Guests</span>
-                  <div className="flex items-center gap-2">
-                    <button
-                      onClick={() => updateGuestCount(i, -1)}
-                      className="w-6 h-6 rounded-md border border-orange-200 text-orange-400 hover:bg-orange-50 text-sm font-bold flex items-center justify-center transition-colors bg-white"
-                    >
-                      −
-                    </button>
-                    <span className="w-6 text-center text-sm font-medium text-gray-700">
-                      {guestCounts[i] || 1}
-                    </span>
-                    <button
-                      onClick={() => updateGuestCount(i, +1)}
-                      className="w-6 h-6 rounded-md border border-orange-200 text-orange-400 hover:bg-orange-50 text-sm font-bold flex items-center justify-center transition-colors bg-white"
-                    >
-                      +
-                    </button>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
+          
 
           <p className="text-xs text-gray-400 mt-3 text-center">
             Prices are per trip inclusive of driver

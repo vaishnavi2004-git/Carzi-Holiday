@@ -11,7 +11,7 @@ import {
   ExclamationCircleIcon
 } from '@heroicons/react/24/outline';
 import { doc, onSnapshot } from 'firebase/firestore';
-import { db } from '../firebase';
+import { db } from '../config/firebase';
 import { getBookingStatus } from '../utils/bookingUtils';
 
 const BookingConfirmation = () => {

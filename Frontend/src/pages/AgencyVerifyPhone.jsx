@@ -22,9 +22,19 @@ export default function AgencyVerifyPhone() {
       try {
         if (!uid) return;
 
-        const data = await getAgencyProfile(uid);
-        setProfile(data);
+        const response = await fetch(
+          `http://localhost:5000/api/auth/agency/${uid}`
+        );
+
+        const data = await response.json();
+
+        if (!data.success) {
+          throw new Error(data.message);
+        }
+
+        setProfile(data.profile);
       } catch (err) {
+        console.error(err);
         setError("Unable to load agency profile.");
       }
     };

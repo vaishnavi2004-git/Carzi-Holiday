@@ -22,6 +22,7 @@ import {
   serverTimestamp,
 } from "firebase/firestore";
 import { auth, db } from "../config/firebase";
+import { getAgencyProfile as getAgencyProfileAPI } from "./agencyPackageService";
 
 let confirmationResultRef = null;
 let recaptchaVerifierRef = null;
@@ -584,25 +585,37 @@ export const loginAgency = async (officeEmail, password) => {
 };
 
 export const getAgencyProfile = async () => {
-  const currentUser = auth.currentUser;
-
-  if (!currentUser) {
-    throw new Error("No logged in user.");
-  }
-
-  const response = await fetch(
-    `http://localhost:5000/api/auth/agency/${currentUser.uid}`
-  );
-
-  const data = await response.json();
-
-  if (!response.ok) {
-    throw new Error(data.message);
-  }
-
-  return data.profile;
+  return await getAgencyProfileAPI();
 };
 
 export const logoutAgency = async () => {
   await signOut(auth);
+};
+const AUTH_API = "http://localhost:5000/api/auth";
+
+export const loginAgencyBackend = async (
+  officeEmail,
+  password
+) => {
+  const response = await fetch(`${AUTH_API}/login`, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      email: officeEmail,
+      password,
+      role: "agency",
+    }),
+  });
+
+  const data = await response.json();
+
+  if (!response.ok) {
+    throw new Error(data.message || "Login failed");
+  }
+
+  await signInWithCustomToken(auth, data.customToken);
+
+  return data.user;
 };
