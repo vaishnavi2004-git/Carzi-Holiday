@@ -34,31 +34,53 @@ export default function AgencyPackageCard({
 />
 
       <div className="p-8">
-
+      {pkg.arrivalPoint && (
+        <div className="mb-4">
+          <span className="inline-flex items-center rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-orange-700">
+            📍 From {pkg.arrivalPoint}
+          </span>
+        </div>
+      )}
        <h1 className="text-xl font-bold">
         {pkg.displayName || pkg.name}
       </h1>
 
-        <div className="flex gap-8 mt-4 text-gray-600">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
 
-          <span>🗓 {pkg.duration}</span>
+  <div className="bg-orange-50 rounded-xl p-4 text-center">
+    <div className="text-orange-600 text-xl">🗓</div>
+    <p className="text-xs text-gray-500 mt-1">Duration</p>
+    <p className="font-semibold">{pkg.duration}</p>
+  </div>
 
-          <span>🚗 {pkg.kmLimit}</span>
+  <div className="bg-orange-50 rounded-xl p-4 text-center">
+    <div className="text-orange-600 text-xl">🚗</div>
+    <p className="text-xs text-gray-500 mt-1">KM Limit</p>
+    <p className="font-semibold">{pkg.kmLimit}</p>
+  </div>
 
-          <span>
-            📍 {pkg.itinerary.length} Days
-          </span>
+  <div className="bg-orange-50 rounded-xl p-4 text-center">
+    <div className="text-orange-600 text-xl">📍</div>
+    <p className="text-xs text-gray-500 mt-1">Days</p>
+    <p className="font-semibold">
+      {pkg.itinerary.length}
+    </p>
+  </div>
 
-          <span>
-            🚙 {pkg.agencyData.vehicleRates.length} Vehicle Types
-          </span>
+  <div className="bg-orange-50 rounded-xl p-4 text-center">
+    <div className="text-orange-600 text-xl">🚙</div>
+    <p className="text-xs text-gray-500 mt-1">Vehicles</p>
+    <p className="font-semibold">
+      {pkg.agencyData.vehicleRates.length}
+    </p>
+  </div>
 
-        </div>
-
+</div>
+<div className="border-t border-gray-200 my-10"></div>
         <ItinerarySection
           itinerary={pkg.itinerary}
         />
-
+<div className="border-t border-gray-200 my-10"></div>
         <VehiclePricingSection
           rates={pkg.agencyData.vehicleRates}
           onVehicleChange={(vehicleIndex, value) =>

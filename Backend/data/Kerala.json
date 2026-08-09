@@ -3,33 +3,67 @@
   "keywords": [
     "kerala",
     "kochi",
-    "munnar"
+    "munnar",
+    "alleppey",
+    "kovalam",
+    "kanyakumari"
   ],
-  "bgImage": "https://www.authenticindiatours.com/app/uploads/2022/05/10-reasons-to-visit-Kerala-Kumarakom-Back-Waters-Boat-House-1400x550-c-default.jpg",
+  "bgImage": "",
   "packages": [
     {
-      "name": "Munnar Weekend Break",
-      "duration": "3 Days / 2 Nights",
+      "name": "From Kochi • Munnar Highlights",
+      "displayName": "Munnar Highlights",
+      "arrivalPoint": "Kochi Airport / Ernakulam Railway Station",
+      "duration": "3 Nights / 4 Days",
+      "bgImage": "https://images.unsplash.com/photo-1558013400-b724200f9c39?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "itinerary": [
         {
-          "day": "Day 01: Arrival @ Kochi – Transfer to Munnar",
-          "details": "On arrival at Kochi Airport/Railway Station, our representative will receive you and transfer you to Munnar (approx. 4–5 hours drive). On the way, enjoy the scenic beauty of Kerala's lush landscapes with cheerful streams, small waterfalls, tea plantations, and spice gardens.\n\nEn-route, visit:\n- Cheeyappara & Valara Waterfalls – cascading falls amidst thick forests.\n- Tea Plantations Viewpoints – capture breathtaking photos.\n\nOn reaching Munnar, check-in at the hotel. Rest of the day is at leisure. In the evening, take a stroll at Munnar town local market or enjoy the serene atmosphere. Overnight stay at Munnar."
+          "day": "Day 01: Kochi → Munnar",
+          "details": [
+            "Arrival at Kochi Airport / Ernakulam Railway Station and transfer to Munnar.",
+            "Approximate journey time from Kochi to Munnar is 4 hours.",
+            "On arrival in Munnar, check in to the hotel.",
+            "Munnar is a scenic hill station in Kerala's Western Ghats, surrounded by rolling hills and tea plantations.",
+            "Spend the rest of the day at leisure and enjoy the beautiful evening views around the hotel area.",
+            "Overnight stay in Munnar."
+          ]
         },
         {
           "day": "Day 02: Munnar Sightseeing",
-          "details": "After breakfast, proceed for a full-day sightseeing tour of Munnar. Explore the famous attractions:\n\n- Eravikulam National Park (Rajamalai) – home to the endangered Nilgiri Tahr, rolling hills, and tea estates.\n- Mattupetty Dam & Lake – famous for its storage masonry dam, speed boating, and lush surroundings.\n- Echo Point – a scenic place where your voice echoes back.\n- Kundala Lake – known for pedal boating and serene landscapes.\n- Tea Museum (TATA Tea Museum) – learn about the history and process of tea-making.\n\nIn the evening, return to the hotel and relax. Dinner & overnight stay at Munnar."
+          "details": [
+            "Proceed for local sightseeing after breakfast.",
+            "Visit Echo Point, known for its natural echo phenomenon and scenic surroundings.",
+            "Visit Mattupetty Dam and enjoy views of its reservoir, tea plantations and surrounding hills.",
+            "Explore Blossom Hydel Park near Munnar Town.",
+            "Visit the Tata Tea Museum / Kannan Devan Hills Plantation Tea Museum to learn about the history, cultivation and processing of tea in Kerala.",
+            "Visit Kundala Lake, where guests may enjoy pedal boating or rowing and scenic lake views.",
+            "Spend the rest of the day at leisure.",
+            "Overnight stay in Munnar."
+          ]
         },
         {
-          "day": "Day 03: Munnar – Kochi Departure",
-          "details": "After breakfast, check out from the hotel and drive back to Kochi. Depending on your departure time, enjoy sightseeing in Kochi.\n\n- Fort Kochi & St. Francis Church – one of the oldest European churches in India.\n- Chinese Fishing Nets – iconic view along the Fort Kochi beachside.\n- Mattancherry Palace (Dutch Palace) – famous for Kerala murals and history.\n- Jew Town & Synagogue – explore antique shops and heritage streets.\n\nLater transfer to Kochi Airport/Railway Station for onward journey. Tour ends."
+          "day": "Day 03: Munnar Sightseeing",
+          "details": [
+            "Proceed for sightseeing after breakfast.",
+            "Visit Rajamala and Eravikulam Wildlife Sanctuary, famous for the Nilgiri Tahr and surrounding tea gardens.",
+            "Explore the scenic hills and natural surroundings of Rajamala.",
+            "Visit Devikulam and enjoy the peaceful hill-station surroundings.",
+            "Visit Attukal and Dreamland Spice Park / waterfalls as included in the sightseeing itinerary.",
+            "Overnight stay in Munnar."
+          ]
+        },
+        {
+          "day": "Day 04: Munnar → Kochi Departure",
+          "details": [
+            "After breakfast, check out from the hotel.",
+            "Drive back to Kochi Airport / Ernakulam Railway Station.",
+            "Approximate travel time from Munnar to Kochi is 4 hours.",
+            "Tour ends with onward journey."
+          ]
         }
       ],
-      "kiloLimits": [
-        120,
-        60,
-        150
-      ],
-      "kmLimit": "300 km per day",
+      "kiloLimits": [],
+      "kmLimit": "300 km",
       "rates": [
         {
           "vehicle": "A/C Swift Dzire / Etios",
@@ -66,64 +100,365 @@
       ]
     },
     {
-      "name": "2 Nights Munnar + 1 Night Alleppey",
-      "duration": "4 Days / 3 Nights",
+      "name": "From Kochi • Munnar With Alleppey Holiday",
+      "displayName": "Munnar With Alleppey Holiday",
+      "arrivalPoint": "Kochi Airport / Ernakulam Railway Station",
+      "duration": "4 Nights / 5 Days",
+      "bgImage": "https://images.unsplash.com/photo-1582537683185-922141f18eaa?q=80&w=1076&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "itinerary": [
         {
-          "day": "Day 01: Arrival in Kochi",
-          "details": "Arrival in Kochi, sightseeing and local cuisine."
+          "day": "Day 01: Kochi → Munnar",
+          "details": [
+            "Arrival at Kochi Airport / Ernakulam Railway Station and transfer to Munnar.",
+            "Approximate journey time from Kochi to Munnar is 4 hours.",
+            "On arrival in Munnar, check in to the hotel.",
+            "Spend the rest of the day at leisure.",
+            "Enjoy the beautiful evening views around the hotel area.",
+            "Overnight stay in Munnar."
+          ]
         },
         {
-          "day": "Day 02: Munnar",
-          "details": "Explore the famous tea gardens of Munnar and visit Mattupetty Dam."
+          "day": "Day 02: Munnar Sightseeing",
+          "details": [
+            "Proceed for local sightseeing after breakfast.",
+            "Visit Echo Point and experience its natural echo phenomenon.",
+            "Visit Mattupetty Dam and enjoy views of the reservoir, tea plantations and surrounding hills.",
+            "Explore Blossom Hydel Park near Munnar Town.",
+            "Visit Tata Tea Museum / Kannan Devan Hills Plantation Tea Museum.",
+            "Visit Kundala Lake and enjoy scenic views with optional pedal boat or rowboat rides.",
+            "Spend the rest of the day at leisure.",
+            "Overnight stay in Munnar."
+          ]
         },
         {
-          "day": "Day 03: Thekkady & Alleppey",
-          "details": "Visit Periyar Wildlife Sanctuary, spice plantations and later proceed to Alleppey for an overnight houseboat stay."
+          "day": "Day 03: Munnar Sightseeing",
+          "details": [
+            "Proceed for sightseeing after breakfast.",
+            "Visit Rajamala and Eravikulam Wildlife Sanctuary, famous for the Nilgiri Tahr and tea gardens.",
+            "Explore the scenic surroundings of Rajamala.",
+            "Visit Devikulam.",
+            "Visit Attukal and Dreamland Spice Park / waterfalls as included in the itinerary.",
+            "Overnight stay in Munnar."
+          ]
         },
         {
-          "day": "Day 04: Departure",
-          "details": "Breakfast on the houseboat followed by departure to Kochi Airport/Railway Station."
+          "day": "Day 04: Munnar → Alleppey",
+          "details": [
+            "After breakfast, check out from the Munnar hotel.",
+            "Drive to Alleppey (Alappuzha), approximately 4 to 5 hours from Munnar.",
+            "Alleppey is known for its backwaters and traditional Kerala houseboats.",
+            "On arrival, check in to the hotel / houseboat.",
+            "Enjoy a houseboat ride and explore the scenic backwaters, surrounding nature and birdlife.",
+            "Optional activities mentioned in the itinerary include fishing during the river experience.",
+            "Visit / explore attractions such as Alappuzha Beach, Marari Beach, Ambalappuzha Sree Krishna Temple, Krishnapuram Palace, Alappuzha Lighthouse and Pathiramanal Island as time permits.",
+            "Overnight stay in the houseboat."
+          ]
+        },
+        {
+          "day": "Day 05: Alleppey → Kochi Departure",
+          "details": [
+            "After breakfast, check out from the hotel / houseboat.",
+            "Drive back to Kochi Airport / Ernakulam Railway Station.",
+            "Approximate travel time from Alleppey to Kochi is 2 hours.",
+            "Tour ends with onward journey."
+          ]
         }
       ],
-      "kiloLimits": [
-        120,
-        60,
-        150
-      ],
-      "kmLimit": "300 km per day",
+      "kiloLimits": [],
+      "kmLimit": "300 km",
       "rates": [
         {
           "vehicle": "A/C Swift Dzire / Etios",
-          "price": 14500
+          "price": 12600
         },
         {
           "vehicle": "Innova Crysta",
-          "price": 18500
+          "price": 16200
         },
         {
           "vehicle": "SUV(ertiga)",
-          "price": 16500
+          "price": 14500
         },
         {
           "vehicle": "A/C 12-Seater Tempo Traveler",
-          "price": 26000
+          "price": 22000
         },
         {
           "vehicle": "Force Urbania 13 seater van",
-          "price": 28000
+          "price": 24000
         },
         {
           "vehicle": "A/C 17-Seater Tempo Traveler",
-          "price": 32000
+          "price": 28000
         },
         {
           "vehicle": "A/C 25-Seater Tempo Traveler",
-          "price": 42000
+          "price": 36000
         },
         {
           "vehicle": "A/C 45-Seater Tempo Traveler",
-          "price": 66000
+          "price": 58000
+        }
+      ]
+    },
+    {
+      "name": "From Kochi • Kerala Highlight Holiday",
+      "displayName": "Kerala Highlight Holiday",
+      "arrivalPoint": "Kochi Airport",
+      "duration": "5 Nights / 6 Days",
+      "bgImage": "https://plus.unsplash.com/premium_photo-1697730314165-2cd71dc3a6a4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "itinerary": [
+        {
+          "day": "Day 01: Arrival at Kochi",
+          "details": [
+            "Arrival at Kochi Airport and transfer to the hotel.",
+            "Visit St. Francis Church, one of the oldest European churches in India.",
+            "Visit Santa Cruz Cathedral Basilica and explore its heritage interiors.",
+            "Explore Princess Street with its colonial-era buildings, galleries and cafes.",
+            "Visit Mattancherry Palace (Dutch Palace) and its historic murals.",
+            "Visit Paradesi Synagogue and explore Jew Town's antique shops, spice markets and curio stores.",
+            "Visit Cherai Beach.",
+            "Explore Kumbalangi Village and experience its backwater setting and local tourism activities.",
+            "See the iconic Chinese Fishing Nets, especially around sunset.",
+            "Enjoy an evening walk along Marine Drive.",
+            "Overnight stay in Kochi."
+          ]
+        },
+        {
+          "day": "Day 02: Kochi → Munnar",
+          "details": [
+            "Check out from the Kochi hotel in the morning.",
+            "Visit Fort Kochi before beginning the journey to Munnar.",
+            "Explore Fort Kochi's colonial architecture, Chinese Fishing Nets and cultural heritage.",
+            "Transfer to Munnar, approximately 4 hours from Kochi.",
+            "On arrival in Munnar, check in to the hotel.",
+            "Spend the rest of the day at leisure and enjoy the surrounding evening views.",
+            "Overnight stay in Munnar."
+          ]
+        },
+        {
+          "day": "Day 03: Munnar Sightseeing",
+          "details": [
+            "Proceed for local sightseeing after breakfast.",
+            "Visit Echo Point.",
+            "Visit Mattupetty Dam and enjoy its scenic reservoir and surrounding tea plantations.",
+            "Explore Blossom Hydel Park.",
+            "Visit Tata Tea Museum / Kannan Devan Hills Plantation Tea Museum.",
+            "Visit Kundala Lake and enjoy its scenic surroundings with optional boating.",
+            "Spend the rest of the day at leisure.",
+            "Overnight stay in Munnar."
+          ]
+        },
+        {
+          "day": "Day 04: Munnar Sightseeing",
+          "details": [
+            "Proceed for sightseeing after breakfast.",
+            "Visit Rajamala and Eravikulam Wildlife Sanctuary, known for the Nilgiri Tahr and tea gardens.",
+            "Explore the natural surroundings of Rajamala.",
+            "Visit Devikulam.",
+            "Visit Attukal and Dreamland Spice Park / waterfalls as included in the itinerary.",
+            "Overnight stay in Munnar."
+          ]
+        },
+        {
+          "day": "Day 05: Munnar → Alleppey",
+          "details": [
+            "After breakfast, check out from the Munnar hotel.",
+            "Drive to Alleppey, approximately 4 to 5 hours from Munnar.",
+            "On arrival, check in to the hotel / houseboat.",
+            "Enjoy a houseboat ride through the scenic Alleppey backwaters.",
+            "Explore the surrounding nature and birdlife during the backwater experience.",
+            "Visit / explore Alappuzha Beach, Marari Beach, Ambalappuzha Sree Krishna Temple, Krishnapuram Palace, Alappuzha Lighthouse and Pathiramanal Island as time permits.",
+            "Overnight stay in Alleppey / houseboat."
+          ]
+        },
+        {
+          "day": "Day 06: Alleppey → Kochi Departure",
+          "details": [
+            "After breakfast, check out from the hotel / houseboat.",
+            "Drive back to Kochi Airport / Ernakulam Railway Station.",
+            "Approximate travel time from Alleppey to Kochi is 2 hours.",
+            "Tour ends with onward journey."
+          ]
+        }
+      ],
+      "kiloLimits": [],
+      "kmLimit": "300 km",
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ]
+    },
+    {
+      "name": "From Kochi • Wonderful Kerala Holiday With Kanyakumari",
+      "displayName": "Wonderful Kerala Holiday With Kanyakumari",
+      "arrivalPoint": "Kochi Airport",
+      "duration": "7 Nights / 8 Days",
+      "bgImage": "https://plus.unsplash.com/premium_photo-1697729438401-fcb4ff66d9a8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "itinerary": [
+        {
+          "day": "Day 01: Arrival at Kochi",
+          "details": [
+            "Arrival at Kochi Airport and transfer to the hotel.",
+            "Visit St. Francis Church.",
+            "Visit Santa Cruz Cathedral Basilica.",
+            "Explore Princess Street.",
+            "Visit Mattancherry Palace (Dutch Palace).",
+            "Visit Paradesi Synagogue and explore Jew Town.",
+            "Visit Cherai Beach.",
+            "Explore Kumbalangi Village.",
+            "See the Chinese Fishing Nets.",
+            "Enjoy an evening walk along Marine Drive.",
+            "Overnight stay in Kochi."
+          ]
+        },
+        {
+          "day": "Day 02: Kochi → Munnar",
+          "details": [
+            "Check out from the Kochi hotel.",
+            "Visit Fort Kochi before starting the journey to Munnar.",
+            "Transfer to Munnar, approximately 4 hours from Kochi.",
+            "On arrival, check in to the hotel.",
+            "Spend the rest of the day at leisure and enjoy the evening views around Munnar.",
+            "Overnight stay in Munnar."
+          ]
+        },
+        {
+          "day": "Day 03: Munnar Sightseeing",
+          "details": [
+            "Proceed for local sightseeing after breakfast.",
+            "Visit Echo Point.",
+            "Visit Mattupetty Dam.",
+            "Explore Blossom Hydel Park.",
+            "Visit Tata Tea Museum / Kannan Devan Hills Plantation Tea Museum.",
+            "Visit Kundala Lake and enjoy scenic views with optional boating.",
+            "Overnight stay in Munnar."
+          ]
+        },
+        {
+          "day": "Day 04: Munnar Sightseeing",
+          "details": [
+            "Proceed for sightseeing after breakfast.",
+            "Visit Rajamala and Eravikulam Wildlife Sanctuary, famous for the Nilgiri Tahr and tea gardens.",
+            "Explore the natural surroundings of Rajamala.",
+            "Visit Devikulam.",
+            "Visit Attukal and Dreamland Spice Park / waterfalls as included in the itinerary.",
+            "Overnight stay in Munnar."
+          ]
+        },
+        {
+          "day": "Day 05: Munnar → Alleppey",
+          "details": [
+            "After breakfast, check out from the Munnar hotel.",
+            "Drive to Alleppey, approximately 4 to 5 hours from Munnar.",
+            "On arrival, check in to the hotel / houseboat.",
+            "Enjoy a houseboat ride through the Alleppey backwaters.",
+            "Explore the surrounding nature and birdlife.",
+            "Visit / explore Alappuzha Beach, Marari Beach, Ambalappuzha Sree Krishna Temple, Krishnapuram Palace, Alappuzha Lighthouse and Pathiramanal Island as time permits.",
+            "Overnight stay in Alleppey / houseboat."
+          ]
+        },
+        {
+          "day": "Day 06: Munnar → Kovalam",
+          "details": [
+            "Check out and begin the journey to Kovalam.",
+            "The itinerary states approximately 5 to 6 hours of travel from Munnar to Kovalam.",
+            "Kovalam is known for Lighthouse Beach, Hawa Beach and Samudra Beach.",
+            "Visit Vizhinjam Rock Cut Cave Temple.",
+            "Visit Vellayani Lake.",
+            "Explore the Karamana River area.",
+            "Visit Poovar Island, where the river, sea and backwaters meet.",
+            "Overnight stay in Kovalam."
+          ]
+        },
+        {
+          "day": "Day 07: Kovalam → Trivandrum → Kanyakumari → Kovalam",
+          "details": [
+            "Early morning visit to Padmanabhaswamy Temple in Trivandrum.",
+            "Visit Napier Museum & Zoo.",
+            "Drive from Trivandrum to Kanyakumari, approximately 2 hours.",
+            "Visit Triveni Sangam, the meeting point of the Arabian Sea, Bay of Bengal and Indian Ocean.",
+            "Visit Vivekananda Rock Memorial and Thiruvalluvar Statue by ferry.",
+            "Visit Devi Kanya Kumari Temple.",
+            "Enjoy the coastal views and the distinctive sunrise / sunset experience described in the itinerary.",
+            "Drive back to Kovalam after completing the Kanyakumari visit.",
+            "Overnight stay in Kovalam."
+          ]
+        },
+        {
+          "day": "Day 08: Kovalam → Kochi / Trivandrum Departure",
+          "details": [
+            "After breakfast, check out from the hotel.",
+            "Drive to Kochi Airport / Ernakulam Railway Station; the itinerary states approximately 5 to 6 hours from Kovalam.",
+            "Alternatively, drop-off can be arranged at Trivandrum Airport / Railway Station, approximately 30 to 40 minutes from Kovalam.",
+            "Tour ends with onward journey."
+          ]
+        }
+      ],
+      "kiloLimits": [],
+      "kmLimit": "",
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
         }
       ]
     }

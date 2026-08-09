@@ -73,7 +73,7 @@ export default function HolidayPackageTable({
                     style={{ borderRight: "1px solid #fde8d0" }}
                 >
                     <p className="font-semibold text-gray-800 text-sm">
-                    {pkg.name}
+                      {pkg.displayName || pkg.name}
                     </p>
 
                     <p className="text-gray-400 text-xs mt-1">

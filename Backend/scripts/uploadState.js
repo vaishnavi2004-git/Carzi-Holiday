@@ -182,6 +182,24 @@ await stateRef
 }
 
 async function uploadAllStates() {
+  const requestedFile = process.argv[2];
+
+  // If a filename is provided, upload ONLY that file
+  if (requestedFile) {
+    const filePath = path.join(dataFolder, requestedFile);
+
+    if (!fs.existsSync(filePath)) {
+      console.error(`❌ File not found: ${requestedFile}`);
+      return;
+    }
+
+    await uploadState(requestedFile);
+
+    console.log(`\n🎉 ${requestedFile} uploaded successfully.`);
+    return;
+  }
+
+  // If no filename is provided, upload ALL state files
   const files = fs
     .readdirSync(dataFolder)
     .filter((file) => file.endsWith(".json"));

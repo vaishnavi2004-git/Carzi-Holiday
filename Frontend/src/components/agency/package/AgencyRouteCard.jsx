@@ -2,52 +2,49 @@ import { useNavigate } from "react-router-dom";
 
 export default function AgencyRouteCard({ pkg }) {
   const navigate = useNavigate();
-   const coverImage =
-      pkg.bgImage ||
-      pkg.itinerary?.[0]?.image ||
-      pkg.itinerary?.[0]?.images?.[0] ||
-      "/holiday-images/default-package.jpg";
-  const route =
-    pkg.itinerary
-      ?.map((day) => {
-        if (!day?.day) return null;
 
-        return day.day.includes("→")
-          ? day.day.split("→")[1].trim()
-          : day.day;
-      })
-      .filter(Boolean) || [];
-
-  console.log(pkg.name, pkg.bgImage);
-  console.log(pkg);
-  console.log(pkg.itinerary);
+  const coverImage =
+    pkg.bgImage ||
+    pkg.itinerary?.[0]?.image ||
+    pkg.itinerary?.[0]?.images?.[0] ||
+    "/holiday-images/default-package.jpg";
 
   return (
-    <div
-  className="bg-white rounded-2xl shadow-md hover:shadow-xl transition relative z-50">
+    <div className="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col h-[520px]">
 
-   <img
-  draggable={false}
-  src={coverImage}
-  alt={pkg.name}
-  onError={(e) => {
-    e.currentTarget.src = "/holiday-images/default-package.jpg";
-  }}
-  className="w-full h-52 object-cover rounded-t-2xl"
-/>
+      {/* Cover Image */}
+      <img
+        draggable={false}
+        src={coverImage}
+        alt={pkg.name}
+        onError={(e) => {
+          e.currentTarget.src = "/holiday-images/default-package.jpg";
+        }}
+        className="w-full h-52 object-cover"
+      />
 
+      {/* Content */}
+      <div className="flex flex-col flex-1 p-5">
 
-      <div className="p-5">
+        {/* Arrival Badge */}
+        {pkg.arrivalPoint && (
+          <div className="mb-3">
+            <span className="inline-flex items-center bg-orange-100 text-orange-700 text-xs font-semibold px-3 py-1 rounded-full">
+              📍 From {pkg.arrivalPoint}
+            </span>
+          </div>
+        )}
 
-        <h1 className="text-3xl font-bold">
-          {pkg.displayName || pkg.name}
-        </h1>
+        {/* Package Name */}
+        <h2 className="text-xl font-bold leading-snug line-clamp-2 min-h-[52px]">
+          {(pkg.displayName || pkg.name || "")
+            .replace(/^From\s+[^•]+•\s*/i, "")
+            .replace(/^From\s+[^•]+•\s*/i, "")
+            .trim()}
+        </h2>
 
-        <p className="text-gray-500 mt-2">
-          📍 {route.join(" → ")}
-        </p>
-
-        <div className="flex justify-between mt-4 text-gray-600">
+        {/* Duration */}
+        <div className="flex items-center justify-between mt-2 text-gray-600 text-sm">
 
           <span>🗓 {pkg.duration}</span>
 
@@ -55,24 +52,32 @@ export default function AgencyRouteCard({ pkg }) {
 
         </div>
 
-        <div className="mt-2 text-gray-600">
+        {/* Bottom Stats */}
+        <div className="flex items-center justify-between mt-4 text-gray-600 text-sm">
 
-          📌 {pkg.itinerary.length} Destinations
+          <span>📌 {pkg.itinerary?.length || 0} Days</span>
+
+          <span>🚙 {pkg.rates?.length || 0} Vehicles</span>
 
         </div>
 
-        <button
-        type="button"
-        onClick={() => {
-          console.log("CLICK");
-          navigate(
-            `/agency/packages/${encodeURIComponent(pkg.state)}/${pkg.id}`
-          );
-        }}
-        className="relative z-[9999] w-full mt-6 bg-orange-500 text-white py-3 rounded-xl cursor-pointer"
-      >
-        View Package
-      </button>
+        {/* Push button to bottom */}
+        <div className="mt-auto pt-6">
+
+          <button
+            type="button"
+            onClick={() =>
+              navigate(
+                `/agency/packages/${encodeURIComponent(pkg.state)}/${pkg.id}`
+              )
+            }
+            className="w-full bg-orange-500 hover:bg-orange-600 text-white py-3 rounded-xl font-semibold transition"
+          >
+            View Package
+          </button>
+
+        </div>
+
       </div>
 
     </div>

@@ -1,0 +1,281 @@
+{
+  "name": "Tamil Nadu",
+  "keywords": [
+    "tamil nadu",
+    "chennai",
+    "madurai",
+    "coimbatore",
+    "pondicherry",
+    "puducherry",
+    "mahabalipuram",
+    "kanchipuram"
+  ],
+  "bgImage": "https://images.unsplash.com/photo-1655275719356-579e6b58e13f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "packages": [
+    {
+      "name": "Coimbatore – Madurai Holiday",
+      "duration": "4 Night 5 Days",
+      "bgImage": "https://images.unsplash.com/photo-1561006289-4fe1a09bf743?q=80&w=1460&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+
+      "itinerary": [
+        {
+          "day": "Day 01: Arrival at Coimbatore – Madurai",
+          "images": [
+            "/holiday-images/TamilNadu/Coimbatore-Madurai-Holiday-Package/image.png",
+            "/holiday-images/TamilNadu/Coimbatore-Madurai-Holiday-Package/image copy.png"
+          ],
+          "details": "• On arrival at Coimbatore Airport / Railway Station, transfer by road to Madurai.\n• The journey takes approximately 4 hours by road.\n• Enjoy the beautiful road journey with nature-surrounded places.\n• Madurai, the cultural capital of Tamil Nadu, is famous for the Meenakshi Amman Temple, ancient Dravidian architecture, and Madurai Malli (jasmine).\n• On arrival, check into the hotel and relax.\n• Later visit Meenakshi Amman Temple, famous for its 14 towering gopurams and richly sculpted mythological figures.\n• Visit Thirumalai Nayakkar Palace, built in 1636 and known for its massive pillars and blend of Dravidian and Islamic architectural styles.\n• Later return to the hotel for overnight stay."
+        },
+        {
+          "day": "Day 02: Madurai",
+          "images": [
+            "/holiday-images/TamilNadu/Coimbatore-Madurai-Holiday-Package/image copy 2.png",
+            "/holiday-images/TamilNadu/Coimbatore-Madurai-Holiday-Package/image copy 3.png"
+          ],
+          "details": "• Continue the spiritual and sightseeing journey through Madurai.\n• Visit Thirupparamkunram Murugan Temple, an ancient rock-cut cave temple and one of the six abodes of Lord Murugan.\n• Visit Azhagar Kovil, a temple dedicated to Lord Vishnu at the foothills of the Alagar Hills.\n• Visit Vandiyur Mariamman Teppakulam, a massive 16-acre square temple tank.\n• Visit Samanar Malai (Samanar Hills), known for ancient rock-cut caves, stone beds used by Jain monks, and panoramic views.\n• Later return to the hotel for overnight stay."
+        },
+        {
+          "day": "Day 03: Coimbatore → Madurai",
+          "images": [
+            "/holiday-images/TamilNadu/Coimbatore-Madurai-Holiday-Package/image copy 4.png",
+            "/holiday-images/TamilNadu/Coimbatore-Madurai-Holiday-Package/image copy 5.png"
+          ],
+          "details": "• In the morning, drive back to Coimbatore.\n• Coimbatore is known as the 'Manchester of South India' and the 'Pump City'.\n• On arrival, explore Adiyogi Shiva Statue & Isha Yoga Center, featuring the 112-foot Adiyogi statue and Dhyanalinga.\n• Visit Marudhamalai Temple, a 12th-century hill temple dedicated to Lord Murugan with panoramic views.\n• Overnight stay in Coimbatore."
+        },
+        {
+          "day": "Day 04: Coimbatore",
+          "images": [
+            "/holiday-images/TamilNadu/Coimbatore-Madurai-Holiday-Package/image copy 6.png",
+            "/holiday-images/TamilNadu/Coimbatore-Madurai-Holiday-Package/image copy 7.png"
+          ],
+          "details": "• Visit Eachanari Vinayagar Temple, famous for its large Ganesha idol.\n• Proceed to Valparai, a scenic hill station in the Anamalai Hills.\n• Enjoy the approximately 40-hairpin-bend mountain drive through tea estates and waterfalls.\n• Explore the scenic beauty of Valparai and its tea and coffee plantations.\n• Later return to the hotel for overnight stay."
+        },
+        {
+          "day": "Day 05: Sightseeing & Departure",
+          "images": [
+            "/holiday-images/TamilNadu/Coimbatore-Madurai-Holiday-Package/image copy 8.png"
+          ],
+          "details": "• Visit the Gedee Car Museum in Coimbatore, known for its collection of unique classic cars.\n• Visit Bethesda International Prayer Centre, a peaceful Christian sanctuary in Karunya Nagar.\n• Later transfer to Coimbatore Airport / Railway Station for the homeward journey.\n• Tour ends."
+        }
+      ],
+      "kiloLimits": [
+        120,
+        60,
+        150
+      ],
+      "kmLimit": "300 km per day",
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ]
+    },
+    {
+      "name": "Pondicherry (Puducherry) – Mahabalipuram Holiday",
+      "duration": "4 Night 5 Days",
+      "bgImage":"https://images.unsplash.com/photo-1597073642928-48c0971f7ded?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cG9uZGljaGVycnl8ZW58MHx8MHx8fDA%3D",
+      "itinerary": [
+        {
+          "day": "Day 01: Chennai – Pondicherry",
+          "images": [
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image.png",
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image copy.png"
+          ],
+          "details": "• Upon arrival at Chennai Airport or Railway Station, our representative will receive you.\n• Transfer by road to Pondicherry, approximately 3 to 4 hours.\n• Explore the French colonial heritage and colorful heritage buildings of White Town.\n• Check into the hotel on arrival.\n• Enjoy the evening on the beaches.\n• Overnight stay in Pondicherry."
+        },
+        {
+          "day": "Day 02: Pondicherry",
+          "images": [
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image copy 2.png",
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image copy 3.png"
+          ],
+          "details": "• Explore the French Quarter (White Town), known for pastel-colored colonial villas, cobbled streets, and French-style architecture.\n• Experience the local café culture with French pastries, crepes, and artisanal coffee.\n• Visit Auroville and Matrimandir, located approximately 10 km north of the main city.\n• Visit Sri Aurobindo Ashram for meditation and peaceful reflection.\n• Visit Basilica of the Sacred Heart of Jesus, a Gothic-style church built in 1908.\n• Visit Arulmigu Manakula Vinayagar Temple, a historic temple dedicated to Lord Ganesha.\n• Visit Puducherry Museum, known for its collection of Chola bronze sculptures and other historical artifacts.\n• Spend the evening on the beaches.\n• Overnight stay in Pondicherry."
+        },
+        {
+          "day": "Day 03: Pondicherry – Mahabalipuram",
+          "images": [
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image copy 4.png",
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image copy 5.png"
+          ],
+          "details": "• Leave Pondicherry early in the morning for Mahabalipuram.\n• The journey takes approximately 2 hours.\n• Explore Mahabalipuram (Mamallapuram), a UNESCO World Heritage site famous for Pallava-era rock-cut monuments.\n• Visit Shore Temple, a seafront complex of granite shrines overlooking the Bay of Bengal.\n• Visit Pancha Rathas, five monolithic rock temples shaped like chariots.\n• Visit Krishna's Butter Ball, a massive naturally balanced granite boulder.\n• Visit Arjuna's Penance, a large open-air rock relief depicting Hindu mythological scenes.\n• In the evening, visit the beaches and enjoy the sunset.\n• Return to the hotel for overnight stay."
+        },
+        {
+          "day": "Day 04: Mahabalipuram",
+          "images": [
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image copy 6.png",
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image copy 7.png"
+          ],
+          "details": "• Explore more famous attractions of Mahabalipuram.\n• Visit Varaha Cave Temple and explore its Pallava-era architectural features.\n• Visit Madras Crocodile Bank Trust and Centre for Herpetology, a major reptile conservation and zoo facility.\n• Visit India Seashell Museum, featuring collections of seashells, minerals, dinosaurs, pearls, fish, and 3D art.\n• Visit Mahabalipuram Beach and enjoy the scenic Bay of Bengal coastline.\n• Relax on the beach and enjoy the sunset.\n• Return to the hotel for overnight stay in Mahabalipuram."
+        },
+        {
+          "day": "Day 05: Departure",
+          "images": [
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image copy 8.png",
+            "/holiday-images/TamilNadu/Pondicherry-Mahabalipuram-Holiday/image copy 9.png"
+          ],
+          "details": "• In the morning, drive back to Chennai, approximately 2 hours.\n• While returning to Chennai, enjoy the beauty of Marina Beach.\n• Visit Elliot's Beach.\n• Visit Kapaleeshwarar Temple.\n• Visit Government Museum Chennai.\n• Later drop at Chennai Airport / Railway Station for the onward journey.\n• Tour ends."
+        }
+      ],
+      "kiloLimits": [
+        120,
+        60,
+        150
+      ],
+      "kmLimit": "300 km per day",
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ]
+    },
+    {
+      "name": "Kanchipuram – Mahabalipuram Holiday",
+      "duration": "4 Night 5 Days",
+      "bgImage":"https://plus.unsplash.com/premium_photo-1697730420879-dc2a8dbaa31f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8S2FuY2hpcHVyYW18ZW58MHx8MHx8fDA%3D",
+      "itinerary": [
+        {
+          "day": "Day 01: Chennai – Kanchipuram",
+          "images": [
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image.png",
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy.png",
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 2.png"
+          ],
+          "details": "• On arrival at Chennai Airport / Railway Station, transfer by road to Kanchipuram.\n• The journey is approximately 75 km / 2 hours from Chennai.\n• Explore Kanchipuram, known as the 'City of Thousand Temples' and famous for handwoven silk saris.\n• Visit Sri Kamakshi Amman Temple, one of the prominent Shakti Peethas.\n• Visit Varadaraja Perumal Temple, a large Divya Desam dedicated to Lord Vishnu.\n• Visit Ekambareswarar Temple, one of the largest temples in the city and associated with the Earth element.\n• Visit Kailasanathar Temple, the oldest surviving sandstone structure in Kanchipuram.\n• Overnight stay in Kanchipuram."
+        },
+        {
+          "day": "Day 02: Kanchipuram",
+          "images": [
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 3.png",
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 4.png",
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 5.png"
+          ],
+          "details": "• Explore other important attractions of Kanchipuram.\n• Visit Sakunthala Jaganathan Museum of Folk Art, housed in a 400-year-old ancestral home.\n• Explore its collection of antique dolls, palm leaves, musical instruments, lamps, sculptures, paintings, traditional clothing, jewellery, and books.\n• Visit Ulagalandha Perumal Temple, associated with the Vamana incarnation of Lord Vishnu.\n• Explore exquisite Kanchipuram silk and learn about the city's famous Kanjeevaram sarees.\n• Shop for authentic textiles around Gandhi Road and Nellukara Street.\n• Explore the Kanchipuram Market in the evening.\n• Overnight stay in Kanchipuram."
+        },
+        {
+          "day": "Day 03: Kanchipuram – Mahabalipuram",
+          "images": [
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 6.png",
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 7.png",
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 8.png"
+          ],
+          "details": "• Leave Kanchipuram for Mahabalipuram.\n• The journey takes approximately 2 hours.\n• Explore Mahabalipuram (Mamallapuram), a UNESCO World Heritage site famous for Pallava-era rock-cut temples.\n• Visit Shore Temple, a seafront complex overlooking the Bay of Bengal.\n• Visit Pancha Rathas, the five monolithic rock-cut shrines.\n• Visit Krishna's Butter Ball, a massive naturally balanced granite boulder.\n• Visit Arjuna's Penance, a large open-air rock relief.\n• Return to the hotel.\n• Overnight stay in Mahabalipuram."
+        },
+        {
+          "day": "Day 04: Mahabalipuram",
+          "images": [
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 9.png",
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 10.png",
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 11.png"
+          ],
+          "details": "• Visit Varaha Cave Temple and explore its architectural features.\n• Visit Madras Crocodile Bank Trust and Centre for Herpetology.\n• Visit India Seashell Museum and explore its collection of seashells, minerals, pearls, fish, and other exhibits.\n• Visit Mahabalipuram Beach.\n• Relax on the beach and enjoy the sunset.\n• Return to the hotel for overnight stay."
+        },
+        {
+          "day": "Day 05: Departure",
+          "images": [
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 12.png",
+            "/holiday-images/TamilNadu/Kanchipuram%E2%80%93Mahabalipuram-Holiday/image copy 13.png"
+          ],
+          "details": "• In the morning, drive back to Chennai, approximately 2 hours.\n• Enjoy the beauty of Marina Beach while returning to Chennai.\n• Visit Elliot's Beach.\n• Visit Kapaleeshwarar Temple.\n• Visit Government Museum Chennai.\n• Later drop at Chennai Airport / Railway Station.\n• Tour ends."
+        }
+      ],
+      "kiloLimits": [
+        120,
+        60,
+        150
+      ],
+      "kmLimit": "300 km per day",
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ]
+    }
+  ]
+}

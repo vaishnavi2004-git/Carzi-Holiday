@@ -1,0 +1,130 @@
+{
+  "name": "Andhra Pradesh",
+  "keywords": [
+    "andhra pradesh",
+    "tirupati",
+    "tirumala",
+    "venkateswara temple"
+  ],
+  "bgImage": "https://images.unsplash.com/photo-1564933356-a0c8922d8926?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "packages": [
+    {
+      "name": "Tirupati Holiday Ex. Bangalore",
+      "duration": "3 Days / 2 Nights",
+      "bgImage": "https://images.unsplash.com/photo-1733805569204-41768c7d8c0f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGlydXBhdGklMjB0ZW1wbGV8ZW58MHx8MHx8fDA%3D",
+      "itinerary": [
+        {
+          "day": "Day 01: Bangalore → Tirupati",
+          "details": "• On arrival at Bangalore Airport / Railway Station, meet our representative.\n• Transfer by road to Tirupati (approximately 262 km / 6 hours).\n• On arrival at Tirupati, check in at the hotel.\n• Get fresh at the hotel and proceed for the blessings of Sri Venkateswara Swamy at Tirupati Temple.\n• Venkateswara Temple is a landmark Vaishnavite temple situated in the hill town of Tirumala at Tirupati in Chittoor district of Andhra Pradesh, India.\n• The temple is dedicated to Venkateswara, an incarnation of Vishnu, who is believed to have appeared here to save mankind from trials and troubles of Kali Yuga.\n• Overnight stay at Tirupati."
+        },
+        {
+          "day": "Day 02: Tirupati",
+          "details": "• Proceed for Darshan of Sri Venkateswara Swamy Temple.\n• Temple Darshan may take approximately 12 to 15 hours.\n• After completing Darshan, transfer back to the hotel and relax.\n• If time permits, visit Swami Pushkarini Lake.\n• Visit Sri Padmavathi Ammavari Temple, subject to available time.\n• Visit Akasaganga Teertham, subject to available time.\n• Return to the hotel for overnight stay."
+        },
+        {
+          "day": "Day 03: Tirupati → Bangalore",
+          "details": "• In the morning, check out from the hotel.\n• Transfer by road from Tirupati to Bangalore.\n• On arrival in Bangalore city, proceed for city sightseeing as described in the source itinerary.\n• Visit beautiful gardens and parks, as Bangalore is also known as the City of Gardens.\n• Visit Bull Temple and Tipu's Palace.\n• Explore Lal Bagh, Ulsoor Lake and Cubbon Park.\n• Visit Vidhana Soudha, constructed in 1954 and made of granite.\n• Enjoy shopping and other activities in the evening.\n• Late at night, transfer to Bangalore Airport / Railway Station for the onward journey.\n• Tour ends."
+        }
+      ],
+      "kiloLimits": [
+        120,
+        60,
+        150
+      ],
+      "kmLimit": "300 km per day",
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ]
+    },
+    {
+      "name": "Tirupati Holiday Ex. Chennai",
+      "duration": "3 Days / 2 Nights",
+      "bgImage": "https://images.unsplash.com/photo-1741003411268-2462dd845d26?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8dGlydXBhdGklMjB0ZW1wbGV8ZW58MHx8MHx8fDA%3D",
+      "itinerary": [
+        {
+          "day": "Day 01: Chennai → Tirupati",
+          "details": "• On arrival at Chennai Airport / Railway Station, meet our representative.\n• Transfer by road to Tirupati (approximately 133 km / 4 hours).\n• On arrival at Tirupati, check in at the hotel.\n• Get fresh at the hotel and proceed for the blessings of Sri Venkateswara Swamy at Tirupati Temple.\n• Venkateswara Temple is a landmark Vaishnavite temple situated in the hill town of Tirumala at Tirupati in Chittoor district of Andhra Pradesh, India.\n• The temple is dedicated to Venkateswara, an incarnation of Vishnu, who is believed to have appeared here to save mankind from trials and troubles of Kali Yuga.\n• Overnight stay at Tirupati."
+        },
+        {
+          "day": "Day 02: Tirupati",
+          "details": "• Proceed for Darshan of Sri Venkateswara Swamy Temple.\n• Temple Darshan may take approximately 12 to 15 hours.\n• After completing Darshan, transfer back to the hotel and relax.\n• If time permits, visit Swami Pushkarini Lake.\n• Visit Sri Padmavathi Ammavari Temple, subject to available time.\n• Visit Akasaganga Teertham, subject to available time.\n• Return to the hotel for overnight stay."
+        },
+        {
+          "day": "Day 03: Tirupati → Chennai",
+          "details": "• In the morning, check out from the hotel.\n• Transfer by road from Tirupati towards Chennai.\n• The supplied source itinerary then describes Bangalore city sightseeing, including Bull Temple, Tipu's Palace, Lal Bagh, Ulsoor Lake, Cubbon Park and Vidhana Soudha.\n• The source also mentions shopping and other evening activities.\n• Late at night, transfer to Chennai Airport / Railway Station for the onward journey.\n• Tour ends."
+        }
+      ],
+      "kiloLimits": [
+        120,
+        60,
+        150
+      ],
+      "kmLimit": "300 km per day",
+      "rates": [
+        {
+          "vehicle": "A/C Swift Dzire / Etios",
+          "price": 12600
+        },
+        {
+          "vehicle": "Innova Crysta",
+          "price": 16200
+        },
+        {
+          "vehicle": "SUV(ertiga)",
+          "price": 14500
+        },
+        {
+          "vehicle": "A/C 12-Seater Tempo Traveler",
+          "price": 22000
+        },
+        {
+          "vehicle": "Force Urbania 13 seater van",
+          "price": 24000
+        },
+        {
+          "vehicle": "A/C 17-Seater Tempo Traveler",
+          "price": 28000
+        },
+        {
+          "vehicle": "A/C 25-Seater Tempo Traveler",
+          "price": 36000
+        },
+        {
+          "vehicle": "A/C 45-Seater Tempo Traveler",
+          "price": 58000
+        }
+      ]
+    }
+  ]
+}
