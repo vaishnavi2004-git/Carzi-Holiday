@@ -35,14 +35,14 @@ import LocalTransferPage from "./pages/LocalTransferPage";
 import BookingStatus from "./pages/BookingStatus";
 import BookingPage from "./pages/BookingPage";
 
-import Admin from "./admin/Admin";
-import AEditPacakge from "./admin/AEditPacakge";
-import ANewPacakge from "./admin/ANewPacakge";
-import AdminHolidayHome from "./admin/AdminHolidayHome";
-import AdminHolidayPackages from "./admin/AdminHolidayPackages";
-import ALogin from "./admin/ALogin";
-import AHolidayData from "./admin/AHolidayData";
-import ANavBar from "./admin/components/ANavBar";
+import {
+  AdminLogin,
+  AdminDashboard,
+  AdminHolidayPackages,
+  AdminLayout,
+  AdminAuthRoot,
+  AdminProtectedLayout,
+} from "./admin";
 
 import FindDriverPage from "./pages/FindDriverPage";
 import AirportTransferRequests from "./pages/driver/AirportTransferRequests";
@@ -100,6 +100,7 @@ import AgencyVerifyPhone from "./pages/AgencyVerifyPhone";
 import AgencyDashboard from "./components/agency/AgencyDashboard.jsx";
 import AgencyHolidayPackages from "./components/agency/AgencyHolidayPackages.jsx";
 import AgencyPackageDetails from "./components/agency/package/AgencyPackageDetails.jsx";
+import AdminPackageDetails from "./admin/pages/AdminPackageDetails";
 
 const getAuthenticatedRedirectPath = (userRole) => {
   const normalizedRole = (userRole || '').toLowerCase().trim();
@@ -486,77 +487,49 @@ element: <ScheduledRideConfirmation />,
 
       {
         path: "admin",
-        element: (
-          <ProtectedRoute requiredRole="admin">
-            <Admin />
-          </ProtectedRoute>
-        ),
+        element: <AdminAuthRoot />,
         children: [
           {
-            index: true,
-            element: <AdminHolidayHome />,
-          },
-
-          {
-            path: "holiday-packages",
-            element: <AdminHolidayPackages />,
-          },
-
-          {
-            path: "holiday-packages/new",
-            element: <ANewPacakge />,
-          },
-
-          {
-            path: "holiday-packages/edit/:id",
-            element: <AEditPacakge />,
-          },
-
-          {
             path: "login",
-            element: (
-              <GuestRoute>
-                <ALogin />
-              </GuestRoute>
-            ),
+            element: <AdminLogin />,
           },
 
           {
-            path: "holiday-data",
-            element: <AHolidayData />,
-          },
+            element: <AdminProtectedLayout />,
+            children: [
+              {
+                element: <AdminLayout />,
+                children: [
+                  {
+                    index: true,
+                    element: <AdminDashboard />,
+                  },
 
-          {
-            path: "navbar",
-            element: <ANavBar />,
-          },
+                  {
+                    path: "holiday-packages",
+                    element: <AdminHolidayPackages />,
+                  },
 
-          {
-            path: "vehicles",
-            element: <VehiclePage />,
-          },
+                  {
+                    path: "holiday-packages/:state",
+                    element: <AdminHolidayPackages />,
+                  },
+                  {
+                    path: "holiday-packages/:state/:packageId",
+                    element: <AdminPackageDetails />,
+                  },
 
-          {
-            path: "vehicle-rates",
-            element: <VehicleRateAdmin />,
-          },
-
-          {
-            path: "bookings",
-            element: <BookingPage />,
-          },
-
-          {
-            path: "booking-tester",
-            element: <BookingTester />,
-          },
-
-          {
-            path: "firestore-test",
-            element: <FirestoreTestPage />,
+                  // {
+                  //   path: "holiday-packages/:state/:packageId",
+                  //   element: <AdminPackageDetails />,
+                  // },
+                ],
+              },
+            ],
           },
         ],
       },
+      
             // ==========================
       // Holiday Routes
       // ==========================

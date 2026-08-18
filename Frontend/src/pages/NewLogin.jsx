@@ -575,6 +575,15 @@ function NewLogin() {
                 </button>
               </div>
             )}
+            <div className="mt-8 pt-4 border-t border-gray-200 text-center">
+              <button
+                type="button"
+                onClick={() => navigate("/admin/login")}
+                className="text-xs text-gray-400 hover:text-gray-600 transition-colors"
+              >
+                Admin Portal
+              </button>
+            </div>
           </form>
         </div>
       </div>

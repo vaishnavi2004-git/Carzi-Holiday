@@ -57,9 +57,9 @@
         {
           "day": "Day 01 : Arrival at Jaipur – Amber Fort – Birla Mandir – Chokhi Dhani",
           "images": [
-            "/holiday-images/rajasthan/jaipur-break/image.png",
-            "/holiday-images/rajasthan/jaipur-break/image copy.png",
-            "/holiday-images/rajasthan/jaipur-break/image copy 2.png"
+            "/holiday-images/rajasthan/jaipur-break/amber-fort-lake-view.png",
+            "/holiday-images/rajasthan/jaipur-break/amber-fort-street-view.png",
+            "/holiday-images/rajasthan/jaipur-break/chokhi-dhani-cultural-performance.png"
           ],
           "details": [
             "✈️ Arrive at Jaipur Airport or Railway Station, where our representative will warmly welcome you and assist with your transfer to the hotel.",
@@ -69,13 +69,13 @@
             "🎭 In the evening, experience the vibrant culture of Rajasthan at Chokhi Dhani, a traditional village resort offering folk dance performances, puppet shows, camel rides, local handicrafts and an authentic Rajasthani dinner.",
             "🏨 Return to the hotel for a comfortable overnight stay in Jaipur."
           ],
-          "image": "/holiday-images/rajasthan/jaipur-break/day1.jpg"
+          "image": "/holiday-images/rajasthan/jaipur-break/amber-fort.jpg"
         },
         {
           "day": "Day 02 : Jaipur Heritage Sightseeing",
           "images": [
-            "/holiday-images/rajasthan/jaipur-break/image copy 3.png",
-            "/holiday-images/rajasthan/jaipur-break/image copy 4.png"
+            "/holiday-images/rajasthan/jaipur-break/chokhi-dhani-cultural-show.png",
+            "/holiday-images/rajasthan/jaipur-break/jal-mahal.png"
           ],
           "details": [
             "🍽️ Enjoy a delicious breakfast before beginning a full day of sightseeing in Jaipur.",
@@ -88,13 +88,13 @@
             "🛍️ Spend the evening exploring local markets or relaxing at your leisure before returning to the hotel.",
             "🏨 Overnight stay in Jaipur."
           ],
-          "image": "/holiday-images/rajasthan/jaipur-break/day2.jpg"
+          "image": "/holiday-images/rajasthan/jaipur-break/hawa-mahal.jpg"
         },
         {
           "day": "Day 03 : Albert Hall Museum – Local Shopping – Departure",
           "images": [
-            "/holiday-images/rajasthan/jaipur-break/image copy 5.png",
-            "/holiday-images/rajasthan/jaipur-break/image copy 6.png"
+            "/holiday-images/rajasthan/jaipur-break/jal-mahal-misty-view.png",
+            "/holiday-images/rajasthan/jaipur-break/pink-palace-gate.png"
           ],
           "details": [
             "🍽️ After breakfast, complete the hotel check-out formalities.",
@@ -104,7 +104,7 @@
             "🚖 Later, you will be transferred to Jaipur Airport or Railway Station for your onward journey.",
             "❤️ Depart with unforgettable memories of Rajasthan's royal heritage, colourful culture and warm hospitality."
           ],
-          "image": "/holiday-images/rajasthan/jaipur-break/day3.jpg"
+          "image": "/holiday-images/rajasthan/jaipur-break/city-palace-jaipur.jpg"
         },
         {
           "day": "Inclusions & Exclusions",
@@ -122,10 +122,10 @@
             "❌ Any additional meals or beverages not mentioned in the itinerary.",
             "❌ Travel insurance, if required."
           ],
-          "image": "/holiday-images/rajasthan/jaipur-break/day4.jpg"
+          "image": "/holiday-images/rajasthan/jaipur-break/road-transfer.jpg"
         }
       ],
-      "bgImage": "/holiday-images/rajasthan/jaipur-break/cover.jpg"
+      "bgImage": "/holiday-images/rajasthan/jaipur-break/jaipur-pink-city-cover.jpg"
     },
     {
       "name": "Colours of Rajasthan",
@@ -180,10 +180,10 @@
         {
           "day": "Day 01 : Arrival at Jaipur – Amber Fort – Birla Mandir – Chokhi Dhani",
           "images": [
-            "/holiday-images/rajasthan/colours of rajasthan/image.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 2.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 3.png"
+            "/holiday-images/rajasthan/colours of rajasthan/amber-fort-lake-view.png",
+            "/holiday-images/rajasthan/colours of rajasthan/jaipur-heritage-street.png",
+            "/holiday-images/rajasthan/colours of rajasthan/chokhi-dhani-cultural-performance.png",
+            "/holiday-images/rajasthan/colours of rajasthan/chokhi-dhani-cultural-show.png"
           ],
           "details": [
             "✈️ Meet & greet on arrival at Jaipur Airport or Railway Station and transfer to your hotel.",
@@ -194,17 +194,17 @@
             "🍽️ Enjoy traditional Rajasthani cultural performances and dinner.",
             "🏨 Overnight stay at Jaipur."
           ],
-          "image": "/holiday-images/rajasthan/colours-of-rajasthan/day1.jpg"
+          "image": "/holiday-images/rajasthan/colours-of-rajasthan/amber-fort.jpg"
         },
         {
           "day": "Day 02 : Jaipur Local Sightseeing",
           "images": [
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 4.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 5.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 6.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 7.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 8.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 9.png"
+            "/holiday-images/rajasthan/colours of rajasthan/jal-mahal.png",
+            "/holiday-images/rajasthan/colours of rajasthan/jal-mahal-misty-view.png",
+            "/holiday-images/rajasthan/colours of rajasthan/pink-palace-gate.png",
+            "/holiday-images/rajasthan/colours of rajasthan/jaipur-temple.png",
+            "/holiday-images/rajasthan/colours of rajasthan/temple-interior.png",
+            "/holiday-images/rajasthan/colours of rajasthan/udaipur-cenotaphs.png"
           ],
           "details": [
             "🍽️ Enjoy breakfast at the hotel.",
@@ -217,13 +217,13 @@
             "🛍️ Evening free for shopping or leisure.",
             "🏨 Overnight stay at Jaipur."
           ],
-          "image": "/holiday-images/rajasthan/colours-of-rajasthan/day2.jpg"
+          "image": "/holiday-images/rajasthan/colours-of-rajasthan/jaipur-city-palace.png"
         },
         {
           "day": "Day 03 : Jaipur → Bikaner",
           "images": [
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 10.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 11.png"
+            "/holiday-images/rajasthan/colours of rajasthan/jaisalmer-fort.png",
+            "/holiday-images/rajasthan/colours of rajasthan/jaisalmer-heritage-building.png"
           ],
           "details": [
             "🍽️ Enjoy breakfast at the hotel and check out.",
@@ -234,13 +234,13 @@
             "🌆 Enjoy the peaceful evening in the desert city.",
             "🏨 Overnight stay at Bikaner."
           ],
-          "image": "/holiday-images/rajasthan/colours-of-rajasthan/day3.jpg"
+          "image": "/holiday-images/rajasthan/colours-of-rajasthan/hawa-mahal.jpg"
         },
         {
           "day": "Day 04 : Bikaner → Jaisalmer",
           "images": [
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 12.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 13.png"
+            "/holiday-images/rajasthan/colours of rajasthan/jaisalmer-haveli.png",
+            "/holiday-images/rajasthan/colours of rajasthan/jaisalmer-cenotaphs.png"
           ],
           "details": [
             "🍽️ Breakfast at the hotel followed by check-out.",
@@ -250,14 +250,14 @@
             "🌅 Evening free for leisure or explore the nearby local markets famous for mirror work, handicrafts and traditional Rajasthani textiles.",
             "🏨 Overnight stay at Jaisalmer."
           ],
-          "image": "/holiday-images/rajasthan/colours-of-rajasthan/day4.jpg"
+          "image": "/holiday-images/rajasthan/colours-of-rajasthan/bikaner-fort-view.jpg"
         },
         {
           "day": "Day 05 : Jaisalmer Sightseeing",
           "images": [
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 14.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 15.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 16.png"
+            "/holiday-images/rajasthan/colours of rajasthan/jodhpur-mehrangarh-fort.png",
+            "/holiday-images/rajasthan/colours of rajasthan/jodhpur-fort-interior.png",
+            "/holiday-images/rajasthan/colours of rajasthan/udaipur-heritage-palace.png"
           ],
           "details": [
             "🍽️ Breakfast at the hotel.",
@@ -270,13 +270,13 @@
             "🍽️ Enjoy dinner at the desert camp (if included).",
             "🏨 Overnight stay at Jaisalmer."
           ],
-          "image": "/holiday-images/rajasthan/colours-of-rajasthan/day5.jpg"
+          "image": "/holiday-images/rajasthan/colours-of-rajasthan/udaipur-lake-boats.jpg"
         },
         {
           "day": "Day 06 : Jaisalmer → Jodhpur",
           "images": [
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 17.png",
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 18.png"
+            "/holiday-images/rajasthan/colours of rajasthan/udaipur-lake-palace-view.png",
+            "/holiday-images/rajasthan/colours of rajasthan/udaipur-heritage-palace-aerial.png"
           ],
           "details": [
             "🍽️ Enjoy breakfast at the hotel and check out.",
@@ -288,12 +288,12 @@
             "🌆 Enjoy the evening exploring the vibrant streets of Jodhpur.",
             "🏨 Overnight stay at Jodhpur."
           ],
-          "image": "/holiday-images/rajasthan/colours-of-rajasthan/day6.jpg"
+          "image": "/holiday-images/rajasthan/colours-of-rajasthan/rajasthani-folk-musician.jpg"
         },
         {
           "day": "Day 07 : Jodhpur → Udaipur",
           "images": [
-            "/holiday-images/rajasthan/colours of rajasthan/image copy 19.png"
+            "/holiday-images/rajasthan/colours of rajasthan/chittorgarh-fort.png"
           ],
           "details": [
             "🍽️ Breakfast at the hotel followed by check-out.",
@@ -304,7 +304,7 @@
             "🛍️ Explore the nearby local markets famous for miniature paintings, handicrafts and traditional Rajasthani artwork.",
             "🏨 Overnight stay at Udaipur."
           ],
-          "image": "/holiday-images/rajasthan/colours-of-rajasthan/day7.jpg"
+          "image": "/holiday-images/rajasthan/colours-of-rajasthan/jaipur-heritage-arches.jpg"
         },
         {
           "day": "Day 08 : Udaipur Local Sightseeing",
@@ -318,7 +318,7 @@
             "🛍️ Spend the evening shopping for miniature paintings, handicrafts and traditional Rajasthani souvenirs.",
             "🏨 Overnight stay at Udaipur."
           ],
-          "image": "/holiday-images/rajasthan/colours-of-rajasthan/day8.jpg"
+          "image": "/holiday-images/rajasthan/colours-of-rajasthan/jodhpur-city-aerial.jpg"
         },
         {
           "day": "Day 09 : Udaipur → Departure",
@@ -328,10 +328,10 @@
             "🚖 Transfer to Udaipur Airport / Railway Station.",
             "❤️ Tour ends with unforgettable memories of Rajasthan's royal heritage, colourful culture and warm hospitality."
           ],
-          "image": "/holiday-images/rajasthan/colours-of-rajasthan/day9.jpg"
+          "image": "/holiday-images/rajasthan/colours-of-rajasthan/udaipur-heritage-gateway.jpg"
         }
       ],
-      "bgImage": "/holiday-images/rajasthan/colours-of-rajasthan/cover.jpg"
+      "bgImage": "/holiday-images/rajasthan/colours-of-rajasthan/rajasthan-cultural-performance-cover.jpg"
     },
     {
       "name": "Rajasthan Glory",
@@ -380,10 +380,10 @@
         {
           "day": "Day 01 : Jaipur Arrival – Amber Fort – Birla Mandir – Chokhi Dhani",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-glory/image.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 2.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 3.png"
+            "/holiday-images/rajasthan/rajasthan-glory/jodhpur-mehrangarh-fort-lake-view.png",
+            "/holiday-images/rajasthan/rajasthan-glory/jodhpur-heritage-street.png",
+            "/holiday-images/rajasthan/rajasthan-glory/rajasthani-folk-performance.png",
+            "/holiday-images/rajasthan/rajasthan-glory/rajasthani-cultural-show.png"
           ],
           "details": [
             "✈️ Meet & greet on arrival at Jaipur Airport or Railway Station followed by transfer to the hotel for check-in.",
@@ -393,15 +393,15 @@
             "🎭 In the evening experience Rajasthan's vibrant culture at Chokhi Dhani, a traditional ethnic village resort famous for folk dances, puppet shows, camel rides, village activities and unlimited authentic Rajasthani dinner.",
             "🏨 Overnight stay at Jaipur."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-glory/day1.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-glory/jaipur-amber-fort-view.jpg"
         },
         {
           "day": "Day 02 : Jaipur Local Sightseeing",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 4.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 5.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 6.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 7.png"
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-lake-palace.png",
+            "/holiday-images/rajasthan/rajasthan-glory/jaipur-jal-mahal.png",
+            "/holiday-images/rajasthan/rajasthan-glory/jaipur-heritage-gateway.png",
+            "/holiday-images/rajasthan/rajasthan-glory/jodhpur-mehrangarh-fort.png"
           ],
           "details": [
             "🍽️ After breakfast, proceed for a full-day sightseeing tour of Jaipur.",
@@ -413,15 +413,15 @@
             "📸 Visit the colourful Patrika Gate, one of Jaipur's most photographed landmarks showcasing traditional Rajasthani artwork.",
             "🏨 Overnight stay at Jaipur."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-glory/day2.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-glory/jaipur-heritage-gateway.jpg"
         },
         {
           "day": "Day 03 : Jaipur → Jodhpur",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 8.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 9.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 10.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 11.png"
+            "/holiday-images/rajasthan/rajasthan-glory/jaisalmer-haveli-interior.png",
+            "/holiday-images/rajasthan/rajasthan-glory/jaipur-palace.png",
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-lake-palace-2.png",
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-palace-aerial.png"
           ],
           "details": [
             "🍽️ After breakfast, check out from the hotel and begin your journey towards Jodhpur, popularly known as the Blue City of Rajasthan.",
@@ -433,15 +433,15 @@
             "🛍️ Spend the evening exploring the vibrant Clock Tower and Sardar Market, famous for handicrafts, spices, textiles and souvenirs.",
             "🏨 Overnight stay at Jodhpur."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-glory/day3.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-glory/jaisalmer-heritage-arches.jpg"
         },
         {
           "day": "Day 04 : Jodhpur → Ranakpur → Udaipur",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 12.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 13.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 14.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 15.png"
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-temple-2.png",
+            "/holiday-images/rajasthan/rajasthan-glory/ranakpur-temple.png",
+            "/holiday-images/rajasthan/rajasthan-glory/wildlife-leopard.png",
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-lake-boating.png"
           ],
           "details": [
             "🍽️ Breakfast at the hotel followed by check-out.",
@@ -452,14 +452,14 @@
             "🌅 Evening free for leisure or enjoy a relaxing walk near Fateh Sagar Lake.",
             "🏨 Overnight stay at Udaipur."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-glory/day4.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-glory/jaisalmer-heritage-arches-2.jpg"
         },
         {
           "day": "Day 05 : Udaipur Local Sightseeing",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 16.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 17.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 18.png"
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-temple.png",
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-lake-city-view.png",
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-lake-palace.png"
           ],
           "details": [
             "🍽️ After breakfast, begin a full-day sightseeing tour of Udaipur, famously known as the 'City of Lakes'.",
@@ -470,14 +470,14 @@
             "🛍️ Spend the evening exploring local markets known for miniature paintings, marble handicrafts and traditional Rajasthani souvenirs.",
             "🏨 Overnight stay at Udaipur."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-glory/day5.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-glory/jodhpur-city-aerial.jpg"
         },
         {
           "day": "Day 06 : Udaipur → Chittorgarh → Udaipur",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 19.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 20.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 21.png"
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-city-palace.png",
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-city-palace-lake.png",
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-lake-boats.png"
           ],
           "details": [
             "🍽️ Enjoy breakfast at the hotel before leaving for an excursion to Chittorgarh.",
@@ -488,14 +488,14 @@
             "🚗 Return to Udaipur in the evening.",
             "🏨 Overnight stay at Udaipur."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-glory/day6.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-glory/udaipur-lake-view.jpg"
         },
         {
           "day": "Day 07 : Udaipur Local Sightseeing",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 22.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 23.png",
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 24.png"
+            "/holiday-images/rajasthan/rajasthan-glory/jodhpur-ruler-statue.png",
+            "/holiday-images/rajasthan/rajasthan-glory/rajasthan-heritage-display.png",
+            "/holiday-images/rajasthan/rajasthan-glory/udaipur-lake-hotel.png"
           ],
           "details": [
             "🍽️ Enjoy breakfast at the hotel before continuing the sightseeing tour of Udaipur.",
@@ -507,12 +507,12 @@
             "🛍️ Spend the evening shopping for handicrafts, miniature paintings and marble souvenirs.",
             "🏨 Overnight stay at Udaipur."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-glory/day7.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-glory/jodhpur-city-aerial-2.jpg"
         },
         {
           "day": "Day 08 : Udaipur Departure",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-glory/image copy 25.png"
+            "/holiday-images/rajasthan/rajasthan-glory/jodhpur-fort-aerial.png"
           ],
           "details": [
             "🍽️ Enjoy breakfast at the hotel and complete the check-out formalities.",
@@ -521,10 +521,10 @@
             "🚖 Transfer to Udaipur Airport / Railway Station for your onward journey.",
             "❤️ Tour concludes with unforgettable memories of Rajasthan's magnificent forts, royal palaces, colourful culture, historic temples and warm hospitality."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-glory/day8.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-glory/udaipur-heritage-gateway.jpg"
         }
       ],
-      "bgImage": "/holiday-images/rajasthan/rajasthan-glory/cover.jpg"
+      "bgImage": "/holiday-images/rajasthan/rajasthan-glory/jaisalmer-heritage-cover.jpg"
     },
     {
       "name": "Rajasthan Highlights",
@@ -573,8 +573,8 @@
         {
           "day": "Day 01 : Arrival at Jodhpur – Mehrangarh Fort – Jaswant Thada – Umaid Bhawan Palace",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-highlights/image.png",
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy.png"
+            "/holiday-images/rajasthan/rajasthan-highlights/jodhpur-mehrangarh-fort.png",
+            "/holiday-images/rajasthan/rajasthan-highlights/jodhpur-fort-interior.png"
           ],
           "details": [
             "✈️ Meet & greet on arrival at Jodhpur Airport / Railway Station followed by transfer to the hotel.",
@@ -585,13 +585,13 @@
             "🛍️ Spend the evening at the famous Clock Tower and Sardar Market, known for handicrafts, spices, textiles and traditional Rajasthani souvenirs.",
             "🏨 Overnight stay at Jodhpur."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-highlights/day1.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-highlights/jaswant-thada.jpg"
         },
         {
           "day": "Day 02 : Jodhpur → Jaisalmer",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 2.png",
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 3.png"
+            "/holiday-images/rajasthan/rajasthan-highlights/jaipur-palace.png",
+            "/holiday-images/rajasthan/rajasthan-highlights/udaipur-heritage-gateway.png"
           ],
           "details": [
             "🍽️ After breakfast, check out from the hotel and begin the drive towards Jaisalmer, famously known as the Golden City of Rajasthan.",
@@ -600,13 +600,13 @@
             "🌅 Spend the evening relaxing beside the lake or exploring the nearby surroundings.",
             "🏨 Overnight stay at Jaisalmer."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-highlights/day2.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-highlights/rajasthani-folk-musician.jpg"
         },
         {
           "day": "Day 03 : Jaisalmer City Sightseeing",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 4.png",
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 5.png"
+            "/holiday-images/rajasthan/rajasthan-highlights/udaipur-palace-aerial.png",
+            "/holiday-images/rajasthan/rajasthan-highlights/jaisalmer-cenotaph.png"
           ],
           "details": [
             "🍽️ After breakfast, begin a full-day sightseeing tour of Jaisalmer, famously known as the Golden City.",
@@ -619,13 +619,13 @@
             "🎭 Experience traditional Rajasthani folk music and dance performances in the desert.",
             "🏨 Overnight stay at Jaisalmer."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-highlights/day3.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-highlights/jodhpur-heritage-street.jpg"
         },
         {
           "day": "Day 04 : Jaisalmer – Tanot Mata – Longewala – Kuldhara – Bada Bagh",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 6.png",
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 7.png"
+            "/holiday-images/rajasthan/rajasthan-highlights/jaisalmer-fort.png",
+            "/holiday-images/rajasthan/rajasthan-highlights/jaisalmer-heritage-building.png"
           ],
           "details": [
             "🍽️ Breakfast at the hotel before leaving for an exciting full-day excursion.",
@@ -636,13 +636,13 @@
             "📸 Capture memorable photographs of the desert landscape before returning to Jaisalmer.",
             "🏨 Overnight stay at Jaisalmer."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-highlights/day4.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-highlights/jaisalmer-heritage-arches.jpg"
         },
         {
           "day": "Day 05 : Jaisalmer → Bikaner",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 8.png",
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 9.png"
+            "/holiday-images/rajasthan/rajasthan-highlights/jaisalmer-haveli.png",
+            "/holiday-images/rajasthan/rajasthan-highlights/jaisalmer-cenotaphs.png"
           ],
           "details": [
             "🍽️ Enjoy breakfast at the hotel and check out from Jaisalmer.",
@@ -655,13 +655,13 @@
             "🏛️ Drive past the magnificent Rampuria Havelis, known for their red sandstone architecture, intricate woodwork and royal heritage.",
             "🏨 Overnight stay at Bikaner."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-highlights/day5.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-highlights/jaisalmer-fort-wall.jpg"
         },
         {
           "day": "Day 06 : Bikaner → Jodhpur Departure",
           "images": [
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 10.png",
-            "/holiday-images/rajasthan/rajasthan-highlights/image copy 11.png"
+            "/holiday-images/rajasthan/rajasthan-highlights/jaipur-temple.png",
+            "/holiday-images/rajasthan/rajasthan-highlights/temple-interior.png"
           ],
           "details": [
             "🍽️ Enjoy breakfast at the hotel and complete the check-out formalities.",
@@ -670,10 +670,10 @@
             "✈️ Arrive at Jodhpur Airport / Railway Station for your onward journey.",
             "❤️ Tour concludes with unforgettable memories of Rajasthan's majestic forts, golden deserts, vibrant culture, historic temples and warm hospitality."
           ],
-          "image": "/holiday-images/rajasthan/rajasthan-highlights/day6.jpg"
+          "image": "/holiday-images/rajasthan/rajasthan-highlights/hawa-mahal.jpg"
         }
       ],
-      "bgImage": "/holiday-images/rajasthan/rajasthan-highlights/cover.jpg"
+      "bgImage": "/holiday-images/rajasthan/rajasthan-highlights/jodhpur-heritage-cover.jpg"
     }
   ]
 }

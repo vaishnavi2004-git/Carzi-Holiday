@@ -17,31 +17,48 @@
       "itinerary": [
         {
           "day": "Day 01: Arrive at Bangalore Airport → Coorg",
-          "details": "• On arrival at Bangalore airport, meet and greet with our representative and transfer by road, to Coorg (Approximately 5 hours’ drive). On arrival check in at the hotel. Day at Leisure. You may enjoy on route natural beauty of Bangalore – Mysore-Coorg Road. Overnight stay in Coorg.",
+          "details": [
+            "On arrival at Bangalore airport, meet and greet with our representative and transfer by road to Coorg (approximately 5 hours’ drive).",
+            "On arrival, check in at the hotel.",
+            "Day at leisure. You may enjoy the natural beauty along the Bangalore–Mysore–Coorg Road.",
+            "Overnight stay in Coorg."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/Day2 1.png"
+            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/coorg-hanging-bridge.png"
           ]
         },
         {
           "day": "Day 02: Coorg Sightseeing",
-          "details": "• Today, we will proceed for a full-day excursion to Madikeri, famously known as the ‘Scotland of India.’ The tour includes visits to the Dubare Elephant Camp and the Tibetan Monastery, along with an exploration of the scenic Abbey Falls. Enjoy the evening at leisure followed by an overnight stay at the hotel.",
+          "details": [
+            "Today, proceed for a full-day excursion to Madikeri, famously known as the “Scotland of India.”",
+            "The tour includes visits to the Dubare Elephant Camp and the Tibetan Monastery.",
+            "Explore the scenic Abbey Falls.",
+            "Enjoy the evening at leisure followed by an overnight stay at the hotel."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/Day2 2.png",
-            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/Day3 1.png"
+            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/dubare-elephant-camp.png",
+            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/coorg-rajas-seat-view.png"
           ]
         },
         {
           "day": "Day 03 : Coorg Sightseeing",
-          "details": "• Today, we will proceed for a local sightseeing tour covering key attractions such as Sri Bhagandeshwara Temple, Raja’s Seat, the sacred Cauvery River, Raja’s Tomb, and the scenic Brahmagiri Hills, among others. Later back to hotel for Overnight stay.",
+          "details": [
+            "Today, proceed for a local sightseeing tour covering key attractions such as Sri Bhagandeshwara Temple, Raja’s Seat, the sacred Cauvery River, Raja’s Tomb, and the scenic Brahmagiri Hills, among others.",
+            "Later, return to the hotel for an overnight stay."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/Day3 2.png"
+            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/coorg-rajas-seat-view-2.png"
           ]
         },
         {
           "day": "Day 04 : Departure",
-          "details": "• In the morning check out from hotel and drive to Bangalore airport / Rail station which will take approximately 5 to 6 hours for homeward journey. Tour End.",
+          "details": [
+            "In the morning, check out from the hotel and drive to Bangalore Airport / Railway Station.",
+            "The journey will take approximately 5 to 6 hours.",
+            "Homeward journey. Tour ends."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/Day2 1.png"
+            "/holiday-images/karnataka/Coorg-Small-Break-Holiday/coorg-hanging-bridge.png"
           ]
         }
       ],
@@ -90,46 +107,93 @@
       "itinerary": [
         {
           "day": "Day 01: Arrive at Bangalore Airport → Coorg",
-          "details": "• On arrival at Bangalore airport, meet and greet with our representative and transfer by road, to Coorg (Approximately 5 hours’ drive). On arrival check in at the hotel. Day at Leisure. You may enjoy on route natural beauty of Bangalore – Mysore-Coorg Road. Overnight stay in Coorg.",
+          "details": [
+            "On arrival at Bangalore airport, meet and greet with our representative and transfer by road to Coorg (approximately 5 hours’ drive).",
+            "On arrival, check in at the hotel.",
+            "Day at leisure. You may enjoy the natural beauty along the Bangalore–Mysore–Coorg Road.",
+            "Overnight stay in Coorg."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/image.png"
+            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/coorg-hanging-bridge.png"
           ]
         },
         {
           "day": "Day 02: Coorg Sightseeing",
-          "details": "• Today, we will proceed for a full-day excursion to Madikeri, famously known as the ‘Scotland of India.’ The tour includes visits to the Dubare Elephant Camp and the Tibetan Monastery, along with an exploration of the scenic Abbey Falls. Enjoy the evening at leisure followed by an overnight stay at the hotel.",
+          "details": [
+            "Today, proceed for a full-day excursion to Madikeri, famously known as the “Scotland of India.”",
+            "The tour includes visits to the Dubare Elephant Camp and the Tibetan Monastery.",
+            "Explore the scenic Abbey Falls.",
+            "Enjoy the evening at leisure followed by an overnight stay at the hotel."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/image copy.png",
-            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/image copy 2.png"
+            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/dubare-elephant-camp.png",
+            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/coorg-rajas-seat-view.png"
           ]
         },
         {
           "day": "Day 03 : Coorg Sightseeing",
-          "details": "• Today, we will proceed for a local sightseeing tour covering key attractions such as Sri Bhagandeshwara Temple, Raja’s Seat, the sacred Cauvery River, Raja’s Tomb, and the scenic Brahmagiri Hills, among others. Later back to hotel for Overnight stay.",
+          "details": [
+            "Today, proceed for a local sightseeing tour covering key attractions such as Sri Bhagandeshwara Temple, Raja’s Seat, the sacred Cauvery River, Raja’s Tomb, and the scenic Brahmagiri Hills, among others.",
+            "Later, return to the hotel for an overnight stay."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/image copy 3.png"
+            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/coorg-scenic-hills.png"
           ]
         },
         {
           "day": "Day 04 : Coorg → Wayanad",
-          "details": "• In the morning, In the morning, check out from hotel and drive to Wayanad (approximately 3 hours’ drive). Once arrive in Wayanad, proceed for local sightseeing of Banasura Sagar Dam. Banasura Sagar dam across the Karamanathodu River, a tributary of River Kabini, in Kalpetta, is considered to be the largest earth dam in India and the second largest in Asia. The dam is ideally placed in the foothills of Banasura hills, which got its name from 'Banasura', the son of King Mahabali, the famous ruler of Kerala. It is said that 'Banasura' undertook severe penance on the top of the hills. Banasura hill is the third largest peak in the Western Ghats. Later we will go to explore the beauty of Chembra Peak. If you are an admirer of soothing natural beauty and if you love to have an adventure trip, then Chembra Peak in Wayanad, will be a perfect stop for you. Eight kilometer south of Kalpetta, near to the town of Meppady, lays the highest peak in Wayanad, the Chembra Peak (2,100 m). Chembra peak adjoins Nilgiri hills in Tamil Nadu and Vallarimala in Kozhikode. From the town of Meppady you can reach the peak through walking. Later back to hotel for overnight stay.",
+          "details": [
+            "In the morning, check out from the hotel and drive to Wayanad (approximately 3 hours’ drive).",
+            "Once you arrive in Wayanad, proceed for local sightseeing of Banasura Sagar Dam.",
+            "Banasura Sagar Dam across the Karamanathodu River, a tributary of River Kabini, in Kalpetta, is considered to be the largest earth dam in India and the second largest in Asia.",
+            "The dam is ideally placed in the foothills of Banasura Hills, which got its name from Banasura, the son of King Mahabali, the famous ruler of Kerala.",
+            "It is said that Banasura undertook severe penance on the top of the hills.",
+            "Banasura Hill is the third largest peak in the Western Ghats.",
+            "Later, explore the beauty of Chembra Peak.",
+            "If you are an admirer of soothing natural beauty and love to have an adventure trip, Chembra Peak in Wayanad will be a perfect stop for you.",
+            "Eight kilometres south of Kalpetta, near the town of Meppady, lies the highest peak in Wayanad, Chembra Peak (2,100 m).",
+            "Chembra Peak adjoins the Nilgiri Hills in Tamil Nadu and Vellarimala in Kozhikode.",
+            "From the town of Meppady, you can reach the peak by walking.",
+            "Later, return to the hotel for an overnight stay."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/image copy 4.png",
-            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/image copy 5.png"
+            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/wayanad-lake.png",
+            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/wayanad-misty-hills.png"
           ]
         },
         {
           "day": "Day 05 :  Wayanad",
-          "details": "• Today we will go for full day sightseeing of Wayanad.  First we will go to explore the Kuruva Dweep Island. Kuruva Island is a protected river delta, comprising a cluster of islands over the middle of Kabini River in Wayanad. Spread over 950 acres of land, Kuruva Island is densely populated with rich flora and fauna. The geographical peculiarity of this island makes this place evergreen with a serene ambience. Later we will visit to Pookode Lake. The beautiful freshwater lake in Wayanad, Pookode Lake lays 15 kilometre away from Kalpetta. Nestled between evergreen forest and Western Ghats, the lake is spread over 13 acre and is 40 m deep. This is one of the most preferred tourist destinations in Wayanad.While reaching at this gorgeous lake, you will be experiencing a calm and peaceful environment for tourist. Wayanad Wildlife Sanctuary (Muthanga): Located around 16 km from Sulthan Bathery, this dense reserve is part of the Nilgiri Biosphere Reserve and is known for its elephants, tigers, and birdlife. It is also home to various species of deer, monkeys, birds, butterflies and insects. The forests, be it deciduous or semi-evergreen, provide them with much-needed green cover. It is also where you can occasionally sight tigers. A drive along the road to Muthanga provides a chance to catch these animals in their natural habitat. Soochipara Falls: A stunning 3-tiered waterfall (also known as Sentinel Rock) falling from a height of 650 feet, located near Meppadi. Meenmutty Waterfalls: A more secluded 3-tiered cascade that requires a 1 to 2 km jungle trek to reach. Later back to hotel for overnight stay.",
+          "details": [
+            "Today, proceed for a full-day sightseeing tour of Wayanad.",
+            "First, explore Kuruva Dweep Island.",
+            "Kuruva Island is a protected river delta comprising a cluster of islands over the middle of the Kabini River in Wayanad.",
+            "Spread over 950 acres of land, Kuruva Island is densely populated with rich flora and fauna.",
+            "The geographical peculiarity of this island makes the place evergreen with a serene ambience.",
+            "Later, visit Pookode Lake.",
+            "Pookode Lake is a beautiful freshwater lake in Wayanad, located 15 kilometres from Kalpetta.",
+            "Nestled between evergreen forest and the Western Ghats, the lake is spread over 13 acres and is 40 m deep.",
+            "It is one of the most preferred tourist destinations in Wayanad and offers a calm and peaceful environment.",
+            "Visit Wayanad Wildlife Sanctuary (Muthanga), located around 16 km from Sulthan Bathery.",
+            "The dense reserve is part of the Nilgiri Biosphere Reserve and is known for its elephants, tigers, and birdlife.",
+            "It is also home to various species of deer, monkeys, birds, butterflies and insects.",
+            "The forests, whether deciduous or semi-evergreen, provide the wildlife with much-needed green cover.",
+            "Tigers can occasionally be sighted, and a drive along the road to Muthanga provides a chance to see animals in their natural habitat.",
+            "Visit Soochipara Falls, a stunning 3-tiered waterfall also known as Sentinel Rock, falling from a height of 650 feet near Meppadi.",
+            "Visit Meenmutty Waterfalls, a more secluded 3-tiered cascade requiring a 1 to 2 km jungle trek to reach.",
+            "Later, return to the hotel for an overnight stay."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/image copy 6.png"
+            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/wayanad-green-hills.png"
           ]
         },
         {
           "day": "Day 06 : Departure",
-          "details": "• In the morning check out from hotel and drive to Kozhikode airport / Rail station (Approximately 90 minutes ) for homeward journey. Tour End. Thank You.",
+          "details": [
+            "In the morning, check out from the hotel and drive to Kozhikode Airport / Railway Station (approximately 90 minutes) for the homeward journey.",
+            "Tour ends. Thank you."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/image copy 7.png"
+            "/holiday-images/karnataka/Coorg-With-Wayanad-Holiday/wayanad-river-aerial.png"
           ]
         }
       ],
@@ -178,61 +242,100 @@
       "itinerary": [
         {
           "day": "Day 01: Arrive at Bangalore Airport → Coorg",
-          "details": "• On arrival at Bangalore airport, meet and greet with our representative and transfer by road, to Coorg (5 hrs Approximately). On arrival check in at the hotel. Day at Leisure. You may enjoy on route natural beauty of Bangalore – Mysore-Coorg Road.",
+          "details": [
+            "On arrival at Bangalore airport, meet and greet with our representative and transfer by road to Coorg (approximately 5 hours’ drive).",
+            "On arrival, check in at the hotel.",
+            "Day at leisure. You may enjoy the natural beauty along the Bangalore–Mysore–Coorg Road."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image.png"
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/coorg-hanging-bridge.png"
           ]
         },
         {
           "day": "Day 02: Coorg Sightseeing",
-          "details": "• After breakfast proceed for full day excursion to Madikeri, known as Scotland of India. visit Dubare Elephant Camps., Tebetan Monistry. Return to Coorg, en route visiting Abbey Falls (8 kms). Spend the evening at leisure & stay overnight at hotel.",
+          "details": [
+            "After breakfast, proceed for a full-day excursion to Madikeri, known as the “Scotland of India.”",
+            "Visit Dubare Elephant Camps and the Tibetan Monastery.",
+            "Return to Coorg, en route visiting Abbey Falls (8 km).",
+            "Spend the evening at leisure and stay overnight at the hotel."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image copy.png",
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image copy 2.png"
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/dubare-elephant-camp.png",
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/coorg-rajas-seat-view.png"
           ]
         },
         {
           "day": "Day 03 : Coorg Sightseeing",
-          "details": "• After breakfast, proceed for local sightseeing which includes Sri Bhagandeshwara Temple, Raja’s Seat,Cauveri River,Raja’s Tomb,Bramhagiri Hills etc. Later back to home. Overnight stay in Coorg.",
+          "details": [
+            "After breakfast, proceed for local sightseeing including Sri Bhagandeshwara Temple, Raja’s Seat, Cauvery River, Raja’s Tomb and Brahmagiri Hills.",
+            "Later, return to the hotel for an overnight stay in Coorg."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image copy 3.png"
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/coorg-scenic-hills.png"
           ]
         },
         {
           "day": "Day 04 : Coorg →  Mysore",
-          "details": "• In the morning, check out from hotel and then drive to Mysore (approximately 3 hours’ drive) which is also known as City of Palaces.  On arrival, check in the hotel and freshen up. After refreshment, you can begin your tour by visiting - Mysore Palace, Zoo & Chamundi Hill. Enjoy sound and light show in Brindavan Garden and also visit Krishnarajasagar Dam.On arrival check in at the hotel. Overnight stay in Mysore.",
+          "details": [
+            "In the morning, check out from the hotel and drive to Mysore (approximately 3 hours’ drive), also known as the City of Palaces.",
+            "On arrival, check in at the hotel and freshen up.",
+            "After refreshment, begin the tour by visiting Mysore Palace, Zoo and Chamundi Hill.",
+            "Enjoy the sound and light show in Brindavan Garden.",
+            "Visit Krishnarajasagar Dam.",
+            "On arrival, check in at the hotel and stay overnight in Mysore."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image copy 4.png",
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image copy 5.png"
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/mysore-palace-day.png",
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/mysore-palace-night.png"
           ]
         },
         {
           "day": "Day 05 : Mysore  → Ooty",
-          "details": "• In the morning, check out from hotel . We will take you to the Ooty. Ooty is famous for its beautiful scenery, including sprawling tea estates, verdant hills, serene lakes, and waterfalls. It is a popular destination for its Nilgiri Mountain Railway, botanical gardens, and for its role as a historic summer resort for the British, earning it the nickname \"Switzerland of India\" or \"Queen of Hill Stations\". On arrival, check into hotel. Relax in the hotel or go for walk on the beautiful Ooty lake.  Overnight stay in Ooty.",
+          "details": [
+            "In the morning, check out from the hotel and proceed to Ooty.",
+            "Ooty is famous for its beautiful scenery, including sprawling tea estates, verdant hills, serene lakes and waterfalls.",
+            "It is a popular destination for its Nilgiri Mountain Railway, botanical gardens and its role as a historic summer resort for the British.",
+            "Ooty is known by the nicknames “Switzerland of India” and “Queen of Hill Stations.”",
+            "On arrival, check in to the hotel.",
+            "Relax at the hotel or go for a walk around the beautiful Ooty Lake.",
+            "Overnight stay in Ooty."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image copy 6.png"
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/ooty-hills-view.png"
           ]
         },
         {
           "day": "Day 06 : Ooty",
-          "details": "• In the morning, after having breakfast visit botanical Garden, where you can observe variant species of shrubs and trees. Visit serene places like Lotus Pond, Doda Betta and Kondanadus View Point. enjoy the day leisure by shopping. Overnight stay at Ooty.",
+          "details": [
+            "In the morning, after breakfast, visit the Botanical Garden, where you can observe various species of shrubs and trees.",
+            "Visit serene places such as Lotus Pond, Doddabetta and Kondanadu View Point.",
+            "Enjoy the day at leisure by shopping.",
+            "Overnight stay at Ooty."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image copy 7.png",
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image.png"
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/ooty-botanical-garden.png",
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/coorg-hanging-bridge.png"
           ]
         },
         {
           "day": "Day 07 : Ooty",
-          "details": "• After breakfast, you can visit, Cascading waterfalls such as Klahoti waterfalls and Catherine waterfalls. In evening you can visit Government Museum and Lalith Kala Academy. Overnight stay in Ooty.",
+          "details": [
+            "After breakfast, visit cascading waterfalls such as Klahoti Waterfalls and Catherine Waterfalls.",
+            "In the evening, visit the Government Museum and Lalith Kala Academy.",
+            "Overnight stay in Ooty."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image copy.png"
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/dubare-elephant-camp.png"
           ]
         },
         {
           "day": "Day 08 : Departure",
-          "details": "• In the morning check out from hotel and drive to Bangalore airport / Rail station (Approximately 5 to 6 hours’ drive) for homeward journey. Tour End. Thank You.",
+          "details": [
+            "In the morning, check out from the hotel and drive to Bangalore Airport / Railway Station (approximately 5 to 6 hours’ drive) for the homeward journey.",
+            "Tour ends. Thank you."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/image copy 2.png"
+            "/holiday-images/karnataka/Coorg-Ooty-With-Mysore-Holiday/coorg-rajas-seat-view.png"
           ]
         }
       ],
@@ -281,39 +384,61 @@
       "itinerary": [
         {
           "day": "Day 01: Arrive at Bangalore Airport → Coorg",
-          "details": "• On arrival at Bangalore airport, meet and greet with our representative and transfer by road, to Coorg (Approximately 5 hours’ drive). On arrival check in at the hotel. Day at Leisure. You may enjoy on route natural beauty of Bangalore – Mysore-Coorg Road. Overnight stay in Coorg.",
+          "details": [
+            "On arrival at Bangalore airport, meet and greet with our representative and transfer by road to Coorg (approximately 5 hours’ drive).",
+            "On arrival, check in at the hotel.",
+            "Day at leisure. You may enjoy the natural beauty along the Bangalore–Mysore–Coorg Road.",
+            "Overnight stay in Coorg."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/image.png"
+            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/coorg-hanging-bridge.png"
           ]
         },
         {
           "day": "Day 02: Coorg Sightseeing",
-          "details": "• Today, we will proceed for a full-day excursion to Madikeri, famously known as the ‘Scotland of India.’ The tour includes visits to the Dubare Elephant Camp and the Tibetan Monastery, along with an exploration of the scenic Abbey Falls. Enjoy the evening at leisure followed by an overnight stay at the hotel.",
+          "details": [
+            "Today, proceed for a full-day excursion to Madikeri, famously known as the “Scotland of India.”",
+            "The tour includes visits to the Dubare Elephant Camp and the Tibetan Monastery, along with an exploration of the scenic Abbey Falls.",
+            "Enjoy the evening at leisure followed by an overnight stay at the hotel."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/image copy.png",
-            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/image copy 2.png"
+            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/dubare-elephant-camp.png",
+            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/coorg-rajas-seat-view.png"
           ]
         },
         {
           "day": "Day 03 : Coorg Sightseeing",
-          "details": "• Today, we will proceed for a local sightseeing tour covering key attractions such as Sri Bhagandeshwara Temple, Raja’s Seat, the sacred Cauvery River, Raja’s Tomb, and the scenic Brahmagiri Hills, among others. Later back to hotel for Overnight stay.",
+          "details": [
+            "Today, proceed for a local sightseeing tour covering Sri Bhagandeshwara Temple, Raja’s Seat, the sacred Cauvery River, Raja’s Tomb and the scenic Brahmagiri Hills, among others.",
+            "Later, return to the hotel for an overnight stay."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/image copy 3.png"
+            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/coorg-scenic-hills.png"
           ]
         },
         {
           "day": "Day 04 : Coorg → Mysore",
-          "details": "• In the morning, check out from the hotel and proceed to Mysore, famously known as the ‘City of Palaces.’ Upon arrival, check in to the hotel and freshen up. After refreshment, you can begin your tour by visiting - Mysore Palace, Zoo & Chamundi Hill etc. Enjoy sound and light show in Brindavan Garden and also visit Krishnarajasagar Dam, Karanji Lake etc. Overnight stay at Coorg Hotel.",
+          "details": [
+            "In the morning, check out from the hotel and proceed to Mysore, famously known as the “City of Palaces.”",
+            "Upon arrival, check in to the hotel and freshen up.",
+            "After refreshment, begin the tour by visiting Mysore Palace, Zoo and Chamundi Hill.",
+            "Enjoy the sound and light show in Brindavan Garden.",
+            "Visit Krishnarajasagar Dam and Karanji Lake.",
+            "Overnight stay at Coorg Hotel."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/image copy 4.png",
-            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/image copy 5.png"
+            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/mysore-palace-day.png",
+            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/mysore-palace-night.png"
           ]
         },
         {
           "day": "Day 05 : Departure",
-          "details": "• In the morning check out from hotel and drive to Bangalore airport / Rail station for homeward journey. Tour End.",
+          "details": [
+            "In the morning, check out from the hotel and drive to Bangalore Airport / Railway Station for the homeward journey.",
+            "Tour ends."
+          ],
           "images": [
-            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/image.png"
+            "/holiday-images/karnataka/Coorg-With-Mysore-Holiday/coorg-hanging-bridge.png"
           ]
         }
       ],
@@ -362,46 +487,95 @@
       "itinerary": [
         {
           "day": "Day 01: Arrive at Bangalore Airport → Ooty",
-          "details": "• On arrival at Airport, transfer by road to Ooty which takes approximately 270 km. / 5 to 6 hours drive to reach. Relax at hotel in Ooty. Overnight stay in Ooty.",
+          "details": [
+            "On arrival at Bangalore Airport, transfer by road to Ooty, which takes approximately 270 km / 5 to 6 hours by road.",
+            "Relax at the hotel in Ooty.",
+            "Overnight stay in Ooty."
+          ],
           "images": [
-            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/image.png"
+            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/coonoor-hills-view.png"
           ]
         },
         {
           "day": "Day 02: Ooty",
-          "details": "• In the morning, after having breakfast visit botanical Garden, where you can observe variant species of shrubs and trees. Visit serene places like Lotus Pond, Doda Betta and Kondanadus View Point. enjoy the day leisure by shopping. Overnight stay at Ooty.",
+          "details": [
+            "In the morning, after breakfast, visit the Botanical Garden, where you can observe various species of shrubs and trees.",
+            "Visit serene places such as Lotus Pond, Doddabetta and Kondanadu View Point.",
+            "Enjoy the day at leisure by shopping.",
+            "Overnight stay at Ooty."
+          ],
           "images": [
-            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/image copy.png",
-            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/image copy 2.png"
+            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/ooty-botanical-garden.png",
+            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/ooty-waterfall-cave.png"
           ]
         },
         {
           "day": "Day 03 : Ooty → Coonoor → Ooty",
-          "details": "• After breakfast, you can visit, cascading waterfalls such as Klahoti waterfalls and Catherine waterfalls.  You sightseeing also include visit to Sim’s Park, Law’s Water Falls, Dolphin’s Nose, Highfield Tea Factory, Lambs Rock and enjoy Toy Train experience from Coonoor To Ooty and experience the beauty of nature. In evening you can visit Government Museum and Lalith Kale Academy. Back to hotel for overnight stay in Ooty.",
+          "details": [
+            "After breakfast, visit cascading waterfalls such as Klahoti Waterfalls and Catherine Waterfalls.",
+            "The sightseeing also includes Sim’s Park, Law’s Water Falls, Dolphin’s Nose, Highfield Tea Factory and Lambs Rock.",
+            "Enjoy the Toy Train experience from Coonoor to Ooty and experience the beauty of nature.",
+            "In the evening, visit the Government Museum and Lalith Kala Academy.",
+            "Back to the hotel for an overnight stay in Ooty."
+          ],
           "images": [
-            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/image copy 3.png"
+            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/ooty-tea-plantation-road.png"
           ]
         },
         {
           "day": "Day 04 : Ooty → Wayanad",
-          "details": "• In the morning, In the morning, check out from hotel and drive to Wayanad (approximately 3 hours’ drive). Once arrive in Wayanad, proceed for local sightseeing of Banasura Sagar Dam. Banasura Sagar dam across the Karamanathodu River, a tributary of River Kabini, in Kalpetta, is considered to be the largest earth dam in India and the second largest in Asia. The dam is ideally placed in the foothills of Banasura hills, which got its name from 'Banasura', the son of King Mahabali, the famous ruler of Kerala. It is said that 'Banasura' undertook severe penance on the top of the hills. Banasura hill is the third largest peak in the Western Ghats. Later we will go to explore the beauty of Chembra Peak. If you are an admirer of soothing natural beauty and if you love to have an adventure trip, then Chembra Peak in Wayanad, will be a perfect stop for you. Eight kilometer south of Kalpetta, near to the town of Meppady, lays the highest peak in Wayanad, the Chembra Peak (2,100 m). Chembra peak adjoins Nilgiri hills in Tamil Nadu and Vallarimala in Kozhikode. From the town of Meppady you can reach the peak through walking. Later back to hotel for overnight stay.",
+          "details": [
+            "In the morning, check out from the hotel and drive to Wayanad (approximately 3 hours’ drive).",
+            "Once you arrive in Wayanad, proceed for local sightseeing of Banasura Sagar Dam.",
+            "Banasura Sagar Dam across the Karamanathodu River, a tributary of River Kabini, in Kalpetta, is considered to be the largest earth dam in India and the second largest in Asia.",
+            "The dam is ideally placed in the foothills of Banasura Hills, which got its name from Banasura, the son of King Mahabali, the famous ruler of Kerala.",
+            "It is said that Banasura undertook severe penance on the top of the hills.",
+            "Banasura Hill is the third largest peak in the Western Ghats.",
+            "Later, explore the beauty of Chembra Peak.",
+            "If you are an admirer of soothing natural beauty and love to have an adventure trip, Chembra Peak in Wayanad will be a perfect stop for you.",
+            "Eight kilometres south of Kalpetta, near the town of Meppady, lies the highest peak in Wayanad, Chembra Peak (2,100 m).",
+            "Chembra Peak adjoins the Nilgiri Hills in Tamil Nadu and Vellarimala in Kozhikode.",
+            "From the town of Meppady, you can reach the peak by walking.",
+            "Later, return to the hotel for an overnight stay."
+          ],
           "images": [
-            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/image copy 4.png",
-            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/image copy 5.png"
+            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/wayanad-lake.png",
+            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/wayanad-misty-hills.png"
           ]
         },
         {
           "day": "Day 05 :  Wayanad",
-          "details": "• Today we will go for full day sightseeing of Wayanad.  First we will go to explore the Kuruva Dweep Island. Kuruva Island is a protected river delta, comprising a cluster of islands over the middle of Kabini River in Wayanad. Spread over 950 acres of land, Kuruva Island is densely populated with rich flora and fauna. The geographical peculiarity of this island makes this place evergreen with a serene ambience. Later we will visit to Pookode Lake. The beautiful freshwater lake in Wayanad, Pookode Lake lays 15 kilometre away from Kalpetta. Nestled between evergreen forest and Western Ghats, the lake is spread over 13 acre and is 40 m deep. This is one of the most preferred tourist destinations in Wayanad.While reaching at this gorgeous lake, you will be experiencing a calm and peaceful environment for tourist. Wayanad Wildlife Sanctuary (Muthanga): Located around 16 km from Sulthan Bathery, this dense reserve is part of the Nilgiri Biosphere Reserve and is known for its elephants, tigers, and birdlife. It is also home to various species of deer, monkeys, birds, butterflies and insects. The forests, be it deciduous or semi-evergreen, provide them with much-needed green cover. It is also where you can occasionally sight tigers. A drive along the road to Muthanga provides a chance to catch these animals in their natural habitat. Soochipara Falls: A stunning 3-tiered waterfall (also known as Sentinel Rock) falling from a height of 650 feet, located near Meppadi. Meenmutty Waterfalls: A more secluded 3-tiered cascade that requires a 1 to 2 km jungle trek to reach. Later back to hotel for overnight stay.",
+          "details": [
+            "Today, proceed for a full-day sightseeing tour of Wayanad.",
+            "First, explore Kuruva Dweep Island.",
+            "Kuruva Island is a protected river delta comprising a cluster of islands over the middle of the Kabini River in Wayanad.",
+            "Spread over 950 acres of land, Kuruva Island is densely populated with rich flora and fauna.",
+            "The geographical peculiarity of this island makes the place evergreen with a serene ambience.",
+            "Later, visit Pookode Lake.",
+            "Pookode Lake is a beautiful freshwater lake in Wayanad, located 15 kilometres from Kalpetta.",
+            "Nestled between evergreen forest and the Western Ghats, the lake is spread over 13 acres and is 40 m deep.",
+            "It is one of the most preferred tourist destinations in Wayanad and offers a calm and peaceful environment.",
+            "Visit Wayanad Wildlife Sanctuary (Muthanga), located around 16 km from Sulthan Bathery.",
+            "The dense reserve is part of the Nilgiri Biosphere Reserve and is known for its elephants, tigers and birdlife.",
+            "It is also home to various species of deer, monkeys, birds, butterflies and insects.",
+            "The forests, whether deciduous or semi-evergreen, provide the wildlife with much-needed green cover.",
+            "Tigers can occasionally be sighted, and a drive along the road to Muthanga provides a chance to see these animals in their natural habitat.",
+            "Visit Soochipara Falls, a stunning 3-tiered waterfall also known as Sentinel Rock, falling from a height of 650 feet near Meppadi.",
+            "Visit Meenmutty Waterfalls, a more secluded 3-tiered cascade requiring a 1 to 2 km jungle trek to reach.",
+            "Later, return to the hotel for an overnight stay."
+          ],
           "images": [
-            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/image copy 6.png"
+            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/wayanad-green-hills.png"
           ]
         },
         {
           "day": "Day 06 : Departure",
-          "details": "• In the morning check out from hotel and drive to Kozhikode airport / Rail station (Approximately 90 minutes ) for homeward journey. Tour End. Thank You.",
+          "details": [
+            "In the morning, check out from the hotel and drive to Kozhikode Airport / Railway Station (approximately 90 minutes) for the homeward journey.",
+            "Tour ends. Thank you."
+          ],
           "images": [
-            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/image copy 7.png"
+            "/holiday-images/karnataka/Ooty-Coonoor-Wayanad-Delights/wayanad-river-aerial.png"
           ]
         }
       ],
@@ -450,23 +624,84 @@
       "itinerary": [
         {
           "day": "Day 01: Goa → Gokarna (Karnataka)",
-          "details": "• On arrival at Goa Airport, begin the road journey to Gokarna (approximately 3 hours / 125 km).\n• Gokarna is known for its ancient pilgrimage sites, pristine Konkan beaches and relaxed coastal atmosphere.\n• Visit Mahabaleshwar Temple, the spiritual heart of Gokarna and home to the revered Atmalinga of Lord Shiva.\n• Visit Maha Ganapati Temple, traditionally considered the first stop for pilgrims before visiting Mahabaleshwar Temple.\n• Explore Kudle Beach, Half Moon Beach and Paradise Beach.\n• Overnight stay in Gokarna."
+          "images": [
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/gokarna-beach.png"
+          ],
+          "details": [
+            "On arrival at Goa Airport, start the road journey to Gokarna.",
+            "Gokarna is approximately 3 hours’ drive (125 km) from Goa.",
+            "Gokarna is famous for its unique blend of ancient Hindu pilgrimage sites and unspoiled, cliff-backed beaches.",
+            "Located on the pristine Konkan coast of Karnataka, it draws both devout pilgrims and free-spirited travelers seeking a laid-back, scenic alternative to Goa.",
+            "Visit Mahabaleshwar Temple, the spiritual heart of the town.",
+            "Mahabaleshwar Temple is considered one of the seven Mukti Kshetras (places of salvation) in Karnataka and houses the revered Atmalinga of Lord Shiva.",
+            "Visit Maha Ganapati Temple, traditionally the first stop for pilgrims before they visit the main Shiva shrine.",
+            "Explore Kudle Beach, Half Moon Beach and Paradise Beach.",
+            "Overnight stay in Gokarna."
+          ]
         },
         {
           "day": "Day 02: Gokarna Sightseeing",
-          "details": "• Visit Yana Caves, located approximately 50 km away and known for their striking black limestone rock formations.\n• Explore Mirjan Fort, a historic 17th-century fort known for laterite architecture and panoramic views.\n• Visit Om Beach, famous for its naturally Om-shaped shoreline, water sports and beach shacks.\n• Enjoy scenic sunset views from the hilltops overlooking the Arabian Sea.\n• Return to the hotel.\n• Overnight stay in Gokarna."
+          "images": [
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/yana-rocks.png",
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/mirjan-fort-aerial-view.png",
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/gokarna-beach-aerial.png"
+          ],
+          "details": [
+            "Explore Yana Caves, located about 50 km away and famous for striking, massive black limestone rock formations set deep in the lush Western Ghats.",
+            "Visit Mirjan Fort, a 17th-century historic fort known for its laterite stone architecture and panoramic views.",
+            "Visit Om Beach, naturally shaped into the sacred Hindu symbol “Om” and known for water sports and vibrant beach shacks.",
+            "Enjoy scenic sunset views from the hilltops overlooking the beach, offering panoramic views of the Arabian Sea and opportunities for photography.",
+            "Later, return to the hotel.",
+            "Overnight stay in Gokarna."
+          ]
         },
         {
           "day": "Day 03: Gokarna → Honnavar",
-          "details": "• Proceed from Gokarna to Honnavar, a serene coastal town where the Sharavathi River meets the Arabian Sea.\n• Explore the backwater mangrove forests of Honnavar.\n• Enjoy a peaceful backwater boat ride through palm-fringed estuaries.\n• Experience mangrove tunnels, lotus-covered water, calm backwaters and opportunities for bird watching and photography.\n• Overnight stay in Honnavar."
+          "images": [
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/honnavar-bridge.png",
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/honnavar-backwaters.png"
+          ],
+          "details": [
+            "In the morning, proceed to explore Honnavar.",
+            "Honnavar is a serene coastal port town in Karnataka, famous for the breathtaking estuary where the Sharavathi River meets the Arabian Sea.",
+            "It is renowned for lush mangrove forests, peaceful backwater boat rides and the pristine, Blue Flag-certified Kasarkod Eco Beach.",
+            "On arrival, explore the backwater mangrove forest by boat.",
+            "Backwater boating offers serene rides through palm-fringed estuaries, with opportunities for bird-watching and photography.",
+            "Every route is chosen for its beauty, including lotus-covered water, mangrove tunnels and open skies reflected on calm stretches.",
+            "Overnight stay in Honnavar."
+          ]
         },
         {
           "day": "Day 04: Honnavar → Murdeshwar → Honnavar",
-          "details": "• Explore the Sharavathi Kandla Mangrove Boardwalk, a wooden pathway through dense mangrove forests.\n• Walk approximately 1.5 km through the mangrove area and enjoy the unique eco-tourism experience.\n• Proceed to Murdeshwar, a coastal pilgrimage town in Karnataka’s Uttara Kannada district.\n• Visit Murudeshwara Temple and see the towering Lord Shiva statue.\n• Explore the Raja Gopura and enjoy the coastal surroundings along the Arabian Sea.\n• Return to Honnavar.\n• Overnight stay in Honnavar."
+          "images": [
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/honnavar-mangrove-boardwalk.png",
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/honnavar-forest-boardwalk.png",
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/murudeshwar-shiva-statue.png"
+          ],
+          "details": [
+            "Explore the natural beauty of Honnavar.",
+            "Visit the Sharavathi Kandla Mangrove Boardwalk, a beautiful wooden pathway winding directly through dense mangrove forests and offering an immersive eco-tourism experience.",
+            "After walking for around 1.5 km, reach the major attraction of the walkway: a narrow wooden walkway built across an island-like area in the middle of the mangrove forest, offering a wonderful experience.",
+            "Later, proceed to Murdeshwara, a coastal pilgrimage town in Karnataka’s Uttara Kannada district.",
+            "Murdeshwara contains the world’s third tallest Shiva statue, as well as the Murudeshwara Temple.",
+            "The town is famous for the world’s second-tallest Lord Shiva statue (123 feet).",
+            "Nestled along the Arabian Sea, it attracts tourists and devotees who visit the main temple, explore the towering 20-story Raja Gopura and dive at nearby Netrani Island.",
+            "Return to Honnavar."
+          ]
         },
         {
           "day": "Day 05: Honnavar → Karwar → Goa Departure",
-          "details": "• Depart from Honnavar and proceed towards Karwar while returning to Goa.\n• Explore Karwar, a picturesque coastal town where the Kali River meets the Arabian Sea.\n• Visit Devbagh Beach, known for its island-like setting and water activities such as snorkeling, kayaking and banana boat rides.\n• Visit the Kali Bridge for panoramic views of the Western Ghats, river and sea.\n• Proceed to Goa Airport / Railway Station for onward journey.\n• Tour ends."
+          "images": [
+            "/holiday-images/karnataka/Gokarna–Honnavar–Murdeshwar-Holiday/honnavar-beach.png"
+          ],
+          "details": [
+            "In the morning, leave for Karwar while returning to Goa.",
+            "Karwar is a picturesque coastal town in Karnataka, famous for its pristine, crowd-free beaches where the Kali River meets the Arabian Sea.",
+            "Visit Devbagh Beach, located a short boat ride away and famous for water sports such as snorkeling, kayaking and banana boat rides.",
+            "Visit the Kali Bridge, spanning the Kali River as it flows into the sea and providing spectacular panoramic views of the Western Ghats and the estuary.",
+            "After visiting the above places, proceed to Goa Airport / Railway Station.",
+            "Tour ends."
+          ]
         }
       ],
       "rates": [
@@ -514,19 +749,70 @@
       "itinerary": [
         {
           "day": "Day 01: Bangalore → Hampi",
-          "details": "• On arrival at Bangalore (Bengaluru) Airport / Railway Station, begin the road journey to Hampi.\n• The journey is approximately 343 km / 7 hours by road.\n• Hampi is renowned as the world’s largest open-air museum and was the former capital of the Vijayanagara Empire.\n• On arrival, check in to the hotel.\n• Overnight stay in Hampi."
+          "images": [
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-virupaksha-temple.png"
+          ],
+          "details": [
+            "On arrival at Bangalore (Bengaluru) Airport / Railway Station, we will pick you up and take you by road to Hampi.",
+            "The journey is approximately 343 km / 7 hours by road.",
+            "Hampi is famous for being the “world’s largest open-air museum.”",
+            "As the UNESCO-listed former capital of the mighty Vijayanagara Empire, it is celebrated for its 14th-century Dravidian architecture, mythological significance and surreal landscape of giant granite boulders.",
+            "On arrival, check in to the hotel.",
+            "Overnight stay in Hampi."
+          ]
         },
         {
           "day": "Day 02: Hampi Sightseeing",
-          "details": "• Explore the Stone Chariot at the Vijaya Vittala Temple, an iconic monument famously featured on the Indian ₹50 currency note.\n• Visit the Vijaya Vittala Temple and experience its renowned musical pillars.\n• Visit Virupaksha Temple, an active place of worship dedicated to Lord Shiva.\n• Explore the Hemakuta Hill Temples and enjoy panoramic views of Hampi’s rocky landscape.\n• Return to the hotel.\n• Overnight stay in Hampi."
+          "images": [
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-stone-chariot.png",
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-temple-complex.png",
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-aerial-ruins.png"
+          ],
+          "details": [
+            "Today, explore some historical places of Hampi.",
+            "The Stone Chariot is located at the Vijaya Vittala Temple and is designed to look like a traditional Indian temple chariot.",
+            "The Stone Chariot is famously featured on the Indian ₹50 currency note.",
+            "The Vijaya Vittala Temple is also celebrated for its ornate musical pillars that resonate with different notes of classical music when tapped.",
+            "Visit Virupaksha Temple, an active and functioning place of worship dedicated to Lord Shiva and the crowning jewel of Hampi’s sacred centre.",
+            "Visit the Hemakuta Hill Temples, a cluster of ancient pre-Vijayanagara temples offering panoramic views of the rocky landscape and serving as a prime spot for sunrise and sunset.",
+            "Return to the hotel.",
+            "Overnight stay in Hampi."
+          ]
         },
         {
           "day": "Day 03: Hampi Historical Sightseeing",
-          "details": "• Visit Lotus Mahal and the Zenana Enclosure in the Royal Centre.\n• Explore the nearby Elephant Stables, where royal elephants were once housed.\n• Visit Lakshmi Narasimha Temple and see Hampi’s large monolithic Narasimha sculpture.\n• Visit Hazara Rama Temple, known for its detailed Ramayana carvings.\n• Visit Anjanadri Hill and the Anjaneya Temple, traditionally associated with the birthplace of Lord Hanuman.\n• Relax at Sanapur Lake and enjoy a traditional coracle boat ride.\n• Visit Matanga Hill, the highest point in Hampi, for panoramic views of the ruins, river and surrounding boulder landscape.\n• Return to the hotel.\n• Overnight stay in Hampi."
+          "images": [
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-temple-interior.png",
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-stone-carvings.png",
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-boulder-landscape.png",
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-lake-rocks.png",
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-sunset-viewpoint.png"
+          ],
+          "details": [
+            "Today, visit the other historical places of Hampi.",
+            "Explore Lotus Mahal and the Zenana Enclosure in the Royal Centre.",
+            "Lotus Mahal is a two-story palace with a distinctive lotus-like design blending Hindu and Islamic architectural styles.",
+            "Nearby, view the domed Elephant Stables, where royal elephants were once housed.",
+            "Visit Lakshmi Narasimha Temple, home to Hampi’s largest monolithic sculpture.",
+            "The fierce, 6.7-metre-tall statue of Lord Narasimha, the lion-avatar of Vishnu, is carved from a single boulder.",
+            "Visit Hazara Rama Temple, situated in the centre of the royal enclosure and famous for heavily carved walls depicting the epic story of the Ramayana in sequential detail.",
+            "Visit Anjanadri Hill and the Anjaneya Temple, located across the Tungabhadra River and reached by 575 steps; the temple is believed to be the birthplace of Lord Hanuman.",
+            "Relax at Sanapur Lake and take a traditional coracle boat ride.",
+            "Visit Matanga Hill, the highest point in Hampi, offering unparalleled 360-degree views of the ruins, river and surrounding boulders.",
+            "Matanga Hill is a popular, albeit steep, 30-minute hike for sunset.",
+            "Later, return to the hotel for an overnight stay."
+          ]
         },
         {
           "day": "Day 04: Hampi → Bangalore Departure",
-          "details": "• In the morning, check out from the hotel.\n• Proceed with the return journey to Bangalore by road.\n• The drive takes approximately 7 hours.\n• Arrive in Bangalore for onward journey.\n• Tour ends."
+          "images": [
+            "/holiday-images/karnataka/Hampi-Holidays/hampi-scenic-valley.png"
+          ],
+          "details": [
+            "In the morning, check out from the hotel and proceed with the return journey to Bangalore.",
+            "The drive will take approximately 7 hours, ensuring a comfortable transfer back to the city.",
+            "Tour ends."
+          ]
         }
       ],
       "rates": [

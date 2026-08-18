@@ -18,7 +18,7 @@ import NewLogin from "./pages/NewLogin";
 import DriverSignup from "./pages/DriverSignup";
 import DriverRegister from "./pages/DriverRegister";
 import DriverDashboard from "./pages/driver/Dashboard.new";
-import { AEditPacakge, ANewPacakge, AdminHolidayHome, AdminHolidayPackages, ALogin, AHolidayData, ANavBar, Admin } from '@admin';
+import { AEditPacakge, ANewPacakge, AdminHolidayHome, AdminHolidayPackages, ALogin, AHolidayData, Admin } from '@admin';
 import { LocationDetails, LocationInfo, BookNow, BookingCompleted, HolidayForm, FileUpload } from "@holiday";
 import BookingConfirmation from "./pages/BookingConfirmation";
 import TestEmail from "./pages/TestEmail";
@@ -205,10 +205,7 @@ function App() {
             />
             {/* Admin routes */}
             <Route path="admin" element={
-              <>
-                <ANavBar />
-                <Outlet />
-              </>
+              <Outlet />
             }>
               <Route index element={<Admin />} />
               <Route path="holiday" element={<AdminHolidayHome />} />

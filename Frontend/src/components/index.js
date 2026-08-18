@@ -10,8 +10,6 @@ import Pricing_Section from './Pricing_Section'
 import TruncatedText from './TruncatedText'
 import Itenary from './Itenary'
 import MultiStepForm from './MultiStepForm'
-import ASideBar from '../admin/components/ASideBar'
-import ANavBar from '../admin/components/ANavBar'
 import GuestCountInput from './GuestCountInput'
 import HeaderHome from './HeaderHome'
 import Grids from './Grids'
@@ -23,7 +21,7 @@ import Hero2 from './Hero2'
 export {
     Features, Header, Footer, Newsletter, BookForm, Hero, Pricing_Section, TruncatedText,
     Itenary, FaqSection, MultiStepForm,
-    ASideBar, ANavBar, GuestCountInput, HeaderHome, LPHero, Grids, SpinnerComponent, ScrollToTop,
+    GuestCountInput, HeaderHome, LPHero, Grids, SpinnerComponent, ScrollToTop,
     AuthCheck, Hero2
 
 }

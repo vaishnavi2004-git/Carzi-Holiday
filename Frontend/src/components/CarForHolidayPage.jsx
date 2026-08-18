@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import {
   getState,
-  getPackagesByState,
+  subscribeToState,
 } from "../utils/holidayPackages";
 import vehicles from "../vehicles.json";
 import { getAuth, onAuthStateChanged } from "firebase/auth";
@@ -32,44 +32,73 @@ export default function CarForHolidayPage() {
     return () => unsubscribe();
   }, []);
 
-  useEffect(() => {
+useEffect(() => {
+  if (!searchQuery) {
+    setSelectedState({
+      bgImage: "",
+      packages: [],
+    });
 
-    const loadPackages = async () => {
+    return;
+  }
 
-      if (!searchQuery) return;
+  const stateName = searchQuery
+    .split(" ")
+    .map(
+      (word) =>
+        word.charAt(0).toUpperCase() +
+        word.slice(1)
+    )
+    .join(" ");
 
-      try {
+  let unsubscribe = () => {};
 
-        const stateName = searchQuery
-          .split(" ")
-          .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-          .join(" ");
+  const startRealtimeListener = async () => {
+    try {
+      const state = await getState(stateName);
 
-        const state = await getState(stateName);
+      unsubscribe = subscribeToState(
+        stateName,
+        ({ state: realtimeState, packages }) => {
+          setSelectedState({
+            bgImage:
+              realtimeState?.bgImage ||
+              state?.bgImage ||
+              "",
+            packages,
+          });
+        },
+        (error) => {
+          console.error(
+            "Realtime holiday package error:",
+            error
+          );
 
-        const packages = await getPackagesByState(stateName);
+          setSelectedState({
+            bgImage: "",
+            packages: [],
+          });
+        }
+      );
+    } catch (error) {
+      console.error(
+        "Failed to start holiday package listener:",
+        error
+      );
 
-        setSelectedState({
-          bgImage: state?.bgImage || "",
-          packages,
-        });
+      setSelectedState({
+        bgImage: "",
+        packages: [],
+      });
+    }
+  };
 
-      } catch (err) {
+  startRealtimeListener();
 
-        console.error(err);
-
-        setSelectedState({
-          bgImage: "",
-          packages: [],
-        });
-
-      }
-
-    };
-
-    loadPackages();
-
-  }, [searchQuery]);
+  return () => {
+    unsubscribe();
+  };
+}, [searchQuery]);
 
   const updateGuestCount = (pkgIndex, value) => {
     setGuestCounts((prev) => {
