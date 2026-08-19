@@ -538,7 +538,7 @@ export default function ItineraryModal({
                         className="
                           ml-0
                           sm:ml-[52px]
-                          space-y-5
+                          space-y-3
                         "
                       >
                         {content.map((block) => {

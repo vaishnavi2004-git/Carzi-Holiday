@@ -20,24 +20,208 @@
       "duration": "4 Days / 3 Nights",
       "itinerary": [
         {
-          "day": "Day 01 : Pune → Shirdi",
-          "image": "/holiday-images/shirdi/shirdi-sai-baba-temple.png",
-          "details": "🚗 Journey\n\n• Start early morning from Pune and drive to Shirdi.\n\n• Shirdi is one of Maharashtra's most famous pilgrimage destinations and the home of Shri Sai Baba.\n\n🛕 Shri Sai Baba Temple\n\n• Visit the sacred Shri Sai Baba Temple.\n• Take Darshan and seek blessings.\n• Thousands of devotees from across the world visit this holy shrine every day.\n\n🏡 Sai Heritage Village\n\n• Explore Sai Heritage Village.\n• Experience beautifully recreated scenes from Sai Baba's life.\n• Enjoy the peaceful surroundings.\n\n🎡 Sai Teerth Devotional Theme Park\n\n• Visit India's first devotional theme park.\n• Enjoy interactive shows based on Sai Baba's life.\n\n🏨 Overnight Stay\n\n• Overnight stay at Shirdi."
+          "day": "Day 01 : Pune To Shirdi ",
+          "image": "/holiday-images/shirdi/shri-sai-baba-temple.png",
+          "images": [
+            "/holiday-images/shirdi/shirdi-sai-baba-temple.png",
+            "/holiday-images/shirdi/sai-heritage-village.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "In the morning, we will start journey from Pune to Shirdi. "
+            },
+            {
+              "type": "text",
+              "text": "Shirdi is a town in the state of Maharashtra, in western India. It's known as the former home of revered spiritual leader Sai Baba, and as a major pilgrimage site."
+            },
+            {
+              "type": "text",
+              "text": "Shri Sai Baba Temple visit "
+            },
+            {
+              "type": "text",
+              "text": "Once arrive in Shirdi, you will go for Shri Sai Baba Darshan ( Pray ). everyday thousands of people from all over the world come all the way to this holy temple to receive blessings. "
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/shirdi/shirdi-sai-baba-temple.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Sai Heritage Village"
+            },
+            {
+              "type": "text",
+              "text": "Sai heritage village in Shirdi is a combination of Pilgrimage & Picnic together, it is a beautiful location with Historical facets and Natures goodness!"
+            },
+            {
+              "type": "text",
+              "text": "Sai Teerth, Devotional Theme Park"
+            },
+            {
+              "type": "text",
+              "text": "‘Sai Teerth’ Devotional Theme Park is India’s 1st devotional park, where you can have a Divine and mesmerizing experience! "
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/shirdi/sai-heritage-village.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Shirdi. "
+            }
+          ],
+          "details": "In the morning, we will start journey from Pune to Shirdi. \n\nShirdi is a town in the state of Maharashtra, in western India. It's known as the former home of revered spiritual leader Sai Baba, and as a major pilgrimage site.\n\nShri Sai Baba Temple visit \n\nOnce arrive in Shirdi, you will go for Shri Sai Baba Darshan ( Pray ). everyday thousands of people from all over the world come all the way to this holy temple to receive blessings. \n\nSai Heritage Village\n\nSai heritage village in Shirdi is a combination of Pilgrimage & Picnic together, it is a beautiful location with Historical facets and Natures goodness!\n\nSai Teerth, Devotional Theme Park\n\n‘Sai Teerth’ Devotional Theme Park is India’s 1st devotional park, where you can have a Divine and mesmerizing experience! \n\nOvernight stay in Shirdi. "
         },
         {
-          "day": "Day 02 : Shirdi → Ajanta Caves → Chhatrapati Sambhaji Nagar (195 km | 4–5 hrs)",
-          "image": "/holiday-images/shirdi/ajanta-caves.png",
-          "details": "🍽️ Morning\n\n• After breakfast, drive to Chhatrapati Sambhaji Nagar.\n\n🏙️ About the City\n\n• Formerly known as Aurangabad.\n• Famous for UNESCO World Heritage Sites.\n• Known for Bibi Ka Maqbara, Himroo fabrics, 52 historic gates and rich Mughal history.\n\n🪨 Ajanta Caves\n\n• Visit the UNESCO World Heritage Site.\n• Explore ancient Buddhist caves dating back to the 2nd century BC.\n• Admire beautiful murals, sculptures and monasteries.\n• Walk through the caves overlooking the Waghora River.\n\n✨ Highlights\n\n• Chaityagrihas (Prayer Halls).\n• Viharas (Monasteries).\n• Ancient Buddhist paintings.\n\n🏨 Overnight Stay\n\n• Check-in to hotel.\n• Overnight stay at Chhatrapati Sambhaji Nagar."
+          "day": "Day 02 :  Shirdi To Ajanta Caves - Chatrapati Sambhaji Nagar   ( Approximately 195 km /  4 to 5 hours’ drive ) . ",
+          "image": "/holiday-images/shirdi/ajanta-caves-1.png",
+          "images": [
+            "/holiday-images/shirdi/ajanta-caves.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "Arrival at Pune Airport.  On arrival, we will take you to Chatrapati Sambhaji Nagar. Chhatrapati Sambhaji Nagar (formerly Aurangabad) is famous for its rich history and architecture, especially its UNESCO World Heritage Sites, the Ajanta and Ellora Caves. The city is also known as the \"City of Gates\" due to the 52 gates built around it, a local delicacy called Naan Khaliya, and the luxury Himroo fabric. Other notable sites include the Bibi Ka Maqbara, the Valley of the Sufi Saints, and the Bhadra Maruti Temple.  "
+            },
+            {
+              "type": "text",
+              "text": "Visit to Ajanta Caves : "
+            },
+            {
+              "type": "text",
+              "text": "The first Buddhist cave monuments at Ajanta date from the 2nd and 1st centuries B.C. During the Gupta period (5th and 6th centuries A.D.), many more richly decorated caves were added to the original group. The paintings and sculptures of Ajanta, considered masterpieces of Buddhist religious art, have had a considerable artistic influence."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/shirdi/ajanta-caves.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The caves at Ajanta are excavated out of a vertical cliff above the left bank of the river Waghora in the hills of Ajanta. They are thirty in number, including the unfinished ones, of which five (caves 9, 10, 19, 26 and 29) are chaityagrihas (sanctuary) and the rest, sangharamas or viharas (monastery). The caves are connected with the river by rock-cut staircases."
+            },
+            {
+              "type": "text",
+              "text": "After visiting overnight stay in Hotel. "
+            }
+          ],
+          "details": "Arrival at Pune Airport.  On arrival, we will take you to Chatrapati Sambhaji Nagar. Chhatrapati Sambhaji Nagar (formerly Aurangabad) is famous for its rich history and architecture, especially its UNESCO World Heritage Sites, the Ajanta and Ellora Caves. The city is also known as the \"City of Gates\" due to the 52 gates built around it, a local delicacy called Naan Khaliya, and the luxury Himroo fabric. Other notable sites include the Bibi Ka Maqbara, the Valley of the Sufi Saints, and the Bhadra Maruti Temple.  \n\nVisit to Ajanta Caves : \n\nThe first Buddhist cave monuments at Ajanta date from the 2nd and 1st centuries B.C. During the Gupta period (5th and 6th centuries A.D.), many more richly decorated caves were added to the original group. The paintings and sculptures of Ajanta, considered masterpieces of Buddhist religious art, have had a considerable artistic influence.\n\nThe caves at Ajanta are excavated out of a vertical cliff above the left bank of the river Waghora in the hills of Ajanta. They are thirty in number, including the unfinished ones, of which five (caves 9, 10, 19, 26 and 29) are chaityagrihas (sanctuary) and the rest, sangharamas or viharas (monastery). The caves are connected with the river by rock-cut staircases.\n\nAfter visiting overnight stay in Hotel. "
         },
         {
-          "day": "Day 03 : Ellora Caves & Shri Grishneshwar Jyotirlinga",
+          "day": "Day 03  :  Ellora Caves &  Shri Ghrishneshwar Jyotirlinga",
           "image": "/holiday-images/shirdi/ellora-caves.png",
-          "details": "🍽️ Morning\n\n• Breakfast at the hotel.\n• Proceed for local sightseeing.\n\n🪨 Ellora Caves\n\n• Visit the UNESCO World Heritage Site.\n• Explore 34 magnificent rock-cut caves.\n• Discover Buddhist, Hindu and Jain monuments.\n• Witness one of India's finest examples of ancient rock-cut architecture.\n\n🛕 Shri Grishneshwar Jyotirlinga\n\n• Visit one of the twelve sacred Jyotirlingas.\n• Dedicated to Lord Shiva.\n• Admire the beautifully carved temple architecture.\n• Seek blessings at this revered shrine.\n\n✨ Highlights\n\n• Intricate stone carvings.\n• Ancient temple pillars.\n• Historic sculptures.\n\n🏨 Overnight Stay\n\n• Return to hotel.\n• Overnight stay."
+          "images": [
+            "/holiday-images/shirdi/ellora-caves.png",
+            "/holiday-images/shirdi/grishneshwar-jyotirlinga.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "In the morning, after breakfast in the hotel, we will start to visit local sightseeing which include Ellora Caves, Shri Ghrishneshwar Jyotirlinga."
+            },
+            {
+              "type": "text",
+              "text": "Ellora Caves: "
+            },
+            {
+              "type": "text",
+              "text": "Ellora is an archaeological site, 30 km (19 mi) built by the Rashtrakuta rulers. Well known for its monumental caves, Ellora is a World Heritage Site. Ellora represents the epitome of Indian rock-cut architecture. "
+            },
+            {
+              "type": "text",
+              "text": "These 34 monasteries and temples, extending over more than 2 km, were dug side by side in the wall of a high basalt cliff, not far from Chatrapati Sambhaji Nagar, in Maharashtra state, India.  "
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/shirdi/ellora-caves.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Ellora, with its uninterrupted sequence of monuments dating from A.D. 600 to 1000, brings the civilization of ancient India to life. Not only is the Ellora complex a unique artistic creation and a technological exploit but, with its sanctuaries devoted to Buddhism, Hinduism and Jainism, it illustrates the spirit of tolerance that was characteristic of ancient India."
+            },
+            {
+              "type": "text",
+              "text": "Shri Ghrishneshwar Jyotirlinga : "
+            },
+            {
+              "type": "text",
+              "text": "We will driver to visit  Shri Ghrishneshwar Jyotirlinga. Grishneshwar Temple is one of the oldest temples located in Sambhaji Nagar, Maharashtra. Grishneshwar Jyotirling temple is dedicated to Lord Shiva and is considered the last Jyotirlinga among the twelve Jyotirlingas. This is the only Jyotirlinga temple in India, where you can find the carving of god Shiva, Goddess Parvati, god Ganesha, and Kartikeya sitting on Nandi with Goddess Mother Ganga on God Shiva’s forehead on top of the temple in white stone, which can be clearly seen from the south entry of the temple."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/shirdi/grishneshwar-jyotirlinga.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "On one of the pillars of the temple, there is a beautifully carved sculpture of an elephant and Nandi. This carving is considered a symbol of the Hari-Har meeting (the meeting of Lord Vishnu and Lord Shiva). Additionally, the temple has 24 pillars adorned with horizontal sculptures of Yakshas, which signify that the Yakshas are carrying the entire weight of the temple on their shoulders and backs."
+            },
+            {
+              "type": "text",
+              "text": "Later back to hotel for overnight stay. "
+            }
+          ],
+          "details": "In the morning, after breakfast in the hotel, we will start to visit local sightseeing which include Ellora Caves, Shri Ghrishneshwar Jyotirlinga.\n\nEllora Caves: \n\nEllora is an archaeological site, 30 km (19 mi) built by the Rashtrakuta rulers. Well known for its monumental caves, Ellora is a World Heritage Site. Ellora represents the epitome of Indian rock-cut architecture. \n\nThese 34 monasteries and temples, extending over more than 2 km, were dug side by side in the wall of a high basalt cliff, not far from Chatrapati Sambhaji Nagar, in Maharashtra state, India.  \n\nEllora, with its uninterrupted sequence of monuments dating from A.D. 600 to 1000, brings the civilization of ancient India to life. Not only is the Ellora complex a unique artistic creation and a technological exploit but, with its sanctuaries devoted to Buddhism, Hinduism and Jainism, it illustrates the spirit of tolerance that was characteristic of ancient India.\n\nShri Ghrishneshwar Jyotirlinga : \n\nWe will driver to visit  Shri Ghrishneshwar Jyotirlinga. Grishneshwar Temple is one of the oldest temples located in Sambhaji Nagar, Maharashtra. Grishneshwar Jyotirling temple is dedicated to Lord Shiva and is considered the last Jyotirlinga among the twelve Jyotirlingas. This is the only Jyotirlinga temple in India, where you can find the carving of god Shiva, Goddess Parvati, god Ganesha, and Kartikeya sitting on Nandi with Goddess Mother Ganga on God Shiva’s forehead on top of the temple in white stone, which can be clearly seen from the south entry of the temple.\n\nOn one of the pillars of the temple, there is a beautifully carved sculpture of an elephant and Nandi. This carving is considered a symbol of the Hari-Har meeting (the meeting of Lord Vishnu and Lord Shiva). Additionally, the temple has 24 pillars adorned with horizontal sculptures of Yakshas, which signify that the Yakshas are carrying the entire weight of the temple on their shoulders and backs.\n\nLater back to hotel for overnight stay. "
         },
         {
-          "day": "Day 04 : Daulatabad Fort → Pune",
-          "image": "/holiday-images/shirdi/daulatabad-fort.png",
-          "details": "🍽️ Morning\n\n• Breakfast and hotel check-out.\n\n🏰 Daulatabad Fort\n\n• Visit the historic Daulatabad Fort.\n• Explore one of India's strongest hill forts.\n• Walk through secret passages and massive fortification walls.\n• Experience the famous 'Black Hole' labyrinth.\n• Enjoy breathtaking panoramic views from the fort.\n\n📸 Highlights\n\n• Ancient military architecture.\n• Scenic viewpoints.\n• Historic defence system.\n\n🚗 Return Journey\n\n• Drive back to Pune.\n\n🎉 Tour Ends\n\n• Return with unforgettable memories."
+          "day": "Day 03 : Chatrapati Sambhaji Nagar Sightseeing & then drive back To Pune . ",
+          "image": "/holiday-images/shirdi/daulatabad-fort-1.png",
+          "images": [
+            "/holiday-images/shirdi/daulatabad-fort.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "Daulatabad Fort  : "
+            },
+            {
+              "type": "text",
+              "text": "Daulatabad Fort is absolutely worth visiting if you love history and adventure. Located just 15 km from Aurangabad (Chhatrapati Sambhajinagar), it is an architectural marvel featuring a steep, 750-step climb to the summit. The fortress is renowned for its ingenious, labyrinth-like defense traps and spectacular panoramic views."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/shirdi/daulatabad-fort.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": " The fort sits atop a 200-meter-high conical hill. It features sheer, scarped rock faces that made climbing impossible, a deep moat once infested with crocodiles, and massive defensive walls divided into multiple independent sections. "
+            },
+            {
+              "type": "text",
+              "text": "The \"Black Hole\" Labyrinth:"
+            },
+            {
+              "type": "text",
+              "text": " The only pathway to the top is a steep, winding, and incredibly complex maze carved directly into the rock. It is designed with dark, confusing tunnels, false doors, and tricky dead-ends specifically meant to disorient, trap, and wear down invading armies."
+            },
+            {
+              "type": "text",
+              "text": "After exploring Daulatabad fort, we will drive to Pune for homeward journey. Tour End. "
+            }
+          ],
+          "details": "Daulatabad Fort  : \n\nDaulatabad Fort is absolutely worth visiting if you love history and adventure. Located just 15 km from Aurangabad (Chhatrapati Sambhajinagar), it is an architectural marvel featuring a steep, 750-step climb to the summit. The fortress is renowned for its ingenious, labyrinth-like defense traps and spectacular panoramic views.\n\n The fort sits atop a 200-meter-high conical hill. It features sheer, scarped rock faces that made climbing impossible, a deep moat once infested with crocodiles, and massive defensive walls divided into multiple independent sections. \n\nThe \"Black Hole\" Labyrinth:\n\n The only pathway to the top is a steep, winding, and incredibly complex maze carved directly into the rock. It is designed with dark, confusing tunnels, false doors, and tricky dead-ends specifically meant to disorient, trap, and wear down invading armies.\n\nAfter exploring Daulatabad fort, we will drive to Pune for homeward journey. Tour End. "
         }
       ],
       "kiloLimits": [
@@ -87,19 +271,149 @@
       "duration": "3 Days / 2 Nights",
       "itinerary": [
         {
-          "day": "Day 01 : Pune → Ajanta Caves → Chhatrapati Sambhaji Nagar (Approx. 350 km | 5–6 hrs)",
-          "image": "/holiday-images/ajanta-ellora/ajanta-caves.png",
-          "details": "🚗 Journey\n\n• Start early morning from Pune.\n• Drive to Chhatrapati Sambhaji Nagar (formerly Aurangabad).\n\n🏙️ About Chhatrapati Sambhaji Nagar\n\n• Known as the City of Gates.\n• Famous for Ajanta & Ellora Caves (UNESCO World Heritage Sites).\n• Visit the historic city known for Himroo fabrics, Bibi Ka Maqbara and rich Mughal heritage.\n\n🪨 Ajanta Caves\n\n• Explore the world-famous Ajanta Caves.\n• Buddhist caves dating back to the 2nd & 1st century BC.\n• Admire ancient paintings, sculptures and beautifully carved monasteries.\n• Walk through the caves overlooking the scenic Waghora River.\n\n✨ Highlights\n\n• UNESCO World Heritage Site.\n• Ancient Buddhist Art.\n• Rock-cut Chaityas & Viharas.\n\n🏨 Overnight Stay\n\n• Check-in at the hotel.\n• Overnight stay at Chhatrapati Sambhaji Nagar."
+          "day": "Day 01 :  Pune To Ajanta Caves - Chatrapati Sambhaji Nagar   ( Approximately 350 km /  5 to 6 hours drive ) . ",
+          "image": "/holiday-images/ajanta-ellora/ajanta-caves-1.png",
+          "images": [
+            "/holiday-images/ajanta-ellora/ajanta-caves.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "Arrival at Pune Airport.  On arrival, we will take you to Chatrapati Sambhaji Nagar. Chhatrapati Sambhaji Nagar (formerly Aurangabad) is famous for its rich history and architecture, especially its UNESCO World Heritage Sites, the Ajanta and Ellora Caves. The city is also known as the \"City of Gates\" due to the 52 gates built around it, a local delicacy called Naan Khaliya, and the luxury Himroo fabric. Other notable sites include the Bibi Ka Maqbara, the Valley of the Sufi Saints, and the Bhadra Maruti Temple.  "
+            },
+            {
+              "type": "text",
+              "text": "Visit to Ajanta Caves : "
+            },
+            {
+              "type": "text",
+              "text": "The first Buddhist cave monuments at Ajanta date from the 2nd and 1st centuries B.C. During the Gupta period (5th and 6th centuries A.D.), many more richly decorated caves were added to the original group. The paintings and sculptures of Ajanta, considered masterpieces of Buddhist religious art, have had a considerable artistic influence."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+               
+                "/holiday-images/ajanta-ellora/ajanta-caves.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The caves at Ajanta are excavated out of a vertical cliff above the left bank of the river Waghora in the hills of Ajanta. They are thirty in number, including the unfinished ones, of which five (caves 9, 10, 19, 26 and 29) are chaityagrihas (sanctuary) and the rest, sangharamas or viharas (monastery). The caves are connected with the river by rock-cut staircases."
+            },
+            {
+              "type": "text",
+              "text": "After visiting overnight stay in Hotel. "
+            }
+          ],
+          "details": "Arrival at Pune Airport.  On arrival, we will take you to Chatrapati Sambhaji Nagar. Chhatrapati Sambhaji Nagar (formerly Aurangabad) is famous for its rich history and architecture, especially its UNESCO World Heritage Sites, the Ajanta and Ellora Caves. The city is also known as the \"City of Gates\" due to the 52 gates built around it, a local delicacy called Naan Khaliya, and the luxury Himroo fabric. Other notable sites include the Bibi Ka Maqbara, the Valley of the Sufi Saints, and the Bhadra Maruti Temple.  \n\nVisit to Ajanta Caves : \n\nThe first Buddhist cave monuments at Ajanta date from the 2nd and 1st centuries B.C. During the Gupta period (5th and 6th centuries A.D.), many more richly decorated caves were added to the original group. The paintings and sculptures of Ajanta, considered masterpieces of Buddhist religious art, have had a considerable artistic influence.\n\nThe caves at Ajanta are excavated out of a vertical cliff above the left bank of the river Waghora in the hills of Ajanta. They are thirty in number, including the unfinished ones, of which five (caves 9, 10, 19, 26 and 29) are chaityagrihas (sanctuary) and the rest, sangharamas or viharas (monastery). The caves are connected with the river by rock-cut staircases.\n\nAfter visiting overnight stay in Hotel. "
         },
         {
-          "day": "Day 02 : Ellora Caves & Shri Grishneshwar Jyotirlinga",
+          "day": "Day 02  :  Ellora Caves &  Shri Ghrishneshwar Jyotirlinga",
           "image": "/holiday-images/ajanta-ellora/ellora-caves.png",
-          "details": "🍽️ Morning\n\n• Breakfast at the hotel.\n• Proceed for full-day sightseeing.\n\n🪨 Ellora Caves\n\n• Visit the UNESCO World Heritage Site.\n• Explore 34 magnificent rock-cut caves.\n• Discover Buddhist, Hindu and Jain monuments built into basalt cliffs.\n• Witness one of India's finest examples of ancient rock-cut architecture.\n\n🛕 Shri Grishneshwar Jyotirlinga\n\n• Visit one of the twelve sacred Jyotirlingas dedicated to Lord Shiva.\n• Admire the beautiful stone carvings and temple architecture.\n• Seek blessings at this revered pilgrimage site.\n\n✨ Highlights\n\n• UNESCO World Heritage Site.\n• Kailasa Temple.\n• Ancient sculptures and carvings.\n• Sacred Jyotirlinga Darshan.\n\n🏨 Overnight Stay\n\n• Return to the hotel.\n• Overnight stay at Chhatrapati Sambhaji Nagar."
+          "images": [
+            "/holiday-images/ajanta-ellora/ellora-caves.png",
+            "/holiday-images/ajanta-ellora/grishneshwar-jyotirlinga.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "In the morning, after breakfast in the hotel, we will start to visit local sightseeing which include Ellora Caves, Shri Ghrishneshwar Jyotirlinga."
+            },
+            {
+              "type": "text",
+              "text": "Ellora Caves: "
+            },
+            {
+              "type": "text",
+              "text": "Ellora is an archaeological site, 30 km (19 mi) built by the Rashtrakuta rulers. Well known for its monumental caves, Ellora is a World Heritage Site. Ellora represents the epitome of Indian rock-cut architecture. "
+            },
+            {
+              "type": "text",
+              "text": "These 34 monasteries and temples, extending over more than 2 km, were dug side by side in the wall of a high basalt cliff, not far from Chatrapati Sambhaji Nagar, in Maharashtra state, India.  "
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/ajanta-ellora/ellora-caves.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Ellora, with its uninterrupted sequence of monuments dating from A.D. 600 to 1000, brings the civilization of ancient India to life. Not only is the Ellora complex a unique artistic creation and a technological exploit but, with its sanctuaries devoted to Buddhism, Hinduism and Jainism, it illustrates the spirit of tolerance that was characteristic of ancient India."
+            },
+            {
+              "type": "text",
+              "text": "Shri Ghrishneshwar Jyotirlinga : "
+            },
+            {
+              "type": "text",
+              "text": "We will driver to visit  Shri Ghrishneshwar Jyotirlinga. Grishneshwar Temple is one of the oldest temples located in Sambhaji Nagar, Maharashtra. Grishneshwar Jyotirling temple is dedicated to Lord Shiva and is considered the last Jyotirlinga among the twelve Jyotirlingas. This is the only Jyotirlinga temple in India, where you can find the carving of god Shiva, Goddess Parvati, god Ganesha, and Kartikeya sitting on Nandi with Goddess Mother Ganga on God Shiva’s forehead on top of the temple in white stone, which can be clearly seen from the south entry of the temple."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/ajanta-ellora/grishneshwar-jyotirlinga.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "On one of the pillars of the temple, there is a beautifully carved sculpture of an elephant and Nandi. This carving is considered a symbol of the Hari-Har meeting (the meeting of Lord Vishnu and Lord Shiva). Additionally, the temple has 24 pillars adorned with horizontal sculptures of Yakshas, which signify that the Yakshas are carrying the entire weight of the temple on their shoulders and backs."
+            },
+            {
+              "type": "text",
+              "text": "Later back to hotel for overnight stay. "
+            }
+          ],
+          "details": "In the morning, after breakfast in the hotel, we will start to visit local sightseeing which include Ellora Caves, Shri Ghrishneshwar Jyotirlinga.\n\nEllora Caves: \n\nEllora is an archaeological site, 30 km (19 mi) built by the Rashtrakuta rulers. Well known for its monumental caves, Ellora is a World Heritage Site. Ellora represents the epitome of Indian rock-cut architecture. \n\nThese 34 monasteries and temples, extending over more than 2 km, were dug side by side in the wall of a high basalt cliff, not far from Chatrapati Sambhaji Nagar, in Maharashtra state, India.  \n\nEllora, with its uninterrupted sequence of monuments dating from A.D. 600 to 1000, brings the civilization of ancient India to life. Not only is the Ellora complex a unique artistic creation and a technological exploit but, with its sanctuaries devoted to Buddhism, Hinduism and Jainism, it illustrates the spirit of tolerance that was characteristic of ancient India.\n\nShri Ghrishneshwar Jyotirlinga : \n\nWe will driver to visit  Shri Ghrishneshwar Jyotirlinga. Grishneshwar Temple is one of the oldest temples located in Sambhaji Nagar, Maharashtra. Grishneshwar Jyotirling temple is dedicated to Lord Shiva and is considered the last Jyotirlinga among the twelve Jyotirlingas. This is the only Jyotirlinga temple in India, where you can find the carving of god Shiva, Goddess Parvati, god Ganesha, and Kartikeya sitting on Nandi with Goddess Mother Ganga on God Shiva’s forehead on top of the temple in white stone, which can be clearly seen from the south entry of the temple.\n\nOn one of the pillars of the temple, there is a beautifully carved sculpture of an elephant and Nandi. This carving is considered a symbol of the Hari-Har meeting (the meeting of Lord Vishnu and Lord Shiva). Additionally, the temple has 24 pillars adorned with horizontal sculptures of Yakshas, which signify that the Yakshas are carrying the entire weight of the temple on their shoulders and backs.\n\nLater back to hotel for overnight stay. "
         },
         {
-          "day": "Day 03 : Chhatrapati Sambhaji Nagar → Daulatabad Fort → Pune",
-          "image": "/holiday-images/ajanta-ellora/daulatabad-fort.png",
-          "details": "🍽️ Morning\n\n• Breakfast at the hotel.\n• Check-out and begin sightseeing.\n\n🏰 Daulatabad Fort\n\n• Visit the magnificent Daulatabad Fort.\n• Explore one of India's strongest hill forts.\n• Walk through massive fortification walls, secret passages and the famous 'Black Hole' labyrinth.\n• Enjoy breathtaking panoramic views from the fort.\n\n📸 Highlights\n\n• Ancient military architecture.\n• Historic defence system.\n• Scenic viewpoints.\n\n🚗 Return Journey\n\n• Begin the drive back to Pune.\n\n🎉 Tour Ends\n\n• Return with wonderful memories of Maharashtra's rich heritage."
+          "day": "Day 03 : Chatrapati Sambhaji Nagar Sightseeing & then drive back To Pune . ",
+          "image": "/holiday-images/ajanta-ellora/daulatabad-fort-1.png",
+          "images": [
+            
+            "/holiday-images/ajanta-ellora/daulatabad-fort.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "Daulatabad Fort  : "
+            },
+            {
+              "type": "text",
+              "text": "Daulatabad Fort is absolutely worth visiting if you love history and adventure. Located just 15 km from Aurangabad (Chhatrapati Sambhajinagar), it is an architectural marvel featuring a steep, 750-step climb to the summit. The fortress is renowned for its ingenious, labyrinth-like defense traps and spectacular panoramic views."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                
+                "/holiday-images/ajanta-ellora/daulatabad-fort.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": " The fort sits atop a 200-meter-high conical hill. It features sheer, scarped rock faces that made climbing impossible, a deep moat once infested with crocodiles, and massive defensive walls divided into multiple independent sections. "
+            },
+            {
+              "type": "text",
+              "text": "The \"Black Hole\" Labyrinth:"
+            },
+            {
+              "type": "text",
+              "text": " The only pathway to the top is a steep, winding, and incredibly complex maze carved directly into the rock. It is designed with dark, confusing tunnels, false doors, and tricky dead-ends specifically meant to disorient, trap, and wear down invading armies."
+            },
+            {
+              "type": "text",
+              "text": "After exploring Daulatabad fort, we will drive to Pune for homeward journey. Tour End. "
+            }
+          ],
+          "details": "Daulatabad Fort  : \n\nDaulatabad Fort is absolutely worth visiting if you love history and adventure. Located just 15 km from Aurangabad (Chhatrapati Sambhajinagar), it is an architectural marvel featuring a steep, 750-step climb to the summit. The fortress is renowned for its ingenious, labyrinth-like defense traps and spectacular panoramic views.\n\n The fort sits atop a 200-meter-high conical hill. It features sheer, scarped rock faces that made climbing impossible, a deep moat once infested with crocodiles, and massive defensive walls divided into multiple independent sections. \n\nThe \"Black Hole\" Labyrinth:\n\n The only pathway to the top is a steep, winding, and incredibly complex maze carved directly into the rock. It is designed with dark, confusing tunnels, false doors, and tricky dead-ends specifically meant to disorient, trap, and wear down invading armies.\n\nAfter exploring Daulatabad fort, we will drive to Pune for homeward journey. Tour End. "
         }
       ],
       "kiloLimits": [
@@ -148,19 +462,173 @@
       "duration": "3 Days / 2 Nights",
       "itinerary": [
         {
-          "day": "Day 01 : Pune → Nashik",
+          "day": "Day 1: Panchavati and Central Nashik",
           "image": "/holiday-images/nashik/panchavati.png",
-          "details": "🚗 Journey\n\n• Early morning departure from Pune to Nashik.\n• Arrive and begin the spiritual tour of Nashik.\n\n📍 Panchavati\n\n• Visit one of the holiest places associated with Lord Rama.\n• Explore the sacred ghats and temples.\n\n📍 Ramkund\n\n• Holy bathing tank where Lord Rama is believed to have performed rituals for his father.\n\n📍 Kalaram Temple\n\n• Visit the famous temple dedicated to Lord Rama.\n• Admire the magnificent black stone idol.\n\n📍 Sita Gufa & Kapileshwar Temple\n\n• Explore the sacred cave associated with Goddess Sita.\n• Visit the nearby Kapileshwar Temple.\n\n📍 Muktidham Temple\n\n• Built entirely with white marble.\n• Houses replicas of all 12 Jyotirlingas.\n\n🏨 Overnight Stay\n\n• Check-in to hotel.\n• Overnight stay at Nashik."
+          "images": [
+            "/holiday-images/nashik/panchavati.png",
+            "/holiday-images/nashik/muktidham-temple.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "Your trip will start early from Pune, so you can explore the heart of Nashik by the afternoon."
+            },
+            {
+              "type": "text",
+              "text": "Once arrive, you will visit the below places : "
+            },
+            {
+              "type": "text",
+              "text": "Panchavati Area: The epicenter of Nashik’s spiritual life."
+            },
+            {
+              "type": "text",
+              "text": "Panchavati is a significant pilgrimage and historic neighborhood in Nashik, Maharashtra. Located on the left bank of the Godavari River, it is highly revered by Hindus as the site where Lord Rama, Sita, and Lakshmana lived during their exile. "
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/nashik/panchavati.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The area gets its name from five sacred banyan trees. "
+            },
+            {
+              "type": "text",
+              "text": "Ramkund: The sacred bathing tank where Lord Rama is said to have bathed."
+            },
+            {
+              "type": "text",
+              "text": "According to Hindu mythology, Lord Ram and Sita used this tank for ablutions during their Vanavas (exile). It is also believed that Ram performed his father's funeral rites here, leading to its name as Asthi Vilaya Tirtha. "
+            },
+            {
+              "type": "text",
+              "text": "Kalaram Temple: A stunning black stone temple housing a magnificent idol of Lord Rama."
+            },
+            {
+              "type": "text",
+              "text": "Sita Gufa & Kapileshwar Temple: Located a short walk from Ramkund."
+            },
+            {
+              "type": "text",
+              "text": "According to the Hindu epic Ramayana, Sita Gufa (Sita's Cave) in Nashik is the sacred site where Goddess Sita was sheltered by Lakshmana during a demon attack, and from which she was ultimately abducted by the demon king Ravana. It is one of the holiest landmarks in the Panchavati area."
+            },
+            {
+              "type": "text",
+              "text": "Muktidham Temple: "
+            },
+            {
+              "type": "text",
+              "text": "Located on the outskirts (Sinnar route), this striking temple is made entirely of white marble and features replicas of all 12 Jyotirlingas. "
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/nashik/muktidham-temple.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Muktidham Temple is a prominent Hindu temple located in the Nashik Road suburb of Nashik, Maharashtra. Built entirely from white Makrana marble, it is famous for housing replicas of all 12 Jyotirlingas and walls intricately inscribed with the 18 chapters of the Bhagavad Gita."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Nashik. "
+            }
+          ],
+          "details": "Your trip will start early from Pune, so you can explore the heart of Nashik by the afternoon.\n\nOnce arrive, you will visit the below places : \n\nPanchavati Area: The epicenter of Nashik’s spiritual life.\n\nPanchavati is a significant pilgrimage and historic neighborhood in Nashik, Maharashtra. Located on the left bank of the Godavari River, it is highly revered by Hindus as the site where Lord Rama, Sita, and Lakshmana lived during their exile. \n\nThe area gets its name from five sacred banyan trees. \n\nRamkund: The sacred bathing tank where Lord Rama is said to have bathed.\n\nAccording to Hindu mythology, Lord Ram and Sita used this tank for ablutions during their Vanavas (exile). It is also believed that Ram performed his father's funeral rites here, leading to its name as Asthi Vilaya Tirtha. \n\nKalaram Temple: A stunning black stone temple housing a magnificent idol of Lord Rama.\n\nSita Gufa & Kapileshwar Temple: Located a short walk from Ramkund.\n\nAccording to the Hindu epic Ramayana, Sita Gufa (Sita's Cave) in Nashik is the sacred site where Goddess Sita was sheltered by Lakshmana during a demon attack, and from which she was ultimately abducted by the demon king Ravana. It is one of the holiest landmarks in the Panchavati area.\n\nMuktidham Temple: \n\nLocated on the outskirts (Sinnar route), this striking temple is made entirely of white marble and features replicas of all 12 Jyotirlingas. \n\nMuktidham Temple is a prominent Hindu temple located in the Nashik Road suburb of Nashik, Maharashtra. Built entirely from white Makrana marble, it is famous for housing replicas of all 12 Jyotirlingas and walls intricately inscribed with the 18 chapters of the Bhagavad Gita.\n\nOvernight stay in Nashik. "
         },
         {
-          "day": "Day 02 : Trimbakeshwar & Local Sightseeing",
+          "day": "Day 02 :  Nashik ",
           "image": "/holiday-images/nashik/trimbakeshwar-temple.png",
-          "details": "🍽️ Morning\n\n• Breakfast at the hotel.\n• Drive towards Trimbakeshwar.\n\n🛕 Trimbakeshwar Jyotirlinga\n\n• Visit one of the twelve sacred Jyotirlingas.\n• Located at the foothills of Brahmagiri Mountain.\n• Seek blessings at this revered Shiva temple.\n\n🌊 Kushavarta Kund\n\n• Visit the sacred pond believed to be the origin of River Godavari.\n• A holy place where pilgrims take a ritual bath.\n\n🪨 Pandavleni (Trirashmi) Caves\n\n• Explore the ancient Buddhist rock-cut caves.\n• Admire sculptures and carvings dating back to the 1st Century BCE.\n\n🏨 Overnight Stay\n\n• Return to Nashik.\n• Overnight stay at the hotel."
+          "images": [
+            "/holiday-images/nashik/trimbakeshwar-temple.png",
+            "/holiday-images/nashik/pandavleni-caves.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "Trimbakeshwar Jyotirlinga & other sightseeing."
+            },
+            {
+              "type": "text",
+              "text": "Head to Trimbakeshwar early to beat the heavy crowds."
+            },
+            {
+              "type": "text",
+              "text": "Trimbakeshwar is famous as the only shrine in India where Lord Brahma, Lord Vishnu, and Lord Shiva are worshipped together within a single, three-faced Jyotirlinga."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/nashik/trimbakeshwar-temple.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Trimbakeshwar Shiva Temple: "
+            },
+            {
+              "type": "text",
+              "text": "Located about 30 km (1 hour) from Nashik, this is one of the 12 revered Jyotirlingas in India. It is located at the foothills of the Brahmagiri mountain, where the Godavari River originates."
+            },
+            {
+              "type": "text",
+              "text": "Kushavarta Kund: "
+            },
+            {
+              "type": "text",
+              "text": "The holy sacred pond where pilgrims take a dip before entering the temple. Kushavarta Kund is a highly sacred, 21-foot-deep holy bathing tank located in the heart of Trimbakeshwar, Nashik (Maharashtra). Just 400 meters from the main Trimbakeshwar Jyotirlinga Temple, it is revered in Hindu mythology as the symbolic origin and reappearance point of the sacred Godavari River"
+            },
+            {
+              "type": "text",
+              "text": "Pandavleni Caves: "
+            },
+            {
+              "type": "text",
+              "text": "On your way back , stop at these ancient rock-cut Buddhist caves located on the Trirashmi hills. "
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                "/holiday-images/nashik/pandavleni-caves.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The Pandavleni Caves (or Trirashmi Caves) are a group of 24 ancient rock-cut caves carved between the 1st century BCE and 3rd century CE."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Nashik."
+            }
+          ],
+          "details": "Trimbakeshwar Jyotirlinga & other sightseeing.\n\nHead to Trimbakeshwar early to beat the heavy crowds.\n\nTrimbakeshwar is famous as the only shrine in India where Lord Brahma, Lord Vishnu, and Lord Shiva are worshipped together within a single, three-faced Jyotirlinga.\n\nTrimbakeshwar Shiva Temple: \n\nLocated about 30 km (1 hour) from Nashik, this is one of the 12 revered Jyotirlingas in India. It is located at the foothills of the Brahmagiri mountain, where the Godavari River originates.\n\nKushavarta Kund: \n\nThe holy sacred pond where pilgrims take a dip before entering the temple. Kushavarta Kund is a highly sacred, 21-foot-deep holy bathing tank located in the heart of Trimbakeshwar, Nashik (Maharashtra). Just 400 meters from the main Trimbakeshwar Jyotirlinga Temple, it is revered in Hindu mythology as the symbolic origin and reappearance point of the sacred Godavari River\n\nPandavleni Caves: \n\nOn your way back , stop at these ancient rock-cut Buddhist caves located on the Trirashmi hills. \n\nThe Pandavleni Caves (or Trirashmi Caves) are a group of 24 ancient rock-cut caves carved between the 1st century BCE and 3rd century CE.\n\nOvernight stay in Nashik."
         },
         {
-          "day": "Day 03 : Bhimashankar → Pune",
-          "image": "/holiday-images/nashik/muktidham-temple.png",
-          "details": "🍽️ Morning\n\n• Breakfast and hotel check-out.\n\n🛕 Bhimashankar Jyotirlinga\n\n• Drive through the scenic Sahyadri Hills.\n• Visit one of the twelve sacred Jyotirlingas dedicated to Lord Shiva.\n• Enjoy the peaceful surroundings and seek blessings.\n\n✨ Highlights\n\n• Scenic mountain drive.\n• Spiritual Darshan.\n• Beautiful forest landscape.\n\n🚗 Return Journey\n\n• Drive back to Pune.\n\n🎉 Tour Ends\n\n• Return with wonderful spiritual memories."
+          "day": "Day 03 :  Shree Kshetra Bhimashankar  - Pune. ",
+          "image": null,
+          "images": [],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "Bhimashankar is an ancient shrine situated in the Sahyadri hills in the state of Maharashtra. Bhimashankar temple is one of the well-known Jyotirlinga, amongst the twelve jyotirlingas situated all over India. Bhimashankar is located in the village of Bhorgiri 50 km north west of Khed, near Pune. It is located 125 km away from Pune in the ghat region of the Sahyadri hill. "
+            },
+            {
+              "type": "text",
+              "text": "Later we will drop you back to Pune. Tour End. "
+            }
+          ],
+          "details": "Bhimashankar is an ancient shrine situated in the Sahyadri hills in the state of Maharashtra. Bhimashankar temple is one of the well-known Jyotirlinga, amongst the twelve jyotirlingas situated all over India. Bhimashankar is located in the village of Bhorgiri 50 km north west of Khed, near Pune. It is located 125 km away from Pune in the ghat region of the Sahyadri hill. \n\nLater we will drop you back to Pune. Tour End. "
         }
       ],
       "kiloLimits": [
@@ -209,19 +677,270 @@
       "duration": "3 Days / 2 Nights",
       "itinerary": [
         {
-          "day": "Day 01 : Pune → Morgaon → Siddhatek → Theur",
-          "image": "/holiday-images/ashtavinayak/mayureshwar-ganesh.png",
-          "details": "🚗 Journey Begins\n\n• Start early morning from Pune.\n• Begin the sacred Ashtavinayak Yatra.\n\n🛕 Morgaon – Mayureshwar Ganpati\n\n• Visit the first and most important temple of the Ashtavinayak circuit.\n• Learn about Lord Ganesha defeating the demon Sindurasura.\n• Take Darshan and seek blessings.\n\n🛕 Siddhatek – Siddhivinayak Temple\n\n• Visit the temple where Lord Vishnu attained Siddhi through penance.\n• One of the most sacred Ganesh temples in Maharashtra.\n\n🛕 Theur – Chintamani Ganpati\n\n• Visit the famous Chintamani Temple.\n• Explore its rich history connected with the Maratha Empire.\n\n🏨 Overnight Stay\n\n• Overnight stay at Pune or nearby area."
+          "day": "Day 01 :  Pune → Morgaon → Siddhatek → Theur",
+          "image": "/holiday-images/ashtavinayak/morgaon-ganpati-temple.png",
+          "images": [
+            "/holiday-images/ashtavinayak/mayureshwar-temple.png",
+            "/holiday-images/ashtavinayak/mayureshwar-ganesh.png",
+            "/holiday-images/ashtavinayak/siddhatek-temple.png",
+            "/holiday-images/ashtavinayak/siddhatek-ganesh.png",
+            "/holiday-images/ashtavinayak/theur-temple.png",
+            "/holiday-images/ashtavinayak/theur-ganesh.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "In the morning, we will start the journey for Ashtavinayak Darshan from Pune. "
+            },
+            {
+              "type": "text",
+              "text": "Morgaon Ganpati- Mayureshwar Ganpati. "
+            },
+            {
+              "type": "text",
+              "text": "We will first visit to  Morgaon Ganpati. "
+            },
+            {
+              "type": "text",
+              "text": "Mythology : The story of Morgaon revolves around Lord Ganesha taking the form of Mayureshwar to defeat a powerful demon named Sindurasura. "
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/ashtavinayak/mayureshwar-temple.png",
+                "/holiday-images/ashtavinayak/mayureshwar-ganesh.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Located about 80 km from Pune, it is the first and most prominent temple of the sacred Ashtavinayak pilgrimage.  "
+            },
+            {
+              "type": "text",
+              "text": "Shri Siddhivinayak Temple Siddhatek. "
+            },
+            {
+              "type": "text",
+              "text": "Later we will visit to Shri Siddhivinayak Temple Siddhatek.  "
+            },
+            {
+              "type": "text",
+              "text": "It is located in Ahilyanagar district. It is approximately 60 km from Mayureshwar Temple. "
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/ashtavinayak/siddhatek-temple.png",
+                "/holiday-images/ashtavinayak/siddhatek-ganesh.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The story of Siddhatek Ganpati centers on Lord Vishnu, who attained ultimate success (Siddhi) at this site after a grueling penance to defeat the invincible demons Madhu and Kaitabha. "
+            },
+            {
+              "type": "text",
+              "text": "Take the Darshan ( Pray ) of Shri Siddhivinayak Ganpati and relax a little. "
+            },
+            {
+              "type": "text",
+              "text": "Theur : Chintamani Ganpati Temple "
+            },
+            {
+              "type": "text",
+              "text": "Later we will drive to Theur. The Chintamani Ganpati Temple in Theur which is in Pune district, (Maharashtra) is one of the revered Ashtavinayak (eight Ganesha) shrines. "
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/ashtavinayak/theur-temple.png",
+                "/holiday-images/ashtavinayak/theur-ganesh.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Its history is defined by ancient mythology, the 17th-century Bhakti movement, and deep patronage from the Maratha Empire. "
+            },
+            {
+              "type": "text",
+              "text": "After darshan, we will do overnight stay in nearby area of Theur or convenient place in Pune. "
+            }
+          ],
+          "details": "In the morning, we will start the journey for Ashtavinayak Darshan from Pune. \n\nMorgaon Ganpati- Mayureshwar Ganpati. \n\nWe will first visit to  Morgaon Ganpati. \n\nMythology : The story of Morgaon revolves around Lord Ganesha taking the form of Mayureshwar to defeat a powerful demon named Sindurasura. \n\nLocated about 80 km from Pune, it is the first and most prominent temple of the sacred Ashtavinayak pilgrimage.  \n\nShri Siddhivinayak Temple Siddhatek. \n\nLater we will visit to Shri Siddhivinayak Temple Siddhatek.  \n\nIt is located in Ahilyanagar district. It is approximately 60 km from Mayureshwar Temple. \n\nThe story of Siddhatek Ganpati centers on Lord Vishnu, who attained ultimate success (Siddhi) at this site after a grueling penance to defeat the invincible demons Madhu and Kaitabha. \n\nTake the Darshan ( Pray ) of Shri Siddhivinayak Ganpati and relax a little. \n\nTheur : Chintamani Ganpati Temple \n\nLater we will drive to Theur. The Chintamani Ganpati Temple in Theur which is in Pune district, (Maharashtra) is one of the revered Ashtavinayak (eight Ganesha) shrines. \n\nIts history is defined by ancient mythology, the 17th-century Bhakti movement, and deep patronage from the Maratha Empire. \n\nAfter darshan, we will do overnight stay in nearby area of Theur or convenient place in Pune. "
         },
         {
-          "day": "Day 02 : Pune → Ranjangaon → Ozar → Lenyadri",
-          "image": "/holiday-images/ashtavinayak/ranjangaon-ganesh.png",
-          "details": "🍽️ Morning\n\n• Breakfast and continue the pilgrimage.\n\n🛕 Ranjangaon – Mahaganapati\n\n• Visit the temple where Lord Shiva worshipped Lord Ganesha before defeating Tripurasura.\n\n🛕 Ozar – Vighneshwar Ganapati\n\n• Famous for its golden dome and beautiful Peshwa-style architecture.\n• Associated with the legend of Ganesha defeating Vighnasura.\n\n🛕 Lenyadri – Girijatmaj Ganpati\n\n• Visit the only Ashtavinayak temple located inside a Buddhist cave.\n• Lord Ganesha is worshipped here in his child form.\n\n✨ Highlights\n\n• Ancient cave temple.\n• Scenic hill views.\n• Spiritual experience.\n\n🏨 Overnight Stay\n\n• Overnight stay near Junnar/Pune."
+          "day": "Day : 02 : Pune – Ranjangaon → Ozar → Lenyadri. ",
+          "image": "/holiday-images/ashtavinayak/ranjangaon-temple.png",
+          "images": [
+            "/holiday-images/ashtavinayak/ranjangaon-temple.png",
+            "/holiday-images/ashtavinayak/ranjangaon-ganesh.png",
+            "/holiday-images/ashtavinayak/ozar-temple.png",
+            "/holiday-images/ashtavinayak/ozar-ganesh.png",
+            "/holiday-images/ashtavinayak/lenyadri-temple.png",
+            "/holiday-images/ashtavinayak/lenyadri-ganesh.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "Ranjangaon Ganpati Temple  - Mahaganapati"
+            },
+            {
+              "type": "text",
+              "text": "In the morning, after getting fresh, we will drive to Ranjangaon Ganpati Temple  - Mahaganapati Darshan (Pray ).  Ranjangaon Ganpati also known as Shri Mahaganpati Temple is a Hindu temple dedicated to Lord Ganesha, one of the most revered deities in Hinduism. Situated in the village of Ranjangaon within the Shirur taluka of Pune district, Maharashtra. "
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/ashtavinayak/ranjangaon-temple.png",
+                "/holiday-images/ashtavinayak/ranjangaon-ganesh.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Built between the 9th and 10th centuries, it holds deep mythological significance as the site where Lord Shiva invoked Ganesha to defeat the demon Tripurasura. "
+            },
+            {
+              "type": "text",
+              "text": "Ozar - Shree Vigneshwara Ganapati."
+            },
+            {
+              "type": "text",
+              "text": "After completing darshan of Maha Ganpati, we will drive to Ozar - Shree Vigneshwara Ganapati. This Ganpati Temple is approximately 66 km from Ranjangaon Ganpati. "
+            },
+            {
+              "type": "text",
+              "text": "It is highly celebrated for its mythological ties to Ganesha defeating the demon of obstacles, its unique golden dome, and its striking Peshwa-style architecture.  (the \"Lord of/Remover of obstacles\"). "
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/ashtavinayak/ozar-temple.png",
+                "/holiday-images/ashtavinayak/ozar-ganesh.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "According to Hindu legend, Ganesha defeated the demon Vignasura here, who repented and requested that his name forever be associated with Ganesha.  "
+            },
+            {
+              "type": "text",
+              "text": "After taking Darshan of Shri Vigneshwara Ganpati, we will drive to Lenyadri. "
+            },
+            {
+              "type": "text",
+              "text": "Lenyadri Ganpati temple : Shri Girijatmaj. "
+            },
+            {
+              "type": "text",
+              "text": "The Lenyadri Ganpati temple (Shri Girijatmaj) is an ancient rock-cut shrine located in Cave 7 of the Lenyadri Buddhist caves near Junnar, Maharashtra."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/ashtavinayak/lenyadri-temple.png",
+                "/holiday-images/ashtavinayak/lenyadri-ganesh.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Lord Ganesha as \"Girijatmaj\" (the son of Goddess Parvati or Girija). This is the only Ashtavinayak temple where Ganesha is worshipped in his child form. The caves were originally carved by Buddhist monks between the 1st and 3rd centuries AD as a monastery complex.  Lenyadri is highly revered because Hindu scriptures, specifically the Ganesha Purana, identify it as Lord Ganesha's birthplace. "
+            },
+            {
+              "type": "text",
+              "text": "After darshan, we will take rest to nearby area in Pune District and will do overnight stay. "
+            }
+          ],
+          "details": "Ranjangaon Ganpati Temple  - Mahaganapati\n\nIn the morning, after getting fresh, we will drive to Ranjangaon Ganpati Temple  - Mahaganapati Darshan (Pray ).  Ranjangaon Ganpati also known as Shri Mahaganpati Temple is a Hindu temple dedicated to Lord Ganesha, one of the most revered deities in Hinduism. Situated in the village of Ranjangaon within the Shirur taluka of Pune district, Maharashtra. \n\nBuilt between the 9th and 10th centuries, it holds deep mythological significance as the site where Lord Shiva invoked Ganesha to defeat the demon Tripurasura. \n\nOzar - Shree Vigneshwara Ganapati.\n\nAfter completing darshan of Maha Ganpati, we will drive to Ozar - Shree Vigneshwara Ganapati. This Ganpati Temple is approximately 66 km from Ranjangaon Ganpati. \n\nIt is highly celebrated for its mythological ties to Ganesha defeating the demon of obstacles, its unique golden dome, and its striking Peshwa-style architecture.  (the \"Lord of/Remover of obstacles\"). \n\nAccording to Hindu legend, Ganesha defeated the demon Vignasura here, who repented and requested that his name forever be associated with Ganesha.  \n\nAfter taking Darshan of Shri Vigneshwara Ganpati, we will drive to Lenyadri. \n\nLenyadri Ganpati temple : Shri Girijatmaj. \n\nThe Lenyadri Ganpati temple (Shri Girijatmaj) is an ancient rock-cut shrine located in Cave 7 of the Lenyadri Buddhist caves near Junnar, Maharashtra.\n\nLord Ganesha as \"Girijatmaj\" (the son of Goddess Parvati or Girija). This is the only Ashtavinayak temple where Ganesha is worshipped in his child form. The caves were originally carved by Buddhist monks between the 1st and 3rd centuries AD as a monastery complex.  Lenyadri is highly revered because Hindu scriptures, specifically the Ganesha Purana, identify it as Lord Ganesha's birthplace. \n\nAfter darshan, we will take rest to nearby area in Pune District and will do overnight stay. "
         },
         {
-          "day": "Day 03 : Mahad → Pali → Pune",
-          "image": "/holiday-images/ashtavinayak/mahad-ganesh.png",
-          "details": "🍽️ Morning\n\n• Breakfast and check-out.\n\n🛕 Mahad – Varadvinayak Temple\n\n• Visit the temple believed to fulfill devotees' wishes.\n• Seek blessings of Lord Ganesha.\n\n🛕 Pali – Ballaleshwar Temple\n\n• Visit the only Ashtavinayak temple named after a devotee.\n• Learn about the inspiring story of devotee Ballal.\n\n✨ Completion of Yatra\n\n• Complete the sacred Ashtavinayak pilgrimage.\n• Offer final prayers before departure.\n\n🚗 Return Journey\n\n• Drive back to Pune.\n\n🎉 Tour Ends\n\n• Return with divine blessings and unforgettable memories."
+          "day": "Day 03 :  Pali → Mahad → Return Pune",
+          "image": "/holiday-images/ashtavinayak/pali-ballaleshwar-temple.png",
+          "images": [
+            "/holiday-images/ashtavinayak/pali-temple.png",
+            "/holiday-images/ashtavinayak/pali-ganesh.png",
+            "/holiday-images/ashtavinayak/mahad-temple.png",
+            "/holiday-images/ashtavinayak/mahad-ganesh.png"
+          ],
+          "imagePlacement": "inline-content-order",
+          "content": [
+            {
+              "type": "text",
+              "text": "              07) Pali : Shree Ballaleshwar Ganapati"
+            },
+            {
+              "type": "text",
+              "text": "In the morning, after getting fresh, we will drive to Pali. Shree Ballaleshwar Ganapati.  It is around 179 km / approximately 4 hours drive from Leyandri Ganpati. "
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/ashtavinayak/pali-temple.png",
+                "/holiday-images/ashtavinayak/pali-ganesh.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The legend of Pali Ganpati (Shri Ballaleshwar) celebrates the power of unwavering devotion. Lord Ganesha is said to have manifested as a sage to save and bless a young devotee named Ballal, allowing his own name to be permanently linked with the deity's. "
+            },
+            {
+              "type": "text",
+              "text": " 08 ) Mahad - The Varadvinayak Ganpati. "
+            },
+            {
+              "type": "text",
+              "text": "Later we will drive to Mahad - The Varadvinayak Ganpati Temple. "
+            },
+            {
+              "type": "text",
+              "text": "The temple was constructed in 1725 AD by Peshwa general Subhedar Ramji Mahadev Biwalkar."
+            },
+            {
+              "type": "text",
+              "text": "The idol is Swayambhu (self-manifested) and was discovered in the adjacent lake by a devotee in 1690."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                "/holiday-images/ashtavinayak/mahad-temple.png",
+                "/holiday-images/ashtavinayak/mahad-ganesh.png"
+              ]
+            },
+            {
+              "type": "text",
+              "text": " Mythology: According to legend, the sage Grutsamad prayed in the Pushpak forest, and Lord Ganesha was so pleased with his devotion that he blessed the forest, making it a sacred space where all devotee prayers are successfully answered."
+            },
+            {
+              "type": "text",
+              "text": "After completing Darshan ( Pray ), we will drive back to Pune. "
+            },
+            {
+              "type": "text",
+              "text": "Our Ashtavinayak Darshan is come to close here.  "
+            },
+            {
+              "type": "text",
+              "text": " "
+            },
+            {
+              "type": "text",
+              "text": "."
+            },
+            {
+              "type": "text",
+              "text": " "
+            }
+          ],
+          "details": "              07) Pali : Shree Ballaleshwar Ganapati\n\nIn the morning, after getting fresh, we will drive to Pali. Shree Ballaleshwar Ganapati.  It is around 179 km / approximately 4 hours drive from Leyandri Ganpati. \n\nThe legend of Pali Ganpati (Shri Ballaleshwar) celebrates the power of unwavering devotion. Lord Ganesha is said to have manifested as a sage to save and bless a young devotee named Ballal, allowing his own name to be permanently linked with the deity's. \n\n 08 ) Mahad - The Varadvinayak Ganpati. \n\nLater we will drive to Mahad - The Varadvinayak Ganpati Temple. \n\nThe temple was constructed in 1725 AD by Peshwa general Subhedar Ramji Mahadev Biwalkar.\n\nThe idol is Swayambhu (self-manifested) and was discovered in the adjacent lake by a devotee in 1690.\n\n Mythology: According to legend, the sage Grutsamad prayed in the Pushpak forest, and Lord Ganesha was so pleased with his devotion that he blessed the forest, making it a sacred space where all devotee prayers are successfully answered.\n\nAfter completing Darshan ( Pray ), we will drive back to Pune. \n\nOur Ashtavinayak Darshan is come to close here.  \n\n \n\n.\n\n "
         }
       ],
       "kiloLimits": [
