@@ -8,21 +8,33 @@ import {
 
 import { db } from "../config/firebase";
 
-/*
-  Get a state document
-*/
+/* -------------------------------------------------------
+   GET ALL STATES
+   ------------------------------------------------------- */
+
 export const getHolidayStates = async () => {
-  const snap = await getDocs(collection(db, "holidayPackages"));
+  const snap = await getDocs(
+    collection(db, "holidayPackages")
+  );
 
   return snap.docs.map((doc) => ({
     id: doc.id,
     ...doc.data(),
   }));
 };
+
+/* -------------------------------------------------------
+   GET PACKAGES BY STATE
+   ------------------------------------------------------- */
 
 export const getPackagesByState = async (state) => {
   const snap = await getDocs(
-    collection(db, "holidayPackages", state, "packages")
+    collection(
+      db,
+      "holidayPackages",
+      state,
+      "packages"
+    )
   );
 
   return snap.docs.map((doc) => ({
@@ -31,41 +43,62 @@ export const getPackagesByState = async (state) => {
   }));
 };
 
+/* -------------------------------------------------------
+   GET STATE
+   ------------------------------------------------------- */
 
 export const getState = async (stateName) => {
-
   const stateDoc = await getDoc(
-    doc(db, "holidayPackages", stateName)
+    doc(
+      db,
+      "holidayPackages",
+      stateName
+    )
   );
 
-  if (!stateDoc.exists()) return null;
+  if (!stateDoc.exists()) {
+    return null;
+  }
 
-  return stateDoc.data();
+  return {
+    id: stateDoc.id,
+    ...stateDoc.data(),
+  };
 };
 
-/*
-    Get all packages from all states
-*/
+/* -------------------------------------------------------
+   GET ALL HOLIDAY PACKAGES
+   ------------------------------------------------------- */
 
 export const getAllHolidayPackages = async () => {
-  const states = await getHolidayStates();
+  const states =
+    await getHolidayStates();
 
   const result = [];
 
   for (const state of states) {
-    const packages = await getPackagesByState(state.name);
+    const packages =
+      await getPackagesByState(
+        state.name
+      );
 
     packages.forEach((pkg) => {
       result.push({
         ...pkg,
         state: state.name,
         bgImage: state.bgImage,
+        vehicles: state.vehicles || [],
       });
     });
   }
 
   return result;
 };
+
+/* -------------------------------------------------------
+   REALTIME STATE + PACKAGES
+   ------------------------------------------------------- */
+
 export const subscribeToState = (
   stateName,
   onData,
@@ -89,60 +122,84 @@ export const subscribeToState = (
   );
 
   let stateData = null;
+  let packagesData = [];
 
-  // Listen to state document
-  const unsubscribeState = onSnapshot(
-    stateRef,
-    (stateSnapshot) => {
-      stateData = stateSnapshot.exists()
-        ? {
-            id: stateSnapshot.id,
-            ...stateSnapshot.data(),
-          }
-        : null;
+  let stateLoaded = false;
+  let packagesLoaded = false;
 
-      // Package listener will also call onData.
-      // This handles state-level changes such as bgImage.
-    },
-    (error) => {
-      console.error(
-        "Realtime state listener failed:",
-        error
-      );
-
-      if (onError) {
-        onError(error);
-      }
+  const emitData = () => {
+    if (
+      !stateLoaded ||
+      !packagesLoaded
+    ) {
+      return;
     }
-  );
 
-  // Listen to ALL packages inside the selected state
-  const unsubscribePackages = onSnapshot(
-    packagesRef,
-    (snapshot) => {
-      const packages = snapshot.docs.map(
-        (packageDoc) => ({
-          id: packageDoc.id,
-          ...packageDoc.data(),
-        })
-      );
+    onData({
+      state: stateData,
+      packages: packagesData,
+    });
+  };
 
-      onData({
-        state: stateData,
-        packages,
-      });
-    },
-    (error) => {
-      console.error(
-        "Realtime package listener failed:",
-        error
-      );
+  /* ---------------------------------------------
+     STATE LISTENER
+     --------------------------------------------- */
 
-      if (onError) {
-        onError(error);
+  const unsubscribeState =
+    onSnapshot(
+      stateRef,
+      (stateSnapshot) => {
+        stateData =
+          stateSnapshot.exists()
+            ? {
+                id: stateSnapshot.id,
+                ...stateSnapshot.data(),
+              }
+            : null;
+
+        stateLoaded = true;
+
+        emitData();
+      },
+      (error) => {
+        console.error(
+          "Realtime state listener failed:",
+          error
+        );
+
+        onError?.(error);
       }
-    }
-  );
+    );
+
+  /* ---------------------------------------------
+     PACKAGE LISTENER
+     --------------------------------------------- */
+
+  const unsubscribePackages =
+    onSnapshot(
+      packagesRef,
+      (snapshot) => {
+        packagesData =
+          snapshot.docs.map(
+            (packageDoc) => ({
+              id: packageDoc.id,
+              ...packageDoc.data(),
+            })
+          );
+
+        packagesLoaded = true;
+
+        emitData();
+      },
+      (error) => {
+        console.error(
+          "Realtime package listener failed:",
+          error
+        );
+
+        onError?.(error);
+      }
+    );
 
   return () => {
     unsubscribeState();

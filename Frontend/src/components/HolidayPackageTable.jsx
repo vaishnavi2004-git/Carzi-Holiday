@@ -1,8 +1,9 @@
-import React from "react";
-import vehicles from "../vehicles.json";
+import React, { useMemo } from "react";
 import MobilePackageCard from "./MobilePackageCard";
+
 export default function HolidayPackageTable({
   packages,
+  stateVehicles = [],
   guestCounts,
   updateGuestCount,
   handleBook,
@@ -12,6 +13,63 @@ export default function HolidayPackageTable({
   hideTooltip,
   mode = "customer",
 }) {
+  /*
+   * Vehicle columns come ONLY from the STATE configuration.
+   *
+   * State:
+   *   holidayVehicles: [
+   *     "A/C Swift Dzire / Etios",
+   *     "Innova Crysta",
+   *     "SUV(ertiga)"
+   *   ]
+   *
+   * Package rates remain package-specific.
+   *
+   * This is important:
+   * We NEVER build vehicle columns by combining rates from
+   * different packages. That was causing extra vehicle columns
+   * to appear when one package had an old/extra vehicle.
+   */
+  const vehicles = useMemo(() => {
+    if (!Array.isArray(stateVehicles)) return [];
+
+    const result = [];
+    const seen = new Set();
+
+    stateVehicles.forEach((vehicle) => {
+      const name = String(vehicle || "").trim();
+      if (!name) return;
+
+      const key = name.toLowerCase();
+
+      if (seen.has(key)) return;
+
+      seen.add(key);
+      result.push(name);
+    });
+
+    return result;
+  }, [stateVehicles]);
+
+  const hasValidRate = (rate) => {
+    if (!rate) return false;
+
+    if (
+      rate.price === "" ||
+      rate.price === null ||
+      rate.price === undefined
+    ) {
+      return false;
+    }
+
+    const numericPrice = Number(rate.price);
+
+    return (
+      Number.isFinite(numericPrice) &&
+      numericPrice >= 0
+    );
+  };
+
   return (
     <>
       {/* ───────────── Desktop Table ───────────── */}
@@ -27,7 +85,7 @@ export default function HolidayPackageTable({
         <table
           className="w-full border-collapse"
           style={{
-            tableLayout: "auto",
+            tableLayout: "fixed",
           }}
         >
           <thead>
@@ -37,158 +95,248 @@ export default function HolidayPackageTable({
                   "linear-gradient(90deg,#f97316 0%,#ea580c 100%)",
               }}
             >
-              <th className="px-5 py-3.5 text-left text-white font-semibold text-sm border-r border-white/20 whitespace-nowrap">
+              <th
+                className="px-5 py-3.5 text-left text-white font-semibold text-sm border-r border-white/20"
+                style={{
+                  width: "25%",
+                }}
+              >
                 Package Details
               </th>
 
-
-              {vehicles.map((veh, idx) => (
+              {vehicles.map((vehicleName) => (
                 <th
-                  key={idx}
-                  className="px-3 py-3.5 text-center text-white font-semibold text-sm border-r border-white/20"
+                  key={vehicleName}
+                  className="px-2 py-3.5 text-center text-white font-semibold text-xs border-r border-white/20 align-middle"
+                  style={{
+                    width: `${50 / Math.max(vehicles.length, 1)}%`,
+                    overflowWrap: "anywhere",
+                    wordBreak: "break-word",
+                    whiteSpace: "normal",
+                    lineHeight: "1.15",
+                  }}
+                  title={vehicleName}
                 >
-                  {veh.name || veh}
+                  {vehicleName}
                 </th>
               ))}
 
-              <th className="px-3 py-3.5 text-center text-white font-semibold text-sm whitespace-nowrap">
+              <th
+                className="px-2 py-3.5 text-center text-white font-semibold text-sm"
+                style={{
+                  width: "8%",
+                  whiteSpace: "nowrap",
+                }}
+              >
                 Guests
               </th>
             </tr>
           </thead>
 
-        <tbody>
-            {packages.map((pkg, i) => (
+          <tbody>
+            {packages.map((pkg, packageIndex) => {
+              const packageRates = Array.isArray(pkg?.rates)
+                ? pkg.rates
+                : [];
+
+              return (
                 <tr
-                key={i}
-                className="hover:bg-orange-50/60 transition-colors"
-                style={{
-                    background: i % 2 === 0 ? "#ffffff" : "#fffbf7",
-                    borderBottom: "1px solid #fde8d0",
-                }}
+                  key={pkg?.id || packageIndex}
+                  className="hover:bg-orange-50/60 transition-colors"
+                  style={{
+                    background:
+                      packageIndex % 2 === 0
+                        ? "#ffffff"
+                        : "#fffbf7",
+                    borderBottom:
+                      "1px solid #fde8d0",
+                  }}
                 >
-                {/* Package Details */}
-                <td
+                  {/* PACKAGE DETAILS */}
+
+                  <td
                     className="px-5 py-4 align-middle"
-                    style={{ borderRight: "1px solid #fde8d0" }}
-                >
+                    style={{
+                      borderRight:
+                        "1px solid #fde8d0",
+                      width: "25%",
+                    }}
+                  >
                     <p className="font-semibold text-gray-800 text-sm">
-                      {pkg.displayName || pkg.name}
+                      {pkg?.displayName ||
+                        pkg?.name ||
+                        "Unnamed Package"}
                     </p>
 
                     <p className="text-gray-400 text-xs mt-1">
-                    {pkg.duration}
+                      {pkg?.duration || ""}
                     </p>
 
                     <button
-                    className="text-xs text-orange-500 hover:text-orange-700 underline mt-2"
-                    onClick={() => {
+                      type="button"
+                      className="text-xs text-orange-500 hover:text-orange-700 underline mt-2"
+                      onClick={() => {
                         setModalPkg(pkg);
                         setShowAllModalDays(false);
-                    }}
+                      }}
                     >
-                    View Itinerary
+                      View Itinerary
                     </button>
 
                     <span
-                    className="inline-block mt-2 text-[11px] bg-orange-50 text-orange-500 border border-orange-200 rounded-md px-2 py-1 cursor-default"
-                    onMouseEnter={(e) =>
-                        showTooltip(e, `Km Limit : ${pkg.kmLimit}`)
-                    }
-                    onMouseLeave={hideTooltip}
+                      className="inline-block mt-2 text-[11px] bg-orange-50 text-orange-500 border border-orange-200 rounded-md px-2 py-1 cursor-default"
+                      onMouseEnter={(e) =>
+                        showTooltip(
+                          e,
+                          `Km Limit : ${
+                            pkg?.kmLimit ??
+                            "Not specified"
+                          }`
+                        )
+                      }
+                      onMouseLeave={hideTooltip}
                     >
-                    📍 Km Limit
+                      📍 Km Limit
                     </span>
-                </td>
-                
-                {vehicles.map((veh, vIdx) => {
-                  console.log("Vehicle Header:", veh.name || veh);
-                  console.log("Package Rates:", pkg.rates);
-                    const rateObj = pkg.rates?.find(
-                    (r) => r.vehicle === (veh.name || veh)
-                    );
+                  </td>
+
+                  {/* VEHICLE COLUMNS */}
+
+                  {vehicles.map((vehicleName) => {
+                    const rateObj =
+                      packageRates.find(
+                        (rate) =>
+                          String(
+                            rate?.vehicle || ""
+                          )
+                            .trim()
+                            .toLowerCase() ===
+                          vehicleName.toLowerCase()
+                      );
+
+                    const rateAvailable =
+                      hasValidRate(rateObj);
 
                     return (
-                    <td
-                        key={vIdx}
-                        className="px-2 py-3 text-center"
+                      <td
+                        key={vehicleName}
+                        className="px-2 py-3 text-center align-middle"
                         style={{
-                        borderRight: "1px solid #fde8d0",
+                          borderRight:
+                            "1px solid #fde8d0",
                         }}
-                    >
-                        {rateObj ? (
-                        <div className="flex flex-col items-center gap-2">
-                            <span className="font-semibold">
-                            ₹{rateObj.price.toLocaleString()}
+                      >
+                        {rateAvailable ? (
+                          <div className="flex flex-col items-center gap-2">
+                            <span className="font-semibold text-gray-800">
+                              ₹
+                              {Number(
+                                rateObj.price
+                              ).toLocaleString(
+                                "en-IN"
+                              )}
                             </span>
 
-                            {mode === "customer" ? (
-                                <button
-                                    onClick={() =>
-                                    handleBook(pkg, veh, vIdx, i)
-                                    }
-                                    className="mt-2 text-xs px-3 py-1 rounded bg-orange-500 text-white"
-                                >
-                                    Book
-                                </button>
-                                ) : (
-                                <button
-                                    className="mt-2 text-xs px-3 py-1 rounded bg-blue-600 text-white"
-                                >
-                                    Manage
-                                </button>
+                            {mode === "customer" && (
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  handleBook(
+                                    pkg,
+                                    {
+                                      name: vehicleName,
+                                    },
+                                    0,
+                                    packageIndex
+                                  )
+                                }
+                                className="mt-2 text-xs px-3 py-1 rounded bg-orange-500 text-white hover:bg-orange-600 transition"
+                              >
+                                Book
+                              </button>
                             )}
-                        </div>
+
+                            {mode !== "customer" && (
+                              <button
+                                type="button"
+                                className="mt-2 text-xs px-3 py-1 rounded bg-blue-600 text-white"
+                              >
+                                Manage
+                              </button>
+                            )}
+                          </div>
                         ) : (
-                        <span className="text-gray-300">
-                            —
-                        </span>
+                          /*
+                           * Vehicle is configured for this STATE,
+                           * but this package has no price for it.
+                           *
+                           * Blank/null/missing = dash.
+                           * Never convert blank to ₹0.
+                           */
+                          <span className="text-gray-400 font-medium">
+                            NA
+                          </span>
                         )}
-                    </td>
+                      </td>
                     );
-                })}
+                  })}
 
-                <td className="px-3 py-4">
+                  {/* GUESTS */}
+
+                  <td className="px-2 py-4">
                     <div className="flex items-center justify-center gap-2">
-                    <button
+                      <button
+                        type="button"
                         onClick={() =>
-                        updateGuestCount(i, -1)
+                          updateGuestCount(
+                            packageIndex,
+                            -1
+                          )
                         }
-                        className="w-6 h-6 rounded border"
-                    >
+                        className="w-6 h-6 rounded border border-gray-300 hover:bg-gray-50 transition"
+                      >
                         −
-                    </button>
+                      </button>
 
-                    <span>
-                        {guestCounts[i] || 1}
-                    </span>
+                      <span className="min-w-[20px] text-center">
+                        {guestCounts[
+                          packageIndex
+                        ] || 1}
+                      </span>
 
-                    <button
+                      <button
+                        type="button"
                         onClick={() =>
-                        updateGuestCount(i, 1)
+                          updateGuestCount(
+                            packageIndex,
+                            1
+                          )
                         }
-                        className="w-6 h-6 rounded border"
-                    >
+                        className="w-6 h-6 rounded border border-gray-300 hover:bg-gray-50 transition"
+                      >
                         +
-                    </button>
+                      </button>
                     </div>
-                </td>
+                  </td>
                 </tr>
-            ))}
-        </tbody>
+              );
+            })}
+          </tbody>
         </table>
       </div>
 
-      {/* Mobile cards will come next */}
+      {/* MOBILE */}
+
       <MobilePackageCard
-            mode={mode}
-            packages={packages}
-            guestCounts={guestCounts}
-            updateGuestCount={updateGuestCount}
-            handleBook={handleBook}
-            setModalPkg={setModalPkg}
-            setShowAllModalDays={setShowAllModalDays}
-        />
+        mode={mode}
+        packages={packages}
+        vehicles={vehicles}
+        guestCounts={guestCounts}
+        updateGuestCount={updateGuestCount}
+        handleBook={handleBook}
+        setModalPkg={setModalPkg}
+        setShowAllModalDays={setShowAllModalDays}
+      />
     </>
   );
 }

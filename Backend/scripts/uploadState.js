@@ -141,12 +141,19 @@ async function uploadState(fileName) {
     );
   }
 
-  // Upload packages
+  // Upload packages. Package names are normally used as document IDs, but a
+  // state can legitimately contain separate itineraries with the same name.
+  // Keep each of those documents instead of allowing a later .set() to
+  // overwrite the earlier one.
+  const packageIdCounts = new Map();
   for (const pkg of state.packages) {
-    const id = pkg.name
+    const baseId = pkg.name
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-|-$/g, "");
+    const occurrence = (packageIdCounts.get(baseId) || 0) + 1;
+    packageIdCounts.set(baseId, occurrence);
+    const id = occurrence === 1 ? baseId : `${baseId}-${occurrence}`;
 
     const packageData = { ...pkg };
     packageData.arrivalPoint = extractArrivalPoint(

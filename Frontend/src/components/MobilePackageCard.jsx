@@ -1,9 +1,9 @@
 import React from "react";
-import vehicles from "../vehicles.json";
 
 export default function MobilePackageCard({
   mode = "customer",
   packages,
+  vehicles,
   guestCounts,
   updateGuestCount,
   handleBook,

@@ -1,0 +1,1646 @@
+{
+  "name": "Sikkim",
+  "keywords": [
+    "sikkim",
+    "gangtok",
+    "pelling",
+    "lachung",
+    "darjeeling",
+    "dargeeling",
+    "kalimpong",
+    "mirik"
+  ],
+  "imageFolder": "/holiday-images/sikkim",
+  "bgImage": "/holiday-images/sikkim/delightful-sikkim-holiday/day-02/image-01.jpeg",
+  "packages": [
+    {
+      "name": "Delightful Sikkim Holiday",
+      "duration": "8 Night 9 Days",
+      "itinerary": [
+        {
+          "day": "Day 01: NJP Rly Station / Bagdogra Airport – Gangtok",
+          "content": [
+            {
+              "type": "text",
+              "text": "Meet & Greet on arrival at NJP Railway Station / Bagdogra Airport & transfer to Gangtok. It takes approximately  130 km / 4 hours to reach Gangtok from Bagdogra / New Jalpaiguri."
+            },
+            {
+              "type": "text",
+              "text": "Gangtok is the capital of the mountainous northern Indian state of Sikkim. Established as a Buddhist pilgrimage site in the 1840s, the city became capital of an independent monarchy after British rule ended."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Gangtok."
+            }
+          ],
+          "images": [],
+          "details": "Meet & Greet on arrival at NJP Railway Station / Bagdogra Airport & transfer to Gangtok. It takes approximately  130 km / 4 hours to reach Gangtok from Bagdogra / New Jalpaiguri.\n\nGangtok is the capital of the mountainous northern Indian state of Sikkim. Established as a Buddhist pilgrimage site in the 1840s, the city became capital of an independent monarchy after British rule ended.\n\nOvernight stay in Gangtok.",
+          "image": null
+        },
+        {
+          "day": "Day 02: Gangtok Local Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Start for a Full day city tour covering Tashi view point, Ganesh Tok, Hanuman Tok, Flower show, Cottage Industry and Handicraft Centre Etc."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-02/image-01.jpeg",
+                  "widthEmu": 2867025,
+                  "heightEmu": 2324100
+                },
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-02/image-02.jpeg",
+                  "widthEmu": 2914650,
+                  "heightEmu": 2305050
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Tashi View Point is a famous scenic spot located 8 kilometers from Gangtok, offering panoramic views of the Kanchenjunga snow peaks, stunning sunrises, and distant monasteries."
+            },
+            {
+              "type": "text",
+              "text": "We will also visit to Institute of Tibetology, Dro-dul Chorten, Enchey Monastery & Banjakhri Falls."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay at Gangtok."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-02/image-01.jpeg",
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-02/image-02.jpeg"
+          ],
+          "details": "Start for a Full day city tour covering Tashi view point, Ganesh Tok, Hanuman Tok, Flower show, Cottage Industry and Handicraft Centre Etc.\n\nTashi View Point is a famous scenic spot located 8 kilometers from Gangtok, offering panoramic views of the Kanchenjunga snow peaks, stunning sunrises, and distant monasteries.\n\nWe will also visit to Institute of Tibetology, Dro-dul Chorten, Enchey Monastery & Banjakhri Falls.\n\nOvernight stay at Gangtok.",
+          "image": "/holiday-images/sikkim/delightful-sikkim-holiday/day-02/image-01.jpeg"
+        },
+        {
+          "day": "Day 03:  Gangtok  - Excursion to Tsomgo Lake & Baba Mandir",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for an excursion to Tsomgo Lake (12,400 ft.) & Baba Mandir (13,200 ft.) which is 55 kms one way from Gangtok city."
+            },
+            {
+              "type": "text",
+              "text": "Tsomgo Lake, also known as Changu Lake, is a sacred high-altitude glacial lake famous for its changing water colors, yak rides, and snowy mountain views. It sits at an elevation of 3,753 meters (12,313 feet) and is located 40 kilometers (25 miles) from Gangtok, Sikkim."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-03/image-03.jpeg",
+                  "widthEmu": 5943600,
+                  "heightEmu": 3762375
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Baba Mandir :"
+            },
+            {
+              "type": "text",
+              "text": "Baba Mandir, located 52 km from Gangtok at 13,123 feet, is dedicated to Captain Harbhajan Singh, an Indian Army soldier who drowned in a glacier in 1968. Legend says his spirit guided colleagues to his body and continues to protect soldiers on the border as an active sentinel."
+            },
+            {
+              "type": "text",
+              "text": "Rumtek Monastery :"
+            },
+            {
+              "type": "text",
+              "text": "Rumtek Monastery, also known as the Dharma Chakra Centre, is a large Tibetan Buddhist monastery located 24 km from Gangtok in Sikkim, serving as the notable seat-in-exile of the Karmapa."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-03/image-04.jpeg",
+                  "widthEmu": 2705100,
+                  "heightEmu": 2218690
+                },
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-03/image-05.png",
+                  "widthEmu": 2962275,
+                  "heightEmu": 2221706
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later back to Gangtok city for overnight stay."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-03/image-03.jpeg",
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-03/image-04.jpeg",
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-03/image-05.png"
+          ],
+          "details": "Today we will leave for an excursion to Tsomgo Lake (12,400 ft.) & Baba Mandir (13,200 ft.) which is 55 kms one way from Gangtok city.\n\nTsomgo Lake, also known as Changu Lake, is a sacred high-altitude glacial lake famous for its changing water colors, yak rides, and snowy mountain views. It sits at an elevation of 3,753 meters (12,313 feet) and is located 40 kilometers (25 miles) from Gangtok, Sikkim.\n\nBaba Mandir :\n\nBaba Mandir, located 52 km from Gangtok at 13,123 feet, is dedicated to Captain Harbhajan Singh, an Indian Army soldier who drowned in a glacier in 1968. Legend says his spirit guided colleagues to his body and continues to protect soldiers on the border as an active sentinel.\n\nRumtek Monastery :\n\nRumtek Monastery, also known as the Dharma Chakra Centre, is a large Tibetan Buddhist monastery located 24 km from Gangtok in Sikkim, serving as the notable seat-in-exile of the Karmapa.\n\nLater back to Gangtok city for overnight stay.",
+          "image": "/holiday-images/sikkim/delightful-sikkim-holiday/day-03/image-03.jpeg"
+        },
+        {
+          "day": "Day 04 : Gangtok – Pelling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for Pelling. It is approximately 3 to 4 hours’ drive from Gangtok."
+            },
+            {
+              "type": "text",
+              "text": "Pelling is famous for its close-up views of Mount Kanchenjunga, ancient Buddhist monasteries, and India’s first glass skywalk. Located in West Sikkim, this scenic hill station sits at an altitude of 2,150 meters. Enjoy the scenic views of Sikkim’s nature with the on-road journey."
+            },
+            {
+              "type": "text",
+              "text": "On arrival go for Pelling Skywalk: India's first glass skywalk featuring a massive 137-foot statue of Chenrezig, offering open valley views."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-04/image-06.png",
+                  "widthEmu": 2857500,
+                  "heightEmu": 2143125
+                },
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-04/image-07.jpeg",
+                  "widthEmu": 2876550,
+                  "heightEmu": 2157413
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Singshore Suspension Bridge: One of the highest gorge bridges in Asia, suspended high above"
+            },
+            {
+              "type": "text",
+              "text": "green forests and rivers."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Pelling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-04/image-06.png",
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-04/image-07.jpeg"
+          ],
+          "details": "Today we will leave for Pelling. It is approximately 3 to 4 hours’ drive from Gangtok.\n\nPelling is famous for its close-up views of Mount Kanchenjunga, ancient Buddhist monasteries, and India’s first glass skywalk. Located in West Sikkim, this scenic hill station sits at an altitude of 2,150 meters. Enjoy the scenic views of Sikkim’s nature with the on-road journey.\n\nOn arrival go for Pelling Skywalk: India's first glass skywalk featuring a massive 137-foot statue of Chenrezig, offering open valley views.\n\nSingshore Suspension Bridge: One of the highest gorge bridges in Asia, suspended high above\n\ngreen forests and rivers.\n\nOvernight stay in Pelling.",
+          "image": "/holiday-images/sikkim/delightful-sikkim-holiday/day-04/image-06.png"
+        },
+        {
+          "day": "Day 05 : Pelling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will go to explore historical places of Pelling."
+            },
+            {
+              "type": "text",
+              "text": "Pemayangtse Monastery: A historic 17th-century Buddhist monastery filled with ancient sculptures, paintings, and spiritual calm."
+            },
+            {
+              "type": "text",
+              "text": "Sanghak Choeling Monastery: The oldest monastery in the area, located at the top of a steep hill with great panoramic views."
+            },
+            {
+              "type": "text",
+              "text": "Rabdentse Ruins: The old second capital of Sikkim featuring stone remnants set inside a dense forest trail with mountain vistas."
+            },
+            {
+              "type": "text",
+              "text": "Kanchenjunga Falls: A large, roaring 100-foot waterfall fed directly by melting mountain glaciers."
+            },
+            {
+              "type": "text",
+              "text": "Rimbi Waterfalls: A lovely cascading waterfall on the way to Khecheopalri, popular for local relaxation and nature views."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Pelling."
+            }
+          ],
+          "images": [],
+          "details": "Today we will go to explore historical places of Pelling.\n\nPemayangtse Monastery: A historic 17th-century Buddhist monastery filled with ancient sculptures, paintings, and spiritual calm.\n\nSanghak Choeling Monastery: The oldest monastery in the area, located at the top of a steep hill with great panoramic views.\n\nRabdentse Ruins: The old second capital of Sikkim featuring stone remnants set inside a dense forest trail with mountain vistas.\n\nKanchenjunga Falls: A large, roaring 100-foot waterfall fed directly by melting mountain glaciers.\n\nRimbi Waterfalls: A lovely cascading waterfall on the way to Khecheopalri, popular for local relaxation and nature views.\n\nOvernight stay in Pelling.",
+          "image": null
+        },
+        {
+          "day": "Day 06 : Pelling To Kalimpong",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for Kalimpong which is approximately 90 km / 3 hours from Pelling."
+            },
+            {
+              "type": "text",
+              "text": "Kalimpong is famous for its scenic flower nurseries, Tibetan monasteries, and panoramic Himalayan views. This hill station in West Bengal is well-known for growing orchids, traditional handicrafts, and its pleasant weather."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-06/image-08.jpeg",
+                  "widthEmu": 2799715,
+                  "heightEmu": 1771650
+                },
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-06/image-09.gif",
+                  "widthEmu": 2837691,
+                  "heightEmu": 1789430
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "You will visit Mangal Dham, Deolo Hill, Golf Garden, Durpin Dara Hills & Pine View Nursery (Sunday closed)."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Kalimpong."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-06/image-08.jpeg",
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-06/image-09.gif"
+          ],
+          "details": "Today we will leave for Kalimpong which is approximately 90 km / 3 hours from Pelling.\n\nKalimpong is famous for its scenic flower nurseries, Tibetan monasteries, and panoramic Himalayan views. This hill station in West Bengal is well-known for growing orchids, traditional handicrafts, and its pleasant weather.\n\nYou will visit Mangal Dham, Deolo Hill, Golf Garden, Durpin Dara Hills & Pine View Nursery (Sunday closed).\n\nOvernight stay in Kalimpong.",
+          "image": "/holiday-images/sikkim/delightful-sikkim-holiday/day-06/image-08.jpeg"
+        },
+        {
+          "day": "Day 07 :  Kalimpong – Dargeeling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for Darjeeling. It is approximately 70 km / 2 Hours from Pelling."
+            },
+            {
+              "type": "text",
+              "text": "Darjeeling is a famous hill station in West Bengal, India, known for its world-class tea, the historic Toy Train, and stunning views of the Kanchenjunga Mountain peak."
+            },
+            {
+              "type": "text",
+              "text": "On arrival in Darjeeling, relax in hotel. Go for walking street to experience local market, buy some local products, test local food etc."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Dargeeling."
+            }
+          ],
+          "images": [],
+          "details": "Today we will leave for Darjeeling. It is approximately 70 km / 2 Hours from Pelling.\n\nDarjeeling is a famous hill station in West Bengal, India, known for its world-class tea, the historic Toy Train, and stunning views of the Kanchenjunga Mountain peak.\n\nOn arrival in Darjeeling, relax in hotel. Go for walking street to experience local market, buy some local products, test local food etc.\n\nOvernight stay in Dargeeling.",
+          "image": null
+        },
+        {
+          "day": "Day 08: Darjeeling Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-08/image-10.jpeg",
+                  "widthEmu": 2686050,
+                  "heightEmu": 1600200
+                },
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-08/image-11.jpeg",
+                  "widthEmu": 2694996,
+                  "heightEmu": 1599565
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous Toy train to explore the beautiful views of Dargeeling."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/delightful-sikkim-holiday/day-08/image-12.png",
+                  "widthEmu": 5400675,
+                  "heightEmu": 2343150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Evening free for shopping or leisure. Overnight stay at Darjeeling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-08/image-10.jpeg",
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-08/image-11.jpeg",
+            "/holiday-images/sikkim/delightful-sikkim-holiday/day-08/image-12.png"
+          ],
+          "details": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc.\n\nLater we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous Toy train to explore the beautiful views of Dargeeling.\n\nEvening free for shopping or leisure. Overnight stay at Darjeeling.",
+          "image": "/holiday-images/sikkim/delightful-sikkim-holiday/day-08/image-10.jpeg"
+        },
+        {
+          "day": "Day 09 : Departure : Darjeeling – NJP Rly Station / IXB Airport ( 75 kms / 3 hrs)",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / Bagdogra Airport for your onward journey. Tour End."
+            },
+            {
+              "type": "text",
+              "text": "Thank You."
+            }
+          ],
+          "images": [],
+          "details": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / Bagdogra Airport for your onward journey. Tour End.\n\nThank You.",
+          "image": null
+        }
+      ],
+      "route": "Gangtok – Pelling – Kalimpong - Dargeeling",
+      "kmLimit": "300 km per day"
+    },
+    {
+      "name": "Dargeeling Delights",
+      "duration": "3 Night 4 Days",
+      "itinerary": [
+        {
+          "day": "Day 01: NJP Rly Station / Bagdogra Airport – Darjeeling (75 kms / 3 hrs.)",
+          "content": [
+            {
+              "type": "text",
+              "text": "Meet & Greet on arrival at New Jalpaiguri Railway Station / Bagdogra Airport & transfer to Darjeeling. It takes approximately 3 hours to reach Darjeeling. Overnight stay at Darjeeling."
+            }
+          ],
+          "images": [],
+          "details": "Meet & Greet on arrival at New Jalpaiguri Railway Station / Bagdogra Airport & transfer to Darjeeling. It takes approximately 3 hours to reach Darjeeling. Overnight stay at Darjeeling.",
+          "image": null
+        },
+        {
+          "day": "Day 02: Darjeeling Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-delights/day-02/image-01.jpeg",
+                  "widthEmu": 2657475,
+                  "heightEmu": 1600200
+                },
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-delights/day-02/image-02.jpeg",
+                  "widthEmu": 2962275,
+                  "heightEmu": 1599878
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous  Toy train to explore the beautiful views of Dargeeling."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-delights/day-02/image-03.png",
+                  "widthEmu": 5400675,
+                  "heightEmu": 1933575
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Evening free for shopping or leisure. Overnight stay at Darjeeling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/dargeeling-delights/day-02/image-01.jpeg",
+            "/holiday-images/sikkim/dargeeling-delights/day-02/image-02.jpeg",
+            "/holiday-images/sikkim/dargeeling-delights/day-02/image-03.png"
+          ],
+          "details": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc.\n\nLater we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous  Toy train to explore the beautiful views of Dargeeling.\n\nEvening free for shopping or leisure. Overnight stay at Darjeeling.",
+          "image": "/holiday-images/sikkim/dargeeling-delights/day-02/image-01.jpeg"
+        },
+        {
+          "day": "Day 03:  Dargeeling - Mirik Excursion (Approximately 49 kms / 01 hours  one way)",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast full day excursion trip to Mirik Lake (4,902 ft.) via Indo-Nepal Border (Extra vehicle charges will be applicable for Nepal Border to Pasupati Market). Mirik is famous for its man-made Sumendu Lake, Cardamom plantations and Tea Estates. (One can do Boating on direct payment basis in lake)."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-delights/day-03/image-04.jpeg",
+                  "widthEmu": 2809875,
+                  "heightEmu": 1650365
+                },
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-delights/day-03/image-05.jpeg",
+                  "widthEmu": 2946400,
+                  "heightEmu": 1647825
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "By the evening return to Dargeeling for overnight stay."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/dargeeling-delights/day-03/image-04.jpeg",
+            "/holiday-images/sikkim/dargeeling-delights/day-03/image-05.jpeg"
+          ],
+          "details": "After breakfast full day excursion trip to Mirik Lake (4,902 ft.) via Indo-Nepal Border (Extra vehicle charges will be applicable for Nepal Border to Pasupati Market). Mirik is famous for its man-made Sumendu Lake, Cardamom plantations and Tea Estates. (One can do Boating on direct payment basis in lake).\n\nBy the evening return to Dargeeling for overnight stay.",
+          "image": "/holiday-images/sikkim/dargeeling-delights/day-03/image-04.jpeg"
+        },
+        {
+          "day": "Day 04: Departure : Darjeeling – NJP Rly Station / Bagdogra Airport ( 75 kms / 3 hrs)",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / IXB Airport for your onward journey."
+            },
+            {
+              "type": "text",
+              "text": "Thank You."
+            }
+          ],
+          "images": [],
+          "details": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / IXB Airport for your onward journey.\n\nThank You.",
+          "image": null
+        }
+      ],
+      "route": "Dargeeling – Mirik",
+      "kmLimit": "300 km per day"
+    },
+    {
+      "name": "Best Of Gangtok - Dargeeling",
+      "duration": "6 Night 7 Days",
+      "itinerary": [
+        {
+          "day": "Day 01: NJP Rly Station / Bagdogra Airport – Gangtok  ( 100 kms / 4 hrs.)",
+          "content": [
+            {
+              "type": "text",
+              "text": "Meet & Greet on arrival at NJP Railway Station / IXB Airport & transfer to Gangtok. It takes approximately 4 hours to reach Gangtok ."
+            },
+            {
+              "type": "text",
+              "text": "Gangtok is the capital of the mountainous northern Indian state of Sikkim. Established as a Buddhist pilgrimage site in the 1840s, the city became capital of an independent monarchy after British rule ended."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Gangtok."
+            }
+          ],
+          "images": [],
+          "details": "Meet & Greet on arrival at NJP Railway Station / IXB Airport & transfer to Gangtok. It takes approximately 4 hours to reach Gangtok .\n\nGangtok is the capital of the mountainous northern Indian state of Sikkim. Established as a Buddhist pilgrimage site in the 1840s, the city became capital of an independent monarchy after British rule ended.\n\nOvernight stay in Gangtok.",
+          "image": null
+        },
+        {
+          "day": "Day 02: Gangtok Local Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Start for a Full day city tour covering Tashi view point, Ganesh Tok, Hanuman Tok, Flower show, Cottage Industry and Handicraft Centre Etc."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-02/image-01.jpeg",
+                  "widthEmu": 2867025,
+                  "heightEmu": 2324100
+                },
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-02/image-02.jpeg",
+                  "widthEmu": 2914650,
+                  "heightEmu": 2305050
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Tashi View Point is a famous scenic spot located 8 kilometers from Gangtok, offering panoramic views of the Kanchenjunga snow peaks, stunning sunrises, and distant monasteries."
+            },
+            {
+              "type": "text",
+              "text": "We will also visit to Institute of Tibetology, Dro-dul Chorten, Enchey Monastery & Banjakhri Falls."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay at Gangtok."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-02/image-01.jpeg",
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-02/image-02.jpeg"
+          ],
+          "details": "Start for a Full day city tour covering Tashi view point, Ganesh Tok, Hanuman Tok, Flower show, Cottage Industry and Handicraft Centre Etc.\n\nTashi View Point is a famous scenic spot located 8 kilometers from Gangtok, offering panoramic views of the Kanchenjunga snow peaks, stunning sunrises, and distant monasteries.\n\nWe will also visit to Institute of Tibetology, Dro-dul Chorten, Enchey Monastery & Banjakhri Falls.\n\nOvernight stay at Gangtok.",
+          "image": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-02/image-01.jpeg"
+        },
+        {
+          "day": "Day 03:  Gangtok  - Excursion to Tsomgo Lake & Baba Mandir",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for an excursion to Tsomgo Lake (12,400 ft.) & Baba Mandir (13,200 ft.) which is 55 kms one way from Gangtok city."
+            },
+            {
+              "type": "text",
+              "text": "Tsomgo Lake, also known as Changu Lake, is a sacred high-altitude glacial lake famous for its changing water colors, yak rides, and snowy mountain views. It sits at an elevation of 3,753 meters (12,313 feet) and is located 40 kilometers (25 miles) from Gangtok, Sikkim."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-03/image-03.jpeg",
+                  "widthEmu": 5943600,
+                  "heightEmu": 3762375
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Baba Mandir :"
+            },
+            {
+              "type": "text",
+              "text": "Baba Mandir, located 52 km from Gangtok at 13,123 feet, is dedicated to Captain Harbhajan Singh, an Indian Army soldier who drowned in a glacier in 1968. Legend says his spirit guided colleagues to his body and continues to protect soldiers on the border as an active sentinel."
+            },
+            {
+              "type": "text",
+              "text": "Rumtek Monastery :"
+            },
+            {
+              "type": "text",
+              "text": "Rumtek Monastery, also known as the Dharma Chakra Centre, is a large Tibetan Buddhist monastery located 24 km from Gangtok in Sikkim, serving as the notable seat-in-exile of the Karmapa."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-03/image-04.jpeg",
+                  "widthEmu": 2705100,
+                  "heightEmu": 2218690
+                },
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-03/image-05.png",
+                  "widthEmu": 2962275,
+                  "heightEmu": 2221706
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later back to Gangtok city for overnight stay."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-03/image-03.jpeg",
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-03/image-04.jpeg",
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-03/image-05.png"
+          ],
+          "details": "Today we will leave for an excursion to Tsomgo Lake (12,400 ft.) & Baba Mandir (13,200 ft.) which is 55 kms one way from Gangtok city.\n\nTsomgo Lake, also known as Changu Lake, is a sacred high-altitude glacial lake famous for its changing water colors, yak rides, and snowy mountain views. It sits at an elevation of 3,753 meters (12,313 feet) and is located 40 kilometers (25 miles) from Gangtok, Sikkim.\n\nBaba Mandir :\n\nBaba Mandir, located 52 km from Gangtok at 13,123 feet, is dedicated to Captain Harbhajan Singh, an Indian Army soldier who drowned in a glacier in 1968. Legend says his spirit guided colleagues to his body and continues to protect soldiers on the border as an active sentinel.\n\nRumtek Monastery :\n\nRumtek Monastery, also known as the Dharma Chakra Centre, is a large Tibetan Buddhist monastery located 24 km from Gangtok in Sikkim, serving as the notable seat-in-exile of the Karmapa.\n\nLater back to Gangtok city for overnight stay.",
+          "image": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-03/image-03.jpeg"
+        },
+        {
+          "day": "Day 04 :  Gangtok – Dargeeling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for Darjeeling. It is approximately 121 km / 4 Hours from Gangtok."
+            },
+            {
+              "type": "text",
+              "text": "Darjeeling is a famous hill station in West Bengal, India, known for its world-class tea, the historic Toy Train, and stunning views of the Kanchenjunga Mountain peak."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-04/image-06.jpeg",
+                  "widthEmu": 5943600,
+                  "heightEmu": 3143250
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Explore the beauty of Teesta River along with the Rangpo River."
+            },
+            {
+              "type": "text",
+              "text": "On arrival in Darjeeling, relax in hotel. Go for walking street to experience local market, buy some local products, test local food etc."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Dargeeling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-04/image-06.jpeg"
+          ],
+          "details": "Today we will leave for Darjeeling. It is approximately 121 km / 4 Hours from Gangtok.\n\nDarjeeling is a famous hill station in West Bengal, India, known for its world-class tea, the historic Toy Train, and stunning views of the Kanchenjunga Mountain peak.\n\nExplore the beauty of Teesta River along with the Rangpo River.\n\nOn arrival in Darjeeling, relax in hotel. Go for walking street to experience local market, buy some local products, test local food etc.\n\nOvernight stay in Dargeeling.",
+          "image": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-04/image-06.jpeg"
+        },
+        {
+          "day": "Day 05: Darjeeling Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-05/image-07.jpeg",
+                  "widthEmu": 2657475,
+                  "heightEmu": 1600200
+                },
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-05/image-08.jpeg",
+                  "widthEmu": 2962275,
+                  "heightEmu": 1599878
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous  Toy train to explore the beautiful views of Dargeeling."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-05/image-09.png",
+                  "widthEmu": 5400675,
+                  "heightEmu": 1933575
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Evening free for shopping or leisure. Overnight stay at Darjeeling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-05/image-07.jpeg",
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-05/image-08.jpeg",
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-05/image-09.png"
+          ],
+          "details": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc.\n\nLater we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous  Toy train to explore the beautiful views of Dargeeling.\n\nEvening free for shopping or leisure. Overnight stay at Darjeeling.",
+          "image": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-05/image-07.jpeg"
+        },
+        {
+          "day": "Day 06:  Dargeeling - Mirik Excursion (Approximately 49 kms / 01 hours  one way)",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast full day excursion trip to Mirik Lake (4,902 ft.) via Indo-Nepal Border (Extra vehicle charges will be applicable for Nepal Border to Pasupati Market). Mirik is famous for its man-made Sumendu Lake, Cardamom plantations and Tea Estates. (One can do Boating on direct payment basis in lake)."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-06/image-10.jpeg",
+                  "widthEmu": 2762250,
+                  "heightEmu": 1650858
+                },
+                {
+                  "path": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-06/image-11.jpeg",
+                  "widthEmu": 2946400,
+                  "heightEmu": 1647825
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "By the evening return to Dargeeling for overnight stay."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-06/image-10.jpeg",
+            "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-06/image-11.jpeg"
+          ],
+          "details": "After breakfast full day excursion trip to Mirik Lake (4,902 ft.) via Indo-Nepal Border (Extra vehicle charges will be applicable for Nepal Border to Pasupati Market). Mirik is famous for its man-made Sumendu Lake, Cardamom plantations and Tea Estates. (One can do Boating on direct payment basis in lake).\n\nBy the evening return to Dargeeling for overnight stay.",
+          "image": "/holiday-images/sikkim/best-of-gangtok-dargeeling/day-06/image-10.jpeg"
+        },
+        {
+          "day": "Day 07: Departure : Darjeeling – NJP Rly Station / IXB Airport ( 75 kms / 3 hrs)",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / Bagdogra Airport for your onward journey. Tour End."
+            },
+            {
+              "type": "text",
+              "text": "Thank You."
+            }
+          ],
+          "images": [],
+          "details": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / Bagdogra Airport for your onward journey. Tour End.\n\nThank You.",
+          "image": null
+        }
+      ],
+      "route": "Gangtok – Dargeeling – Mirik",
+      "kmLimit": "300 km per day"
+    },
+    {
+      "name": "Dargeeling – Kalimgpong Delights",
+      "duration": "4 Night 5 Days",
+      "itinerary": [
+        {
+          "day": "Day 01: NJP Rly Station / IXB Airport – Darjeeling (75 kms / 3 hrs)",
+          "content": [
+            {
+              "type": "text",
+              "text": "Meet & Greet on arrival at NJP Railway Station / IXB Airport & transfer to Darjeeling. On arrival Check-in to hotel & rest of the day at leisure. Overnight stay at Darjeeling."
+            }
+          ],
+          "images": [],
+          "details": "Meet & Greet on arrival at NJP Railway Station / IXB Airport & transfer to Darjeeling. On arrival Check-in to hotel & rest of the day at leisure. Overnight stay at Darjeeling.",
+          "image": null
+        },
+        {
+          "day": "Day 02: Darjeeling Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-02/image-01.jpeg",
+                  "widthEmu": 2533650,
+                  "heightEmu": 1600200
+                },
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-02/image-02.jpeg",
+                  "widthEmu": 2638425,
+                  "heightEmu": 1599878
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later, we will  explore other sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc"
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-02/image-03.png",
+                  "widthEmu": 5162550,
+                  "heightEmu": 1962150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later you may enjoy the famous  Toy train to explore the beautiful views of Dargeeling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-02/image-01.jpeg",
+            "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-02/image-02.jpeg",
+            "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-02/image-03.png"
+          ],
+          "details": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc.\n\nLater, we will  explore other sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc\n\nLater you may enjoy the famous  Toy train to explore the beautiful views of Dargeeling.",
+          "image": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-02/image-01.jpeg"
+        },
+        {
+          "day": "Day 03: Kalimpong Excursion ( 57 kms / 1.5  hrs. one way )",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast full day excursion trip to Kalimpong. Kalimpong is famous for its scenic flower nurseries, Tibetan monasteries, and panoramic Himalayan views. This hill station in West Bengal is well-known for growing orchids, traditional handicrafts, and its pleasant weather."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-03/image-04.jpeg",
+                  "widthEmu": 2799715,
+                  "heightEmu": 1771650
+                },
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-03/image-05.gif",
+                  "widthEmu": 2837691,
+                  "heightEmu": 1789430
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "You will visit Mangal Dham, Deolo Hill, Golf Garden, Durpin Dara Hills & Pine View Nursery (Sunday closed)."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-03/image-04.jpeg",
+            "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-03/image-05.gif"
+          ],
+          "details": "After breakfast full day excursion trip to Kalimpong. Kalimpong is famous for its scenic flower nurseries, Tibetan monasteries, and panoramic Himalayan views. This hill station in West Bengal is well-known for growing orchids, traditional handicrafts, and its pleasant weather.\n\nYou will visit Mangal Dham, Deolo Hill, Golf Garden, Durpin Dara Hills & Pine View Nursery (Sunday closed).",
+          "image": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-03/image-04.jpeg"
+        },
+        {
+          "day": "Day 04 : Mirik Excursion (49 kms / 1 hrs one way)",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast full day excursion trip to Mirik Lake (4,902 ft.) via Indo-Nepal Border (Extra vehicle charges will be applicable for Nepal Border to Pasupati Market). Mirik is famous for its man-made Sumendu Lake, Cardamom plantations and Tea Estates. (One can do Boating on direct payment basis in lake)."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-04/image-06.jpeg",
+                  "widthEmu": 2895600,
+                  "heightEmu": 1650365
+                },
+                {
+                  "path": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-04/image-07.jpeg",
+                  "widthEmu": 2800350,
+                  "heightEmu": 1647825
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "By the evening return to Dargeeling for overnight stay."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-04/image-06.jpeg",
+            "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-04/image-07.jpeg"
+          ],
+          "details": "After breakfast full day excursion trip to Mirik Lake (4,902 ft.) via Indo-Nepal Border (Extra vehicle charges will be applicable for Nepal Border to Pasupati Market). Mirik is famous for its man-made Sumendu Lake, Cardamom plantations and Tea Estates. (One can do Boating on direct payment basis in lake).\n\nBy the evening return to Dargeeling for overnight stay.",
+          "image": "/holiday-images/sikkim/dargeeling-kalimgpong-delights/day-04/image-06.jpeg"
+        },
+        {
+          "day": "Day 05: Darjeeling – NJP Rly Station / IXB Airport (75 kms / 3 hrs)",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / IXB Airport for your onward journey. Tour End."
+            }
+          ],
+          "images": [],
+          "details": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / IXB Airport for your onward journey. Tour End.",
+          "image": null
+        }
+      ],
+      
+      "kmLimit": "300 km per day"
+    },
+    {
+      "name": "Wonderful Sikkim Holiday",
+      "duration": "9 Night 10 Days",
+      "itinerary": [
+        {
+          "day": "Day 01: NJP Rly Station / Bagdogra Airport – Gangtok",
+          "content": [
+            {
+              "type": "text",
+              "text": "Meet & Greet on arrival at NJP Railway Station / Bagdogra Airport & transfer to Gangtok. It takes approximately 130 km / 4 hours to reach Gangtok from Bagdogra / New Jalpaiguri."
+            },
+            {
+              "type": "text",
+              "text": "Gangtok is the capital of the mountainous northern Indian state of Sikkim. Established as a Buddhist pilgrimage site in the 1840s, the city became capital of an independent monarchy after British rule ended."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Gangtok."
+            }
+          ],
+          "images": [],
+          "details": "Meet & Greet on arrival at NJP Railway Station / Bagdogra Airport & transfer to Gangtok. It takes approximately 130 km / 4 hours to reach Gangtok from Bagdogra / New Jalpaiguri.\n\nGangtok is the capital of the mountainous northern Indian state of Sikkim. Established as a Buddhist pilgrimage site in the 1840s, the city became capital of an independent monarchy after British rule ended.\n\nOvernight stay in Gangtok.",
+          "image": null
+        },
+        {
+          "day": "Day 02: Gangtok Local Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Excursion to Tsomgo Lake & Baba Mandir"
+            },
+            {
+              "type": "text",
+              "text": "Today we will leave for an excursion to Tsomgo Lake (12,400 ft.) & Baba Mandir (13,200 ft.) which is 55 kms one way from Gangtok city. Tsomgo Lake, also known as Changu Lake, is a sacred high-altitude glacial lake famous for its changing water colors, yak rides, and snowy mountain views. It sits at an elevation of 3,753 meters (12,313 feet) and is located 40 kilometers (25 miles) from Gangtok, Sikkim."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-02/image-01.jpeg",
+                  "widthEmu": 5010150,
+                  "heightEmu": 2162175
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Baba Mandir :"
+            },
+            {
+              "type": "text",
+              "text": "Baba Mandir, located 52 km from Gangtok at 13,123 feet, is dedicated to Captain Harbhajan Singh, an Indian Army soldier who drowned in a glacier in 1968. Legend says his spirit guided colleagues to his body and continues to protect soldiers on the border as an active sentinel."
+            },
+            {
+              "type": "text",
+              "text": "Rumtek Monastery :"
+            },
+            {
+              "type": "text",
+              "text": "Rumtek Monastery, also known as the Dharma Chakra Centre, is a large Tibetan Buddhist monastery located 24 km from Gangtok in Sikkim, serving as the notable seat-in-exile of the Karmapa."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-02/image-02.jpeg",
+                  "widthEmu": 2705100,
+                  "heightEmu": 2218690
+                },
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-02/image-03.png",
+                  "widthEmu": 2962275,
+                  "heightEmu": 2221706
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later back to Gangtok city for overnight stay."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-02/image-01.jpeg",
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-02/image-02.jpeg",
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-02/image-03.png"
+          ],
+          "details": "Excursion to Tsomgo Lake & Baba Mandir\n\nToday we will leave for an excursion to Tsomgo Lake (12,400 ft.) & Baba Mandir (13,200 ft.) which is 55 kms one way from Gangtok city. Tsomgo Lake, also known as Changu Lake, is a sacred high-altitude glacial lake famous for its changing water colors, yak rides, and snowy mountain views. It sits at an elevation of 3,753 meters (12,313 feet) and is located 40 kilometers (25 miles) from Gangtok, Sikkim.\n\nBaba Mandir :\n\nBaba Mandir, located 52 km from Gangtok at 13,123 feet, is dedicated to Captain Harbhajan Singh, an Indian Army soldier who drowned in a glacier in 1968. Legend says his spirit guided colleagues to his body and continues to protect soldiers on the border as an active sentinel.\n\nRumtek Monastery :\n\nRumtek Monastery, also known as the Dharma Chakra Centre, is a large Tibetan Buddhist monastery located 24 km from Gangtok in Sikkim, serving as the notable seat-in-exile of the Karmapa.\n\nLater back to Gangtok city for overnight stay.",
+          "image": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-02/image-01.jpeg"
+        },
+        {
+          "day": "Day 03 : Gangtok To Lachung",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for Lachung.  Lachung is famous for being the scenic gateway to Yumthang Valley, stunning snow landscapes at Zero Point, and the historic Lachung Monastery. Located in North Sikkim at an altitude of 8,610 feet, this picturesque Himalayan village is celebrated for its striking natural beauty and apple orchards. It is  approximately 120 km / 4 hours drive from Gangtok."
+            },
+            {
+              "type": "text",
+              "text": "We will explore following places."
+            },
+            {
+              "type": "text",
+              "text": "Yumthang Valley: Famous as the \"Valley of Flowers,\" located 25 km from Lachung at 11,800 feet. It features vibrant rhododendron blooms in spring and a scenic river with natural hot springs."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-03/image-04.jpeg",
+                  "widthEmu": 5943600,
+                  "heightEmu": 3343275
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Zero Point (Yumesamdong): Located further ahead at 15,300 feet, this is one of the highest motorable areas near the Chinese border where you can see snow most of the year."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-03/image-05.jpeg",
+                  "widthEmu": 5943600,
+                  "heightEmu": 3302000
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Lachung."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-03/image-04.jpeg",
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-03/image-05.jpeg"
+          ],
+          "details": "Today we will leave for Lachung.  Lachung is famous for being the scenic gateway to Yumthang Valley, stunning snow landscapes at Zero Point, and the historic Lachung Monastery. Located in North Sikkim at an altitude of 8,610 feet, this picturesque Himalayan village is celebrated for its striking natural beauty and apple orchards. It is  approximately 120 km / 4 hours drive from Gangtok.\n\nWe will explore following places.\n\nYumthang Valley: Famous as the \"Valley of Flowers,\" located 25 km from Lachung at 11,800 feet. It features vibrant rhododendron blooms in spring and a scenic river with natural hot springs.\n\nZero Point (Yumesamdong): Located further ahead at 15,300 feet, this is one of the highest motorable areas near the Chinese border where you can see snow most of the year.\n\nOvernight stay in Lachung.",
+          "image": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-03/image-04.jpeg"
+        },
+        {
+          "day": "Day 04 : Lachung",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will go to explore some other exciting places."
+            },
+            {
+              "type": "text",
+              "text": "Lachung Monastery: A 19th-century Nyingma Buddhist monastery sitting above the town, surrounded by apple orchards and colorful prayer flags."
+            },
+            {
+              "type": "text",
+              "text": "Shingba Rhododendron Sanctuary: Home to over 40 species of rhododendron shrubs with sweeping views of snow-capped Himalayan mountains."
+            },
+            {
+              "type": "text",
+              "text": "Mt. Katao: A quiet, snow-covered destination about 26 km from Lachung great for panoramic valley views and light snow play."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-04/image-06.jpeg",
+                  "widthEmu": 2914650,
+                  "heightEmu": 2185988
+                },
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-04/image-07.jpeg",
+                  "widthEmu": 2781300,
+                  "heightEmu": 2197100
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Lachen  :  Lachen is famous for being the gateway to Gurudongmar Lake, stunning high-altitude valleys like Chopta Valley, and its unique traditional self-governing local system known as Dzumsa."
+            },
+            {
+              "type": "text",
+              "text": "Later back to Lachung for overnight stay."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-04/image-06.jpeg",
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-04/image-07.jpeg"
+          ],
+          "details": "Today we will go to explore some other exciting places.\n\nLachung Monastery: A 19th-century Nyingma Buddhist monastery sitting above the town, surrounded by apple orchards and colorful prayer flags.\n\nShingba Rhododendron Sanctuary: Home to over 40 species of rhododendron shrubs with sweeping views of snow-capped Himalayan mountains.\n\nMt. Katao: A quiet, snow-covered destination about 26 km from Lachung great for panoramic valley views and light snow play.\n\nLachen  :  Lachen is famous for being the gateway to Gurudongmar Lake, stunning high-altitude valleys like Chopta Valley, and its unique traditional self-governing local system known as Dzumsa.\n\nLater back to Lachung for overnight stay.",
+          "image": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-04/image-06.jpeg"
+        },
+        {
+          "day": "Day 05 : Lachung – Gangtok",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will travel back to Gangtok to get connected to other tourist destination of Sikkim."
+            },
+            {
+              "type": "text",
+              "text": "On arrival, we will go to explore local market and will also visit some local temples."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Gangtok."
+            }
+          ],
+          "images": [],
+          "details": "Today we will travel back to Gangtok to get connected to other tourist destination of Sikkim.\n\nOn arrival, we will go to explore local market and will also visit some local temples.\n\nOvernight stay in Gangtok.",
+          "image": null
+        },
+        {
+          "day": "Day 06 : Gangtok – Pelling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for Pelling. It is approximately 3 to 4 hours’ drive from Gangtok."
+            },
+            {
+              "type": "text",
+              "text": "Pelling is famous for its close-up views of Mount Kanchenjunga, ancient Buddhist monasteries, and India’s first glass skywalk. Located in West Sikkim, this scenic hill station sits at an altitude of 2,150 meters. Enjoy the scenic views of Sikkim’s nature with the on-road journey."
+            },
+            {
+              "type": "text",
+              "text": "On arrival go for Pelling Skywalk: India's first glass skywalk featuring a massive 137-foot statue of Chenrezig, offering open valley views."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-06/image-08.png",
+                  "widthEmu": 2857500,
+                  "heightEmu": 2143125
+                },
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-06/image-09.jpeg",
+                  "widthEmu": 2876550,
+                  "heightEmu": 2157413
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Singshore Suspension Bridge: One of the highest gorge bridges in Asia, suspended high above"
+            },
+            {
+              "type": "text",
+              "text": "green forests and rivers."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Pelling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-06/image-08.png",
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-06/image-09.jpeg"
+          ],
+          "details": "Today we will leave for Pelling. It is approximately 3 to 4 hours’ drive from Gangtok.\n\nPelling is famous for its close-up views of Mount Kanchenjunga, ancient Buddhist monasteries, and India’s first glass skywalk. Located in West Sikkim, this scenic hill station sits at an altitude of 2,150 meters. Enjoy the scenic views of Sikkim’s nature with the on-road journey.\n\nOn arrival go for Pelling Skywalk: India's first glass skywalk featuring a massive 137-foot statue of Chenrezig, offering open valley views.\n\nSingshore Suspension Bridge: One of the highest gorge bridges in Asia, suspended high above\n\ngreen forests and rivers.\n\nOvernight stay in Pelling.",
+          "image": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-06/image-08.png"
+        },
+        {
+          "day": "Day 07 : Pelling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will go to explore historical places of Pelling."
+            },
+            {
+              "type": "text",
+              "text": "Pemayangtse Monastery: A historic 17th-century Buddhist monastery filled with ancient sculptures, paintings, and spiritual calm."
+            },
+            {
+              "type": "text",
+              "text": "Sanghak Choeling Monastery: The oldest monastery in the area, located at the top of a steep hill with great panoramic views."
+            },
+            {
+              "type": "text",
+              "text": "Rabdentse Ruins: The old second capital of Sikkim featuring stone remnants set inside a dense forest trail with mountain vistas."
+            },
+            {
+              "type": "text",
+              "text": "Kanchenjunga Falls: A large, roaring 100-foot waterfall fed directly by melting mountain glaciers."
+            },
+            {
+              "type": "text",
+              "text": "Rimbi Waterfalls: A lovely cascading waterfall on the way to Khecheopalri, popular for local relaxation and nature views."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Pelling."
+            }
+          ],
+          "images": [],
+          "details": "Today we will go to explore historical places of Pelling.\n\nPemayangtse Monastery: A historic 17th-century Buddhist monastery filled with ancient sculptures, paintings, and spiritual calm.\n\nSanghak Choeling Monastery: The oldest monastery in the area, located at the top of a steep hill with great panoramic views.\n\nRabdentse Ruins: The old second capital of Sikkim featuring stone remnants set inside a dense forest trail with mountain vistas.\n\nKanchenjunga Falls: A large, roaring 100-foot waterfall fed directly by melting mountain glaciers.\n\nRimbi Waterfalls: A lovely cascading waterfall on the way to Khecheopalri, popular for local relaxation and nature views.\n\nOvernight stay in Pelling.",
+          "image": null
+        },
+        {
+          "day": "Day 08 :  Pelling – Dargeeling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for Darjeeling. It is approximately 70 km / 2 Hours from Pelling."
+            },
+            {
+              "type": "text",
+              "text": "Darjeeling is a famous hill station in West Bengal, India, known for its world-class tea, the historic Toy Train, and stunning views of the Kanchenjunga Mountain peak."
+            },
+            {
+              "type": "text",
+              "text": "On arrival in Darjeeling, relax in hotel. Go for walking street to experience local market, buy some local products, test local food etc."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Dargeeling."
+            }
+          ],
+          "images": [],
+          "details": "Today we will leave for Darjeeling. It is approximately 70 km / 2 Hours from Pelling.\n\nDarjeeling is a famous hill station in West Bengal, India, known for its world-class tea, the historic Toy Train, and stunning views of the Kanchenjunga Mountain peak.\n\nOn arrival in Darjeeling, relax in hotel. Go for walking street to experience local market, buy some local products, test local food etc.\n\nOvernight stay in Dargeeling.",
+          "image": null
+        },
+        {
+          "day": "Day 09: Darjeeling Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-09/image-10.jpeg",
+                  "widthEmu": 2724150,
+                  "heightEmu": 1743075
+                },
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-09/image-11.jpeg",
+                  "widthEmu": 2694940,
+                  "heightEmu": 1761457
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous Toy train to explore the beautiful views of Dargeeling."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-09/image-12.png",
+                  "widthEmu": 5400675,
+                  "heightEmu": 2343150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Evening free for shopping or leisure. Overnight stay at Darjeeling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-09/image-10.jpeg",
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-09/image-11.jpeg",
+            "/holiday-images/sikkim/wonderful-sikkim-holiday/day-09/image-12.png"
+          ],
+          "details": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc.\n\nLater we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous Toy train to explore the beautiful views of Dargeeling.\n\nEvening free for shopping or leisure. Overnight stay at Darjeeling.",
+          "image": "/holiday-images/sikkim/wonderful-sikkim-holiday/day-09/image-10.jpeg"
+        },
+        {
+          "day": "Day 10 : Departure: Darjeeling – NJP Rly Station / IXB Airport ( 75 kms / 3 hrs)",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast Check-out from hotel and take the departure transfers to New Jalpaiguri Railway Station / Bagdogra Airport for your onward journey. Tour End."
+            },
+            {
+              "type": "text",
+              "text": "Thank You."
+            }
+          ],
+          "images": [],
+          "details": "After breakfast Check-out from hotel and take the departure transfers to New Jalpaiguri Railway Station / Bagdogra Airport for your onward journey. Tour End.\n\nThank You.",
+          "image": null
+        }
+      ],
+      "route": "Gangtok – Lachung - Pelling –- Dargeeling",
+      "kmLimit": "300 km per day"
+    },
+    {
+      "name": "Magical Sikkim Holiday",
+      "duration": "7 Night 8 Days",
+      "itinerary": [
+        {
+          "day": "Day 01: NJP Rly Station / Bagdogra Airport – Gangtok  ( 130 kms / 4 hrs.)",
+          "content": [
+            {
+              "type": "text",
+              "text": "Meet & Greet on arrival at NJP Railway Station / IXB Airport & transfer to Gangtok. It takes approximately 4 hours to reach Gangtok ."
+            },
+            {
+              "type": "text",
+              "text": "Gangtok is the capital of the mountainous northern Indian state of Sikkim. Established as a Buddhist pilgrimage site in the 1840s, the city became capital of an independent monarchy after British rule ended."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Gangtok."
+            }
+          ],
+          "images": [],
+          "details": "Meet & Greet on arrival at NJP Railway Station / IXB Airport & transfer to Gangtok. It takes approximately 4 hours to reach Gangtok .\n\nGangtok is the capital of the mountainous northern Indian state of Sikkim. Established as a Buddhist pilgrimage site in the 1840s, the city became capital of an independent monarchy after British rule ended.\n\nOvernight stay in Gangtok.",
+          "image": null
+        },
+        {
+          "day": "Day 02: Gangtok Local Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Start for a Full day city tour covering Tashi view point, Ganesh Tok, Hanuman Tok, Flower show, Cottage Industry and Handicraft Centre Etc."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-02/image-01.jpeg",
+                  "widthEmu": 2867025,
+                  "heightEmu": 2324100
+                },
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-02/image-02.jpeg",
+                  "widthEmu": 2914650,
+                  "heightEmu": 2305050
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Tashi View Point is a famous scenic spot located 8 kilometers from Gangtok, offering panoramic views of the Kanchenjunga snow peaks, stunning sunrises, and distant monasteries."
+            },
+            {
+              "type": "text",
+              "text": "We will also visit to Institute of Tibetology, Dro-dul Chorten, Enchey Monastery & Banjakhri Falls."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay at Gangtok."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-02/image-01.jpeg",
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-02/image-02.jpeg"
+          ],
+          "details": "Start for a Full day city tour covering Tashi view point, Ganesh Tok, Hanuman Tok, Flower show, Cottage Industry and Handicraft Centre Etc.\n\nTashi View Point is a famous scenic spot located 8 kilometers from Gangtok, offering panoramic views of the Kanchenjunga snow peaks, stunning sunrises, and distant monasteries.\n\nWe will also visit to Institute of Tibetology, Dro-dul Chorten, Enchey Monastery & Banjakhri Falls.\n\nOvernight stay at Gangtok.",
+          "image": "/holiday-images/sikkim/magical-sikkim-holiday/day-02/image-01.jpeg"
+        },
+        {
+          "day": "Day 03:  Gangtok  - Excursion to Tsomgo Lake & Baba Mandir",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for an excursion to Tsomgo Lake (12,400 ft.) & Baba Mandir (13,200 ft.) which is 55 kms one way from Gangtok city."
+            },
+            {
+              "type": "text",
+              "text": "Tsomgo Lake, also known as Changu Lake, is a sacred high-altitude glacial lake famous for its changing water colors, yak rides, and snowy mountain views. It sits at an elevation of 3,753 meters (12,313 feet) and is located 40 kilometers (25 miles) from Gangtok, Sikkim."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-03/image-03.jpeg",
+                  "widthEmu": 5943600,
+                  "heightEmu": 3762375
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Baba Mandir :"
+            },
+            {
+              "type": "text",
+              "text": "Baba Mandir, located 52 km from Gangtok at 13,123 feet, is dedicated to Captain Harbhajan Singh, an Indian Army soldier who drowned in a glacier in 1968. Legend says his spirit guided colleagues to his body and continues to protect soldiers on the border as an active sentinel."
+            },
+            {
+              "type": "text",
+              "text": "Rumtek Monastery :"
+            },
+            {
+              "type": "text",
+              "text": "Rumtek Monastery, also known as the Dharma Chakra Centre, is a large Tibetan Buddhist monastery located 24 km from Gangtok in Sikkim, serving as the notable seat-in-exile of the Karmapa."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-03/image-04.jpeg",
+                  "widthEmu": 2705100,
+                  "heightEmu": 2218690
+                },
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-03/image-05.png",
+                  "widthEmu": 2962275,
+                  "heightEmu": 2221706
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later back to Gangtok city for overnight stay."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-03/image-03.jpeg",
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-03/image-04.jpeg",
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-03/image-05.png"
+          ],
+          "details": "Today we will leave for an excursion to Tsomgo Lake (12,400 ft.) & Baba Mandir (13,200 ft.) which is 55 kms one way from Gangtok city.\n\nTsomgo Lake, also known as Changu Lake, is a sacred high-altitude glacial lake famous for its changing water colors, yak rides, and snowy mountain views. It sits at an elevation of 3,753 meters (12,313 feet) and is located 40 kilometers (25 miles) from Gangtok, Sikkim.\n\nBaba Mandir :\n\nBaba Mandir, located 52 km from Gangtok at 13,123 feet, is dedicated to Captain Harbhajan Singh, an Indian Army soldier who drowned in a glacier in 1968. Legend says his spirit guided colleagues to his body and continues to protect soldiers on the border as an active sentinel.\n\nRumtek Monastery :\n\nRumtek Monastery, also known as the Dharma Chakra Centre, is a large Tibetan Buddhist monastery located 24 km from Gangtok in Sikkim, serving as the notable seat-in-exile of the Karmapa.\n\nLater back to Gangtok city for overnight stay.",
+          "image": "/holiday-images/sikkim/magical-sikkim-holiday/day-03/image-03.jpeg"
+        },
+        {
+          "day": "Day 04 : Gangtok – Pelling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for Pelling. It is approximately 3 to 4 hours’ drive from Gangtok."
+            },
+            {
+              "type": "text",
+              "text": "Pelling is famous for its close-up views of Mount Kanchenjunga, ancient Buddhist monasteries, and India’s first glass skywalk. Located in West Sikkim, this scenic hill station sits at an altitude of 2,150 meters. Enjoy the scenic views of Sikkim’s nature with the on-road journey."
+            },
+            {
+              "type": "text",
+              "text": "On arrival go for Pelling Skywalk: India's first glass skywalk featuring a massive 137-foot statue of Chenrezig, offering open valley views."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-04/image-06.png",
+                  "widthEmu": 2857500,
+                  "heightEmu": 2143125
+                },
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-04/image-07.jpeg",
+                  "widthEmu": 2876550,
+                  "heightEmu": 2157413
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Singshore Suspension Bridge: One of the highest gorge bridges in Asia, suspended high above"
+            },
+            {
+              "type": "text",
+              "text": "green forests and rivers."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Pelling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-04/image-06.png",
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-04/image-07.jpeg"
+          ],
+          "details": "Today we will leave for Pelling. It is approximately 3 to 4 hours’ drive from Gangtok.\n\nPelling is famous for its close-up views of Mount Kanchenjunga, ancient Buddhist monasteries, and India’s first glass skywalk. Located in West Sikkim, this scenic hill station sits at an altitude of 2,150 meters. Enjoy the scenic views of Sikkim’s nature with the on-road journey.\n\nOn arrival go for Pelling Skywalk: India's first glass skywalk featuring a massive 137-foot statue of Chenrezig, offering open valley views.\n\nSingshore Suspension Bridge: One of the highest gorge bridges in Asia, suspended high above\n\ngreen forests and rivers.\n\nOvernight stay in Pelling.",
+          "image": "/holiday-images/sikkim/magical-sikkim-holiday/day-04/image-06.png"
+        },
+        {
+          "day": "Day 05 : Pelling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will go to explore historical places of Pelling."
+            },
+            {
+              "type": "text",
+              "text": "Pemayangtse Monastery: A historic 17th-century Buddhist monastery filled with ancient sculptures, paintings, and spiritual calm."
+            },
+            {
+              "type": "text",
+              "text": "Sanghak Choeling Monastery: The oldest monastery in the area, located at the top of a steep hill with great panoramic views."
+            },
+            {
+              "type": "text",
+              "text": "Rabdentse Ruins: The old second capital of Sikkim featuring stone remnants set inside a dense forest trail with mountain vistas."
+            },
+            {
+              "type": "text",
+              "text": "Kanchenjunga Falls: A large, roaring 100-foot waterfall fed directly by melting mountain glaciers."
+            },
+            {
+              "type": "text",
+              "text": "Rimbi Waterfalls: A lovely cascading waterfall on the way to Khecheopalri, popular for local relaxation and nature views."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Pelling."
+            }
+          ],
+          "images": [],
+          "details": "Today we will go to explore historical places of Pelling.\n\nPemayangtse Monastery: A historic 17th-century Buddhist monastery filled with ancient sculptures, paintings, and spiritual calm.\n\nSanghak Choeling Monastery: The oldest monastery in the area, located at the top of a steep hill with great panoramic views.\n\nRabdentse Ruins: The old second capital of Sikkim featuring stone remnants set inside a dense forest trail with mountain vistas.\n\nKanchenjunga Falls: A large, roaring 100-foot waterfall fed directly by melting mountain glaciers.\n\nRimbi Waterfalls: A lovely cascading waterfall on the way to Khecheopalri, popular for local relaxation and nature views.\n\nOvernight stay in Pelling.",
+          "image": null
+        },
+        {
+          "day": "Day 06 :  Pelling – Dargeeling",
+          "content": [
+            {
+              "type": "text",
+              "text": "Today we will leave for Darjeeling. It is approximately 70 km / 2 Hours from Pelling."
+            },
+            {
+              "type": "text",
+              "text": "Darjeeling is a famous hill station in West Bengal, India, known for its world-class tea, the historic Toy Train, and stunning views of the Kanchenjunga Mountain peak."
+            },
+            {
+              "type": "text",
+              "text": "On arrival in Darjeeling, relax in hotel. Go for walking street to experience local market, buy some local products, test local food etc."
+            },
+            {
+              "type": "text",
+              "text": "Overnight stay in Dargeeling."
+            }
+          ],
+          "images": [],
+          "details": "Today we will leave for Darjeeling. It is approximately 70 km / 2 Hours from Pelling.\n\nDarjeeling is a famous hill station in West Bengal, India, known for its world-class tea, the historic Toy Train, and stunning views of the Kanchenjunga Mountain peak.\n\nOn arrival in Darjeeling, relax in hotel. Go for walking street to experience local market, buy some local products, test local food etc.\n\nOvernight stay in Dargeeling.",
+          "image": null
+        },
+        {
+          "day": "Day 07: Darjeeling Sightseeing",
+          "content": [
+            {
+              "type": "text",
+              "text": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc."
+            },
+            {
+              "type": "images",
+              "layout": "two-column",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-07/image-08.jpeg",
+                  "widthEmu": 2657475,
+                  "heightEmu": 1600200
+                },
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-07/image-09.jpeg",
+                  "widthEmu": 2962275,
+                  "heightEmu": 1599878
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Later we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous Toy train to explore the beautiful views of Dargeeling."
+            },
+            {
+              "type": "images",
+              "layout": "center",
+              "images": [
+                {
+                  "path": "/holiday-images/sikkim/magical-sikkim-holiday/day-07/image-10.png",
+                  "widthEmu": 5400675,
+                  "heightEmu": 1933575
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Evening free for shopping or leisure. Overnight stay at Darjeeling."
+            }
+          ],
+          "images": [
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-07/image-08.jpeg",
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-07/image-09.jpeg",
+            "/holiday-images/sikkim/magical-sikkim-holiday/day-07/image-10.png"
+          ],
+          "details": "Early morning (4:00 AM) visit Tiger Hill (Subject to availability of Permit / Token) back to hotel. After breakfast start at 8.30 AM visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Ropeway etc.\n\nLater we will proceed to sightseeing which include, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden , Japanese Temple, Ghoom Monastery, Batasia loop etc. Later you may enjoy the famous Toy train to explore the beautiful views of Dargeeling.\n\nEvening free for shopping or leisure. Overnight stay at Darjeeling.",
+          "image": "/holiday-images/sikkim/magical-sikkim-holiday/day-07/image-08.jpeg"
+        },
+        {
+          "day": "Day 08 : Departure : Darjeeling – NJP Rly Station / IXB Airport ( 75 kms / 3 hrs)",
+          "content": [
+            {
+              "type": "text",
+              "text": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / Bagdogra Airport for your onward journey. Tour End."
+            },
+            {
+              "type": "text",
+              "text": "Thank You."
+            }
+          ],
+          "images": [],
+          "details": "After breakfast Check-out from hotel and take the departure transfers to NJP Railway Station / Bagdogra Airport for your onward journey. Tour End.\n\nThank You.",
+          "image": null
+        }
+      ],
+      "route": "Gangtok – Pelling - Dargeeling",
+    
+      "kmLimit": "300 km per day"
+    }
+  ]
+}
